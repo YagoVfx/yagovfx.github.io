@@ -343,6 +343,30 @@
       "name": "Ubisoft",
       "locations": [
         {
+          "city": "Toronto",
+          "lat": 43.65,
+          "lon": -79.38,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
+          "city": "Montreal",
+          "lat": 45.5,
+          "lon": -73.57,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
+          "city": "Paris",
+          "lat": 48.86,
+          "lon": 2.35,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
+          "city": "Bucharest",
+          "lat": 44.43,
+          "lon": 26.1,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
           "city": "Pune",
           "lat": 18.52,
           "lon": 73.86,
@@ -355,27 +379,9 @@
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
-          "city": "Paris",
-          "lat": 48.86,
-          "lon": 2.35,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Montreal",
-          "lat": 45.5,
-          "lon": -73.57,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
           "city": "Barcelona",
           "lat": 41.39,
           "lon": 2.17,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Bucharest",
-          "lat": 44.43,
-          "lon": 26.1,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -388,12 +394,6 @@
           "city": "Newcastle",
           "lat": 54.98,
           "lon": -1.61,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Toronto",
-          "lat": 43.65,
-          "lon": -79.38,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -584,12 +584,6 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs"
         },
         {
-          "city": "Tokyo",
-          "lat": 35.68,
-          "lon": 139.69,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs"
-        },
-        {
           "city": "São Paulo",
           "lat": -23.55,
           "lon": -46.63,
@@ -695,15 +689,15 @@
       "name": "Scopely",
       "locations": [
         {
-          "city": "Bangalore",
-          "lat": 12.97,
-          "lon": 77.59,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
-        },
-        {
           "city": "Mexico City",
           "lat": 19.43,
           "lon": -99.13,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
+        },
+        {
+          "city": "Bangalore",
+          "lat": 12.97,
+          "lon": 77.59,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
         },
         {
@@ -772,18 +766,6 @@
       "name": "Gameloft",
       "locations": [
         {
-          "city": "Barcelona",
-          "lat": 41.39,
-          "lon": 2.17,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
-        },
-        {
-          "city": "Paris",
-          "lat": 48.86,
-          "lon": 2.35,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
-        },
-        {
           "city": "Montreal",
           "lat": 45.5,
           "lon": -73.57,
@@ -793,6 +775,18 @@
           "city": "Seattle",
           "lat": 47.61,
           "lon": -122.33,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
+        },
+        {
+          "city": "Barcelona",
+          "lat": 41.39,
+          "lon": 2.17,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
+        },
+        {
+          "city": "Paris",
+          "lat": 48.86,
+          "lon": 2.35,
           "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
         },
         {
@@ -986,14 +980,7 @@
     },
     {
       "name": "Magic Media",
-      "locations": [
-        {
-          "city": "Buenos Aires",
-          "lat": -34.6,
-          "lon": -58.38,
-          "evidence": "https://apply.workable.com/api/v1/widget/accounts/magic-media?details=true"
-        }
-      ]
+      "locations": []
     },
     {
       "name": "Believer",
