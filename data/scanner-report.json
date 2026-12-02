@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-01T01:46:36Z",
-  "durationSec": 33.0,
+  "generatedAt": "2026-12-02T02:00:41Z",
+  "durationSec": 48.0,
   "summary": {
-    "activeJobs": 60,
-    "officialJobs": 60,
+    "activeJobs": 59,
+    "officialJobs": 59,
     "aggregatorJobs": 0,
     "signalJobs": 0,
     "aggregatorShare": 0.0,
-    "verifiedJobs": 60,
+    "verifiedJobs": 59,
     "duplicatesMerged": 0,
-    "unknownWorkplace": 47,
-    "unknownEligibility": 54,
-    "unknownContract": 56,
-    "sourcesOk": 71,
-    "sourcesFailed": 2,
-    "metadataComplete": 28.7
+    "unknownWorkplace": 46,
+    "unknownEligibility": 53,
+    "unknownContract": 55,
+    "sourcesOk": 72,
+    "sourcesFailed": 1,
+    "metadataComplete": 28.8
   },
   "adzuna": {
     "status": "disabled",
@@ -22,6 +22,15 @@
     "reason": "Catalogo limitado a portales oficiales; agregadores desactivados."
   },
   "history": [
+    {
+      "ranAt": "2026-12-02T02:00:41Z",
+      "durationSec": 48.0,
+      "sourcesOk": 72,
+      "sourcesFailed": 1,
+      "activeJobs": 59,
+      "officialJobs": 59,
+      "aggregatorJobs": 0
+    },
     {
       "ranAt": "2026-12-01T01:46:36Z",
       "durationSec": 33.0,
@@ -189,15 +198,6 @@
       "durationSec": 52.8,
       "sourcesOk": 72,
       "sourcesFailed": 1,
-      "activeJobs": 65,
-      "officialJobs": 65,
-      "aggregatorJobs": 0
-    },
-    {
-      "ranAt": "2026-11-21T06:53:25Z",
-      "durationSec": 29.3,
-      "sourcesOk": 71,
-      "sourcesFailed": 2,
       "activeJobs": 65,
       "officialJobs": 65,
       "aggregatorJobs": 0
