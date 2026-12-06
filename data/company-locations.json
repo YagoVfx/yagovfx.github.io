@@ -618,32 +618,7 @@
     },
     {
       "name": "Larian Studios",
-      "locations": [
-        {
-          "city": "Kuala Lumpur",
-          "lat": 3.14,
-          "lon": 101.69,
-          "evidence": "https://api.lever.co/v0/postings/larian?mode=json"
-        },
-        {
-          "city": "Guildford",
-          "lat": 51.24,
-          "lon": -0.57,
-          "evidence": "https://api.lever.co/v0/postings/larian?mode=json"
-        },
-        {
-          "city": "Barcelona",
-          "lat": 41.39,
-          "lon": 2.17,
-          "evidence": "https://api.lever.co/v0/postings/larian?mode=json"
-        },
-        {
-          "city": "Warsaw",
-          "lat": 52.23,
-          "lon": 21.01,
-          "evidence": "https://api.lever.co/v0/postings/larian?mode=json"
-        }
-      ]
+      "locations": []
     },
     {
       "name": "Saber Interactive Spain",
