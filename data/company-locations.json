@@ -343,6 +343,12 @@
       "name": "Ubisoft",
       "locations": [
         {
+          "city": "Pune",
+          "lat": 18.52,
+          "lon": 73.86,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
           "city": "Montreal",
           "lat": 45.5,
           "lon": -73.57,
@@ -382,12 +388,6 @@
           "city": "Newcastle",
           "lat": 54.98,
           "lon": -1.61,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Pune",
-          "lat": 18.52,
-          "lon": 73.86,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -482,15 +482,15 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
-          "city": "Los Angeles",
-          "lat": 34.05,
-          "lon": -118.24,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
-        },
-        {
           "city": "Austin",
           "lat": 30.27,
           "lon": -97.74,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
+        },
+        {
+          "city": "Los Angeles",
+          "lat": 34.05,
+          "lon": -118.24,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
@@ -618,7 +618,32 @@
     },
     {
       "name": "Larian Studios",
-      "locations": []
+      "locations": [
+        {
+          "city": "Kuala Lumpur",
+          "lat": 3.14,
+          "lon": 101.69,
+          "evidence": "https://api.lever.co/v0/postings/larian?mode=json"
+        },
+        {
+          "city": "Guildford",
+          "lat": 51.24,
+          "lon": -0.57,
+          "evidence": "https://api.lever.co/v0/postings/larian?mode=json"
+        },
+        {
+          "city": "Barcelona",
+          "lat": 41.39,
+          "lon": 2.17,
+          "evidence": "https://api.lever.co/v0/postings/larian?mode=json"
+        },
+        {
+          "city": "Warsaw",
+          "lat": 52.23,
+          "lon": 21.01,
+          "evidence": "https://api.lever.co/v0/postings/larian?mode=json"
+        }
+      ]
     },
     {
       "name": "Saber Interactive Spain",
@@ -1021,12 +1046,6 @@
           "city": "Shenzhen",
           "lat": 22.54,
           "lon": 114.06,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/hasbro/jobs"
-        },
-        {
-          "city": "Singapore",
-          "lat": 1.35,
-          "lon": 103.82,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/hasbro/jobs"
         }
       ]
