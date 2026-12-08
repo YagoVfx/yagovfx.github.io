@@ -337,9 +337,9 @@
       "name": "Ubisoft",
       "locations": [
         {
-          "city": "Pune",
-          "lat": 18.52,
-          "lon": 73.86,
+          "city": "Toronto",
+          "lat": 43.65,
+          "lon": -79.38,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -349,15 +349,21 @@
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
+          "city": "Paris",
+          "lat": 48.86,
+          "lon": 2.35,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
           "city": "Singapore",
           "lat": 1.35,
           "lon": 103.82,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
-          "city": "Paris",
-          "lat": 48.86,
-          "lon": 2.35,
+          "city": "Pune",
+          "lat": 18.52,
+          "lon": 73.86,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -388,12 +394,6 @@
           "city": "Lyon",
           "lat": 45.76,
           "lon": 4.84,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Toronto",
-          "lat": 43.65,
-          "lon": -79.38,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -461,12 +461,6 @@
           "city": "Tokyo",
           "lat": 35.68,
           "lon": 139.69,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
-        },
-        {
-          "city": "Seoul",
-          "lat": 37.57,
-          "lon": 126.98,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
@@ -654,6 +648,12 @@
       "name": "Keywords Studios",
       "locations": [
         {
+          "city": "Melbourne",
+          "lat": -37.81,
+          "lon": 144.96,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/keywordsstudios/postings?limit=100"
+        },
+        {
           "city": "Tokyo",
           "lat": 35.68,
           "lon": 139.69,
@@ -663,12 +663,6 @@
           "city": "Manila",
           "lat": 14.6,
           "lon": 120.98,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/keywordsstudios/postings?limit=100"
-        },
-        {
-          "city": "Melbourne",
-          "lat": -37.81,
-          "lon": 144.96,
           "evidence": "https://api.smartrecruiters.com/v1/companies/keywordsstudios/postings?limit=100"
         }
       ]
