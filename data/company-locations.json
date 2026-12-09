@@ -254,15 +254,15 @@
           "evidence": "https://apply.workable.com/api/v1/widget/accounts/sideinc?details=true"
         },
         {
-          "city": "Tokyo",
-          "lat": 35.68,
-          "lon": 139.69,
-          "evidence": "https://apply.workable.com/api/v1/widget/accounts/sideinc?details=true"
-        },
-        {
           "city": "Los Angeles",
           "lat": 34.05,
           "lon": -118.24,
+          "evidence": "https://apply.workable.com/api/v1/widget/accounts/sideinc?details=true"
+        },
+        {
+          "city": "Tokyo",
+          "lat": 35.68,
+          "lon": 139.69,
           "evidence": "https://apply.workable.com/api/v1/widget/accounts/sideinc?details=true"
         },
         {
@@ -470,12 +470,6 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
-          "city": "Austin",
-          "lat": 30.27,
-          "lon": -97.74,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
-        },
-        {
           "city": "Los Angeles",
           "lat": 34.05,
           "lon": -118.24,
@@ -491,6 +485,12 @@
           "city": "Novato",
           "lat": 38.11,
           "lon": -122.57,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
+        },
+        {
+          "city": "Austin",
+          "lat": 30.27,
+          "lon": -97.74,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
@@ -748,6 +748,12 @@
       "name": "Gameloft",
       "locations": [
         {
+          "city": "Ho Chi Minh",
+          "lat": 10.82,
+          "lon": 106.63,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
+        },
+        {
           "city": "Paris",
           "lat": 48.86,
           "lon": 2.35,
@@ -781,12 +787,6 @@
           "city": "Hanoi",
           "lat": 21.03,
           "lon": 105.83,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
-        },
-        {
-          "city": "Ho Chi Minh",
-          "lat": 10.82,
-          "lon": 106.63,
           "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
         }
       ]
@@ -1034,14 +1034,7 @@
     },
     {
       "name": "Insomniac Games",
-      "locations": [
-        {
-          "city": "Burbank",
-          "lat": 34.18,
-          "lon": -118.31,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/insomniac/jobs"
-        }
-      ]
+      "locations": []
     },
     {
       "name": "Turtle Rock Studios",
@@ -1249,15 +1242,15 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
         },
         {
-          "city": "Oakville",
-          "lat": 43.47,
-          "lon": -79.69,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
-        },
-        {
           "city": "Carlsbad",
           "lat": 33.16,
           "lon": -117.35,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
+        },
+        {
+          "city": "Oakville",
+          "lat": 43.47,
+          "lon": -79.69,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
         }
       ]
