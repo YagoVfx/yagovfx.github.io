@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "coverageVersion": 2,
-  "lastAttemptAt": "2026-12-10T02:55:18.069488+00:00",
-  "updatedAt": "2026-12-10T02:55:18.069488+00:00",
+  "lastAttemptAt": "2026-12-10T22:27:21.436291+00:00",
+  "updatedAt": "2026-12-10T22:27:21.436291+00:00",
   "calls": [
     {
       "id": "pag-223603",
@@ -23,8 +23,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25529.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-09T11:03:53.533719+00:00",
-      "retainedAfterFailure": true
+      "checkedAt": "2026-12-10T22:27:21.436291+00:00"
     },
     {
       "id": "pag-223602",
@@ -45,8 +44,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25528.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-09T11:03:53.533719+00:00",
-      "retainedAfterFailure": true
+      "checkedAt": "2026-12-10T22:27:21.436291+00:00"
     },
     {
       "id": "pag-223540",
@@ -67,8 +65,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-09T11:03:53.533719+00:00",
-      "retainedAfterFailure": true
+      "checkedAt": "2026-12-10T22:27:21.436291+00:00"
     },
     {
       "id": "pag-223536",
@@ -89,8 +86,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-09T11:03:53.533719+00:00",
-      "retainedAfterFailure": true
+      "checkedAt": "2026-12-10T22:27:21.436291+00:00"
     },
     {
       "id": "pag-223529",
@@ -111,8 +107,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-09T11:03:53.533719+00:00",
-      "retainedAfterFailure": true
+      "checkedAt": "2026-12-10T22:27:21.436291+00:00"
     },
     {
       "id": "pag-223508",
@@ -133,8 +128,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://administracion.gob.es/empleopublico/resultados-empleo?pag_referencia=223508",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-09T11:03:53.533719+00:00",
-      "retainedAfterFailure": true
+      "checkedAt": "2026-12-10T22:27:21.436291+00:00"
     },
     {
       "id": "pag-223507",
@@ -155,8 +149,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://administracion.gob.es/empleopublico/resultados-empleo?pag_referencia=223507",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-09T11:03:53.533719+00:00",
-      "retainedAfterFailure": true
+      "checkedAt": "2026-12-10T22:27:21.436291+00:00"
     },
     {
       "id": "pag-223505",
@@ -177,8 +170,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://administracion.gob.es/empleopublico/resultados-empleo?pag_referencia=223505",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-09T11:03:53.533719+00:00",
-      "retainedAfterFailure": true
+      "checkedAt": "2026-12-10T22:27:21.436291+00:00"
     },
     {
       "id": "pag-223435",
@@ -199,8 +191,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-09T11:03:53.533719+00:00",
-      "retainedAfterFailure": true
+      "checkedAt": "2026-12-10T22:27:21.436291+00:00"
     },
     {
       "id": "pag-223355",
@@ -221,65 +212,15 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/20/pdfs/BOE-A-2026-24335.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-09T11:03:53.533719+00:00",
-      "retainedAfterFailure": true
+      "checkedAt": "2026-12-10T22:27:21.436291+00:00"
     }
   ],
   "sources": [
     {
-      "name": "PAG · informatica-3",
-      "status": "error",
-      "reason": "PAG result layout not recognized"
-    },
-    {
-      "name": "PAG · informatica-4",
-      "status": "error",
-      "reason": "PAG result layout not recognized"
-    },
-    {
-      "name": "PAG · electric-3",
-      "status": "error",
-      "reason": "PAG result layout not recognized"
-    },
-    {
-      "name": "PAG · electric-4",
-      "status": "error",
-      "reason": "PAG result layout not recognized"
-    },
-    {
-      "name": "PAG · electronic-3",
-      "status": "error",
-      "reason": "PAG result layout not recognized"
-    },
-    {
-      "name": "PAG · electronic-4",
-      "status": "error",
-      "reason": "PAG result layout not recognized"
-    },
-    {
-      "name": "PAG · telecomunicaciones-3",
-      "status": "error",
-      "reason": "PAG result layout not recognized"
-    },
-    {
-      "name": "PAG · telecomunicaciones-4",
-      "status": "error",
-      "reason": "PAG result layout not recognized"
-    },
-    {
-      "name": "PAG · mantenimiento-3",
-      "status": "error",
-      "reason": "PAG result layout not recognized"
-    },
-    {
-      "name": "PAG · mantenimiento-4",
-      "status": "error",
-      "reason": "PAG result layout not recognized"
-    },
-    {
       "name": "PAG · exportación XML completa",
-      "status": "error",
-      "reason": "500 Server Error: Internal Server Error for url: https://administracion.gob.es/content/sling/endpoints/pag/front-elastic/empleo-elastic/exportar"
+      "status": "ok",
+      "examined": 296,
+      "matched": 10
     },
     {
       "name": "Concello de Vigo · procesos municipales",
