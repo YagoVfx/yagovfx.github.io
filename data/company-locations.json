@@ -10,15 +10,15 @@
       "name": "CD Project",
       "locations": [
         {
-          "city": "Warsaw",
-          "lat": 52.23,
-          "lon": 21.01,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
-        },
-        {
           "city": "Boston",
           "lat": 42.36,
           "lon": -71.06,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
+        },
+        {
+          "city": "Warsaw",
+          "lat": 52.23,
+          "lon": 21.01,
           "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
         },
         {
@@ -337,21 +337,27 @@
       "name": "Ubisoft",
       "locations": [
         {
-          "city": "Toronto",
-          "lat": 43.65,
-          "lon": -79.38,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
           "city": "Montreal",
           "lat": 45.5,
           "lon": -73.57,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
+          "city": "Newcastle",
+          "lat": 54.98,
+          "lon": -1.61,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
           "city": "Paris",
           "lat": 48.86,
           "lon": 2.35,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
+          "city": "Toronto",
+          "lat": 43.65,
+          "lon": -79.38,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -382,12 +388,6 @@
           "city": "Kyiv",
           "lat": 50.45,
           "lon": 30.52,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Newcastle",
-          "lat": 54.98,
-          "lon": -1.61,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -470,15 +470,9 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
-          "city": "Los Angeles",
-          "lat": 34.05,
-          "lon": -118.24,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
-        },
-        {
-          "city": "Seattle",
-          "lat": 47.61,
-          "lon": -122.33,
+          "city": "Austin",
+          "lat": 30.27,
+          "lon": -97.74,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
@@ -488,9 +482,15 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
-          "city": "Austin",
-          "lat": 30.27,
-          "lon": -97.74,
+          "city": "Los Angeles",
+          "lat": 34.05,
+          "lon": -118.24,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
+        },
+        {
+          "city": "Seattle",
+          "lat": 47.61,
+          "lon": -122.33,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
@@ -1022,12 +1022,6 @@
           "city": "São Paulo",
           "lat": -23.55,
           "lon": -46.63,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/hasbro/jobs"
-        },
-        {
-          "city": "Shenzhen",
-          "lat": 22.54,
-          "lon": 114.06,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/hasbro/jobs"
         }
       ]

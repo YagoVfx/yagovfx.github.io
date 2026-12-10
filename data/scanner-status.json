@@ -10,9 +10,9 @@
     "totalPostingsSeen": 0,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 360,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 499,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -23,12 +23,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 0,
-    "totalPostingsSeen": 59,
+    "totalPostingsSeen": 61,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 205,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 296,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -42,9 +42,9 @@
     "totalPostingsSeen": 1,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 789,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 673,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -58,9 +58,9 @@
     "totalPostingsSeen": 3,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 5074,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 4595,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -71,12 +71,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 0,
-    "totalPostingsSeen": 134,
+    "totalPostingsSeen": 132,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 172,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 836,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -90,9 +90,9 @@
     "totalPostingsSeen": 13,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 476,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 897,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -103,12 +103,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 0,
-    "totalPostingsSeen": 9,
+    "totalPostingsSeen": 8,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 671,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 168,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -122,9 +122,9 @@
     "totalPostingsSeen": 7,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 100,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 143,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -135,12 +135,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 4,
-    "totalPostingsSeen": 365,
+    "totalPostingsSeen": 366,
     "needsReview": false,
     "metadataComplete": 25.0,
-    "durationMs": 697,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 901,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -154,9 +154,9 @@
     "totalPostingsSeen": 0,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 50,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 85,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -167,12 +167,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 2,
-    "totalPostingsSeen": 34,
+    "totalPostingsSeen": 35,
     "needsReview": false,
     "metadataComplete": 60.0,
-    "durationMs": 138,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 266,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -186,9 +186,9 @@
     "totalPostingsSeen": 25,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 2179,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 2760,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -202,9 +202,9 @@
     "totalPostingsSeen": 26,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 5272,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 6045,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -214,13 +214,13 @@
     "reliable": true,
     "listingVerified": true,
     "incomplete": false,
-    "jobsFound": 14,
-    "totalPostingsSeen": 234,
+    "jobsFound": 16,
+    "totalPostingsSeen": 244,
     "needsReview": false,
     "metadataComplete": 20.0,
-    "durationMs": 494,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 644,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -234,9 +234,9 @@
     "totalPostingsSeen": 16,
     "needsReview": false,
     "metadataComplete": 0.0,
-    "durationMs": 85,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 140,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -247,24 +247,29 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 3,
-    "totalPostingsSeen": 21,
+    "totalPostingsSeen": 20,
     "needsReview": false,
     "metadataComplete": 20.0,
-    "durationMs": 3159,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 1466,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
     "company": "Blizzard",
-    "status": "error",
+    "status": "ok",
     "ats": "workday",
-    "error": "Workday request failed for https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/Blizzard_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/Blizzard_External_Careers/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    ",
-    "errorKind": "http",
-    "durationMs": 43,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-08T01:47:52Z",
-    "consecutiveFailures": 2
+    "reliable": true,
+    "listingVerified": true,
+    "incomplete": false,
+    "jobsFound": 1,
+    "totalPostingsSeen": 47,
+    "needsReview": false,
+    "metadataComplete": 20.0,
+    "durationMs": 931,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
+    "consecutiveFailures": 0
   },
   {
     "company": "2K",
@@ -274,24 +279,29 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 0,
-    "totalPostingsSeen": 81,
+    "totalPostingsSeen": 77,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 166,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 120,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
     "company": "Activision",
-    "status": "error",
+    "status": "ok",
     "ats": "workday",
-    "error": "Workday request failed for https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs: 429 Client Error: Too Many Requests for url: https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n           ",
-    "errorKind": "http",
-    "durationMs": 34,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-08T01:47:52Z",
-    "consecutiveFailures": 2
+    "reliable": true,
+    "listingVerified": true,
+    "incomplete": false,
+    "jobsFound": 3,
+    "totalPostingsSeen": 58,
+    "needsReview": false,
+    "metadataComplete": 20.0,
+    "durationMs": 2296,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
+    "consecutiveFailures": 0
   },
   {
     "company": "Bungie",
@@ -301,12 +311,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 0,
-    "totalPostingsSeen": 1,
+    "totalPostingsSeen": 2,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 48,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 89,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -320,9 +330,9 @@
     "totalPostingsSeen": 2,
     "needsReview": false,
     "metadataComplete": 0.0,
-    "durationMs": 910,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 712,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -336,9 +346,9 @@
     "totalPostingsSeen": 259,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 113,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 154,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -352,9 +362,9 @@
     "totalPostingsSeen": 16,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 85,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 169,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -368,9 +378,9 @@
     "totalPostingsSeen": 7,
     "needsReview": false,
     "metadataComplete": 60.0,
-    "durationMs": 1226,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 1361,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -384,9 +394,9 @@
     "totalPostingsSeen": 1,
     "needsReview": false,
     "metadataComplete": 60.0,
-    "durationMs": 176,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 441,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -400,9 +410,9 @@
     "totalPostingsSeen": 70,
     "needsReview": false,
     "metadataComplete": 20.0,
-    "durationMs": 1112,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 266,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -416,9 +426,9 @@
     "totalPostingsSeen": 0,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 347,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 733,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -432,9 +442,9 @@
     "totalPostingsSeen": 29,
     "needsReview": false,
     "metadataComplete": 40.0,
-    "durationMs": 230,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 281,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -445,12 +455,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 2,
-    "totalPostingsSeen": 160,
+    "totalPostingsSeen": 165,
     "needsReview": false,
     "metadataComplete": 30.0,
-    "durationMs": 145,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 154,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -464,9 +474,9 @@
     "totalPostingsSeen": 36,
     "needsReview": false,
     "metadataComplete": 20.0,
-    "durationMs": 201,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 298,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -477,12 +487,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 0,
-    "totalPostingsSeen": 13,
+    "totalPostingsSeen": 10,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 53,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 101,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -496,9 +506,9 @@
     "totalPostingsSeen": 15,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 58,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 90,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -512,9 +522,9 @@
     "totalPostingsSeen": 2,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 190,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 1065,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -528,9 +538,9 @@
     "totalPostingsSeen": 8,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 52,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 94,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -544,9 +554,9 @@
     "totalPostingsSeen": 9,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 38,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 1033,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -560,9 +570,9 @@
     "totalPostingsSeen": 2,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 23,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 860,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -576,9 +586,9 @@
     "totalPostingsSeen": 2,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 665,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 171,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -589,12 +599,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 0,
-    "totalPostingsSeen": 5,
+    "totalPostingsSeen": 4,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 42,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 87,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -608,9 +618,9 @@
     "totalPostingsSeen": 11,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 48,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 96,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -621,12 +631,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 6,
-    "totalPostingsSeen": 192,
+    "totalPostingsSeen": 193,
     "needsReview": false,
     "metadataComplete": 23.3,
-    "durationMs": 178,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 194,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -640,9 +650,9 @@
     "totalPostingsSeen": 2,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 48,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 84,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -656,9 +666,9 @@
     "totalPostingsSeen": 11,
     "needsReview": false,
     "metadataComplete": 40.0,
-    "durationMs": 88,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 169,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -672,9 +682,9 @@
     "totalPostingsSeen": 18,
     "needsReview": false,
     "metadataComplete": 66.7,
-    "durationMs": 175,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 279,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -688,9 +698,9 @@
     "totalPostingsSeen": 0,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 56,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 144,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -704,9 +714,9 @@
     "totalPostingsSeen": 1,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 30,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 151,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -717,12 +727,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 3,
-    "totalPostingsSeen": 104,
+    "totalPostingsSeen": 102,
     "needsReview": false,
     "metadataComplete": 53.3,
-    "durationMs": 66,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 105,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -736,9 +746,9 @@
     "totalPostingsSeen": 89,
     "needsReview": false,
     "metadataComplete": 20.0,
-    "durationMs": 99,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 144,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -752,9 +762,9 @@
     "totalPostingsSeen": 1,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 50,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 87,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -765,12 +775,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 0,
-    "totalPostingsSeen": 3,
+    "totalPostingsSeen": 2,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 43,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 86,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -784,9 +794,9 @@
     "totalPostingsSeen": 24,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 2219,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 485,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -800,9 +810,9 @@
     "totalPostingsSeen": 10,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 325,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 282,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -816,9 +826,9 @@
     "totalPostingsSeen": 5,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 27,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 260,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -832,9 +842,9 @@
     "totalPostingsSeen": 5,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 564,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 774,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -845,12 +855,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 0,
-    "totalPostingsSeen": 24,
+    "totalPostingsSeen": 19,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 130,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 278,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -864,9 +874,9 @@
     "totalPostingsSeen": 5,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 100,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 123,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -880,9 +890,9 @@
     "totalPostingsSeen": 0,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 46,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 83,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -896,9 +906,9 @@
     "totalPostingsSeen": 55,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 1193,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 1487,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -912,9 +922,9 @@
     "totalPostingsSeen": 3,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 59,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 88,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -928,9 +938,9 @@
     "totalPostingsSeen": 0,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 106,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 427,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -941,12 +951,12 @@
     "listingVerified": true,
     "incomplete": false,
     "jobsFound": 0,
-    "totalPostingsSeen": 10,
+    "totalPostingsSeen": 12,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 49,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 94,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -960,9 +970,9 @@
     "totalPostingsSeen": 7,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 49,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 88,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -976,21 +986,26 @@
     "totalPostingsSeen": 8,
     "needsReview": false,
     "metadataComplete": 20.0,
-    "durationMs": 62,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 97,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
     "company": "King",
-    "status": "error",
+    "status": "ok",
     "ats": "workday",
-    "error": "Workday request failed for https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/King_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/King_External_Careers/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n",
-    "errorKind": "http",
-    "durationMs": 33,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-08T01:47:52Z",
-    "consecutiveFailures": 2
+    "reliable": true,
+    "listingVerified": true,
+    "incomplete": false,
+    "jobsFound": 0,
+    "totalPostingsSeen": 6,
+    "needsReview": false,
+    "metadataComplete": null,
+    "durationMs": 690,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
+    "consecutiveFailures": 0
   },
   {
     "company": "Rockstar Games",
@@ -1003,9 +1018,9 @@
     "totalPostingsSeen": 15,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 52,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 91,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -1019,9 +1034,9 @@
     "totalPostingsSeen": 0,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 53,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 220,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -1035,9 +1050,9 @@
     "totalPostingsSeen": 0,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 209,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 1063,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -1051,9 +1066,9 @@
     "totalPostingsSeen": 4,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 33,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 480,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -1067,9 +1082,9 @@
     "totalPostingsSeen": 9,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 391,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 299,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -1083,9 +1098,9 @@
     "totalPostingsSeen": 6,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 403,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 541,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -1094,10 +1109,10 @@
     "ats": "mercurysteam",
     "error": "MercurySteam no longer confirms an empty board; review new listing",
     "errorKind": "unknown",
-    "durationMs": 229,
-    "lastAttempt": "2026-12-09T11:00:02Z",
+    "durationMs": 491,
+    "lastAttempt": "2026-12-10T02:50:45Z",
     "lastSuccess": "2026-11-03T00:52:29Z",
-    "consecutiveFailures": 74
+    "consecutiveFailures": 75
   },
   {
     "company": "SNK",
@@ -1110,9 +1125,9 @@
     "totalPostingsSeen": 7,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 86,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 165,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -1126,9 +1141,9 @@
     "totalPostingsSeen": 98,
     "needsReview": false,
     "metadataComplete": 20.0,
-    "durationMs": 1334,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 659,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
@@ -1142,9 +1157,9 @@
     "totalPostingsSeen": 2,
     "needsReview": false,
     "metadataComplete": null,
-    "durationMs": 73,
-    "lastAttempt": "2026-12-09T11:00:02Z",
-    "lastSuccess": "2026-12-09T11:00:02Z",
+    "durationMs": 353,
+    "lastAttempt": "2026-12-10T02:50:45Z",
+    "lastSuccess": "2026-12-10T02:50:45Z",
     "consecutiveFailures": 0
   },
   {
