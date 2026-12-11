@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T22:23:01Z",
-  "durationSec": 41.1,
+  "generatedAt": "2026-12-11T14:49:50Z",
+  "durationSec": 50.0,
   "summary": {
     "activeJobs": 55,
     "officialJobs": 55,
@@ -22,6 +22,15 @@
     "reason": "Catalogo limitado a portales oficiales; agregadores desactivados."
   },
   "history": [
+    {
+      "ranAt": "2026-12-11T14:49:50Z",
+      "durationSec": 50.0,
+      "sourcesOk": 71,
+      "sourcesFailed": 2,
+      "activeJobs": 55,
+      "officialJobs": 55,
+      "aggregatorJobs": 0
+    },
     {
       "ranAt": "2026-12-10T22:23:01Z",
       "durationSec": 41.1,
@@ -189,15 +198,6 @@
       "durationSec": 53.9,
       "sourcesOk": 72,
       "sourcesFailed": 1,
-      "activeJobs": 62,
-      "officialJobs": 62,
-      "aggregatorJobs": 0
-    },
-    {
-      "ranAt": "2026-11-28T07:30:48Z",
-      "durationSec": 35.4,
-      "sourcesOk": 68,
-      "sourcesFailed": 5,
       "activeJobs": 62,
       "officialJobs": 62,
       "aggregatorJobs": 0

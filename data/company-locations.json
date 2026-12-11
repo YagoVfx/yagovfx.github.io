@@ -337,15 +337,9 @@
       "name": "Ubisoft",
       "locations": [
         {
-          "city": "Lyon",
-          "lat": 45.76,
-          "lon": 4.84,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Paris",
-          "lat": 48.86,
-          "lon": 2.35,
+          "city": "Montreal",
+          "lat": 45.5,
+          "lon": -73.57,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -355,9 +349,15 @@
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
-          "city": "Montreal",
-          "lat": 45.5,
-          "lon": -73.57,
+          "city": "Lyon",
+          "lat": 45.76,
+          "lon": 4.84,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
+          "city": "Paris",
+          "lat": 48.86,
+          "lon": 2.35,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -677,12 +677,6 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
         },
         {
-          "city": "Bangalore",
-          "lat": 12.97,
-          "lon": 77.59,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
-        },
-        {
           "city": "Tokyo",
           "lat": 35.68,
           "lon": 139.69,
@@ -704,6 +698,12 @@
           "city": "Culver City",
           "lat": 34.02,
           "lon": -118.4,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
+        },
+        {
+          "city": "Bangalore",
+          "lat": 12.97,
+          "lon": 77.59,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
         },
         {
@@ -810,20 +810,7 @@
     },
     {
       "name": "2K Cloud Chamber",
-      "locations": [
-        {
-          "city": "Montréal",
-          "lat": 45.5,
-          "lon": -73.57,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/cloudchamberen/jobs"
-        },
-        {
-          "city": "Novato",
-          "lat": 38.11,
-          "lon": -122.57,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/cloudchamberen/jobs"
-        }
-      ]
+      "locations": []
     },
     {
       "name": "IO Interactive",
@@ -1303,15 +1290,15 @@
       "name": "People Can Fly",
       "locations": [
         {
-          "city": "Montréal",
-          "lat": 45.5,
-          "lon": -73.57,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/PeopleCanFly/postings?limit=100"
-        },
-        {
           "city": "Warszawa",
           "lat": 52.23,
           "lon": 21.01,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/PeopleCanFly/postings?limit=100"
+        },
+        {
+          "city": "Montréal",
+          "lat": 45.5,
+          "lon": -73.57,
           "evidence": "https://api.smartrecruiters.com/v1/companies/PeopleCanFly/postings?limit=100"
         }
       ]
