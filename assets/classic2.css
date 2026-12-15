@@ -97,6 +97,23 @@
  color:var(--ink);background:var(--veil),var(--c2-wallpaper,url("classic2-ruins.png")) right center/cover fixed,var(--bg);
  font-family:Inter,Arial,sans-serif;
 }
+.c2-active.c2-original :is(#classic2,#postOverlay){
+ isolation:isolate;background:#0d0e15;
+}
+.c2-active.c2-original :is(#classic2,#postOverlay)::before,
+.c2-active.c2-original :is(#classic2,#postOverlay)::after{
+ content:"";position:absolute;inset:0;pointer-events:none;z-index:-1
+}
+.c2-active.c2-original :is(#classic2,#postOverlay)::before{
+ background:var(--c2-scenery) center 65%/cover;filter:grayscale(1) blur(16px);opacity:.18
+}
+.c2-active.c2-original :is(#classic2,#postOverlay)::after{
+ background:url("classic2-landscape.svg") top center/100% max(100svh,51vw) no-repeat,
+ linear-gradient(180deg,#0d0e15 0%,#0d0e15f7 18%,#101119b8 50%,transparent 86%,#0b0c14b8),
+ radial-gradient(ellipse at 75% 83%,#72799455,transparent 58%),linear-gradient(90deg,#0c0d15ad,transparent 70%)
+}
+.c2-active.c2-original.c2-light :is(#classic2,#postOverlay){background:var(--bg)}
+.c2-active.c2-original.c2-light :is(#classic2,#postOverlay)::after{opacity:.15}
 .c2-active.c2-light :is(#classic2,#postOverlay){
  --ink:#181829;--muted:#39394a;--violet:#5832b4;--edge:#36335450;
  --bg:#f4f3fc;--bg2:#fbfafff5;--bg3:#e5e3f6;--line:#3a2a5633;--green:#17622a;

@@ -55,6 +55,10 @@ window.renderClassic2 = function (data, actions) {
   let all=root.dataset.expanded==='true';
   root.releasePlayer?.();
   root.replaceChildren();
+  const original=data.classic2Background==='classic2-original';
+  document.body.classList.toggle('c2-original',original);
+  const scenery=original && valid(companies.find(c=>c.id==='c2')?.thumb);
+  document.body.style.setProperty('--c2-scenery',scenery?'url("'+scenery+'")':'none');
   const scene=valid(data.classic2Background);
   document.body.style.removeProperty('--c2-wallpaper');
   if(scene){
