@@ -337,6 +337,12 @@
       "name": "Ubisoft",
       "locations": [
         {
+          "city": "Pune",
+          "lat": 18.52,
+          "lon": 73.86,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
           "city": "Montreal",
           "lat": 45.5,
           "lon": -73.57,
@@ -352,12 +358,6 @@
           "city": "Lyon",
           "lat": 45.76,
           "lon": 4.84,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Pune",
-          "lat": 18.52,
-          "lon": 73.86,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -779,8 +779,21 @@
       ]
     },
     {
-      "name": "2K Cloud Chamber",
-      "locations": []
+      "name": "Lightkeeper (2K)",
+      "locations": [
+        {
+          "city": "Novato",
+          "lat": 38.11,
+          "lon": -122.57,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/lightkeepercareers/jobs"
+        },
+        {
+          "city": "Montréal",
+          "lat": 45.5,
+          "lon": -73.57,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/lightkeepercareers/jobs"
+        }
+      ]
     },
     {
       "name": "IO Interactive",
@@ -1320,6 +1333,1158 @@
           "evidence": "https://www.rovio.com/game-studios/rovio-barcelona/"
         }
       ]
+    },
+    {
+      "name": "Firesprite",
+      "locations": []
+    },
+    {
+      "name": "Housemarque",
+      "locations": [
+        {
+          "city": "Helsinki",
+          "lat": 60.17,
+          "lon": 24.94,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/housemarque/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Atomic Cartoons",
+      "locations": [
+        {
+          "city": "Vancouver",
+          "lat": 49.28,
+          "lon": -123.12,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/atomiccartoons/jobs"
+        },
+        {
+          "city": "Los Angeles",
+          "lat": 34.05,
+          "lon": -118.24,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/atomiccartoons/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Blur Studio",
+      "locations": []
+    },
+    {
+      "name": "NetEase Games",
+      "locations": [
+        {
+          "city": "Guildford",
+          "lat": 51.24,
+          "lon": -0.57,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/neteasegames/jobs"
+        },
+        {
+          "city": "Singapore",
+          "lat": 1.35,
+          "lon": 103.82,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/neteasegames/jobs"
+        },
+        {
+          "city": "Vancouver",
+          "lat": 49.28,
+          "lon": -123.12,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/neteasegames/jobs"
+        },
+        {
+          "city": "Irvine",
+          "lat": 33.68,
+          "lon": -117.83,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/neteasegames/jobs"
+        },
+        {
+          "city": "Shanghai",
+          "lat": 31.23,
+          "lon": 121.47,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/neteasegames/jobs"
+        }
+      ]
+    },
+    {
+      "name": "KRAFTON",
+      "locations": [
+        {
+          "city": "Seoul",
+          "lat": 37.57,
+          "lon": 126.98,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/krafton/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Dream Games",
+      "locations": [
+        {
+          "city": "Istanbul",
+          "lat": 41.01,
+          "lon": 28.98,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/dreamgames/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Tripledot Studios",
+      "locations": [
+        {
+          "city": "Warsaw",
+          "lat": 52.23,
+          "lon": 21.01,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Berlin",
+          "lat": 52.52,
+          "lon": 13.41,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "London",
+          "lat": 51.51,
+          "lon": -0.13,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Barcelona",
+          "lat": 41.39,
+          "lon": 2.17,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Limassol",
+          "lat": 34.68,
+          "lon": 33.04,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Montreal",
+          "lat": 45.5,
+          "lon": -73.57,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Toronto",
+          "lat": 43.65,
+          "lon": -79.38,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Tel Aviv",
+          "lat": 32.09,
+          "lon": 34.78,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Melbourne",
+          "lat": -37.81,
+          "lon": 144.96,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Dallas",
+          "lat": 32.78,
+          "lon": -96.8,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Nordeus",
+      "locations": []
+    },
+    {
+      "name": "Wooga",
+      "locations": [
+        {
+          "city": "Berlin",
+          "lat": 52.52,
+          "lon": 13.41,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/wooga/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Wildlife Studios",
+      "locations": [
+        {
+          "city": "São Paulo",
+          "lat": -23.55,
+          "lon": -46.63,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/wildlifestudios/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Linden Lab",
+      "locations": [
+        {
+          "city": "San Francisco",
+          "lat": 37.77,
+          "lon": -122.42,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/lindenlab/jobs"
+        }
+      ]
+    },
+    {
+      "name": "PlayQ",
+      "locations": [
+        {
+          "city": "Santa Monica",
+          "lat": 34.02,
+          "lon": -118.49,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/playq/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Jam City",
+      "locations": [
+        {
+          "city": "San Francisco",
+          "lat": 37.77,
+          "lon": -122.42,
+          "evidence": "https://api.lever.co/v0/postings/jamcity?mode=json"
+        },
+        {
+          "city": "Culver City",
+          "lat": 34.02,
+          "lon": -118.4,
+          "evidence": "https://api.lever.co/v0/postings/jamcity?mode=json"
+        },
+        {
+          "city": "Toronto",
+          "lat": 43.65,
+          "lon": -79.38,
+          "evidence": "https://api.lever.co/v0/postings/jamcity?mode=json"
+        }
+      ]
+    },
+    {
+      "name": "VRChat",
+      "locations": []
+    },
+    {
+      "name": "Behaviour Interactive",
+      "locations": [
+        {
+          "city": "Montreal",
+          "lat": 45.5,
+          "lon": -73.57,
+          "evidence": "https://api.lever.co/v0/postings/bhvr?mode=json"
+        }
+      ]
+    },
+    {
+      "name": "Sandbox VR",
+      "locations": [
+        {
+          "city": "San Francisco",
+          "lat": 37.77,
+          "lon": -122.42,
+          "evidence": "https://api.lever.co/v0/postings/sandboxvr?mode=json"
+        },
+        {
+          "city": "Dallas",
+          "lat": 32.78,
+          "lon": -96.8,
+          "evidence": "https://api.lever.co/v0/postings/sandboxvr?mode=json"
+        },
+        {
+          "city": "San Diego",
+          "lat": 32.72,
+          "lon": -117.16,
+          "evidence": "https://api.lever.co/v0/postings/sandboxvr?mode=json"
+        },
+        {
+          "city": "Seattle",
+          "lat": 47.61,
+          "lon": -122.33,
+          "evidence": "https://api.lever.co/v0/postings/sandboxvr?mode=json"
+        },
+        {
+          "city": "Austin",
+          "lat": 30.27,
+          "lon": -97.74,
+          "evidence": "https://api.lever.co/v0/postings/sandboxvr?mode=json"
+        },
+        {
+          "city": "Vancouver",
+          "lat": 49.28,
+          "lon": -123.12,
+          "evidence": "https://api.lever.co/v0/postings/sandboxvr?mode=json"
+        }
+      ]
+    },
+    {
+      "name": "Animoca Brands",
+      "locations": [
+        {
+          "city": "Dubai",
+          "lat": 25.2,
+          "lon": 55.27,
+          "evidence": "https://api.lever.co/v0/postings/animocabrands?mode=json"
+        }
+      ]
+    },
+    {
+      "name": "Immutable",
+      "locations": [
+        {
+          "city": "Sydney",
+          "lat": -33.87,
+          "lon": 151.21,
+          "evidence": "https://api.lever.co/v0/postings/immutable?mode=json"
+        }
+      ]
+    },
+    {
+      "name": "Sperasoft",
+      "locations": [
+        {
+          "city": "Warsaw",
+          "lat": 52.23,
+          "lon": 21.01,
+          "evidence": "https://apply.workable.com/api/v1/widget/accounts/sperasoft?details=true"
+        },
+        {
+          "city": "Bucharest",
+          "lat": 44.43,
+          "lon": 26.1,
+          "evidence": "https://apply.workable.com/api/v1/widget/accounts/sperasoft?details=true"
+        }
+      ]
+    },
+    {
+      "name": "Testronic",
+      "locations": [
+        {
+          "city": "Warsaw",
+          "lat": 52.23,
+          "lon": 21.01,
+          "evidence": "https://apply.workable.com/api/v1/widget/accounts/testronic?details=true"
+        },
+        {
+          "city": "London",
+          "lat": 51.51,
+          "lon": -0.13,
+          "evidence": "https://apply.workable.com/api/v1/widget/accounts/testronic?details=true"
+        }
+      ]
+    },
+    {
+      "name": "Supermassive Games",
+      "locations": [
+        {
+          "city": "Guildford",
+          "lat": 51.24,
+          "lon": -0.57,
+          "evidence": "https://apply.workable.com/api/v1/widget/accounts/supermassive-games?details=true"
+        }
+      ]
+    },
+    {
+      "name": "Climax Studios",
+      "locations": []
+    },
+    {
+      "name": "Double Eleven",
+      "locations": [
+        {
+          "city": "Kuala Lumpur",
+          "lat": 3.14,
+          "lon": 101.69,
+          "evidence": "https://apply.workable.com/api/v1/widget/accounts/double-eleven?details=true"
+        }
+      ]
+    },
+    {
+      "name": "Bigger Games",
+      "locations": []
+    },
+    {
+      "name": "FS Studio",
+      "locations": []
+    },
+    {
+      "name": "Gardens Interactive",
+      "locations": []
+    },
+    {
+      "name": "Promise Studios",
+      "locations": []
+    },
+    {
+      "name": "Runway",
+      "locations": []
+    },
+    {
+      "name": "Stellar Entertainment Software Ltd",
+      "locations": []
+    },
+    {
+      "name": "Supercell",
+      "locations": []
+    },
+    {
+      "name": "thatgamecompany",
+      "locations": []
+    },
+    {
+      "name": "Voldex Games",
+      "locations": []
+    },
+    {
+      "name": "Wolfjaw Studios",
+      "locations": []
+    },
+    {
+      "name": "Bandai Namco Entertainment America Inc.",
+      "locations": [
+        {
+          "city": "Irvine",
+          "lat": 33.68,
+          "lon": -117.83,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/bandainamco/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Digital Eclipse Entertainment Partners",
+      "locations": []
+    },
+    {
+      "name": "KRAFTON Americas",
+      "locations": []
+    },
+    {
+      "name": "KRAFTON Montréal Studio",
+      "locations": [
+        {
+          "city": "Montreal",
+          "lat": 45.5,
+          "lon": -73.57,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/studiokraftonboard/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Mojang Studios",
+      "locations": [
+        {
+          "city": "Stockholm",
+          "lat": 59.33,
+          "lon": 18.07,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/mojangab/jobs"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation Global",
+      "locations": [
+        {
+          "city": "Seoul",
+          "lat": 37.57,
+          "lon": 126.98,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs"
+        },
+        {
+          "city": "San Mateo",
+          "lat": 37.56,
+          "lon": -122.33,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs"
+        },
+        {
+          "city": "San Diego",
+          "lat": 32.72,
+          "lon": -117.16,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs"
+        },
+        {
+          "city": "London",
+          "lat": 51.51,
+          "lon": -0.13,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs"
+        },
+        {
+          "city": "Austin",
+          "lat": 30.27,
+          "lon": -97.74,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs"
+        },
+        {
+          "city": "Montreal",
+          "lat": 45.5,
+          "lon": -73.57,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs"
+        },
+        {
+          "city": "Los Angeles",
+          "lat": 34.05,
+          "lon": -118.24,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs"
+        },
+        {
+          "city": "Helsinki",
+          "lat": 60.17,
+          "lon": 24.94,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs"
+        },
+        {
+          "city": "Singapore",
+          "lat": 1.35,
+          "lon": 103.82,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs"
+        },
+        {
+          "city": "Tokyo",
+          "lat": 35.68,
+          "lon": 139.69,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs"
+        },
+        {
+          "city": "Berlin",
+          "lat": 52.52,
+          "lon": 13.41,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Sony Interactive Entertainment Inc.",
+      "locations": [
+        {
+          "city": "Tokyo",
+          "lat": 35.68,
+          "lon": 139.69,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/siei/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Sony Pictures Animation",
+      "locations": [
+        {
+          "city": "Los Angeles",
+          "lat": 34.05,
+          "lon": -118.24,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonypicturesanimation/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Sony Pictures Imageworks",
+      "locations": [
+        {
+          "city": "Montréal",
+          "lat": 45.5,
+          "lon": -73.57,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonypicturesimageworks/jobs"
+        },
+        {
+          "city": "Vancouver",
+          "lat": 49.28,
+          "lon": -123.12,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonypicturesimageworks/jobs"
+        },
+        {
+          "city": "Los Angeles",
+          "lat": 34.05,
+          "lon": -118.24,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/sonypicturesimageworks/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Take-Two Interactive Software, Inc.",
+      "locations": [
+        {
+          "city": "Austin",
+          "lat": 30.27,
+          "lon": -97.74,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
+        },
+        {
+          "city": "Bangalore",
+          "lat": 12.97,
+          "lon": 77.59,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
+        },
+        {
+          "city": "New York",
+          "lat": 40.71,
+          "lon": -74.01,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
+        },
+        {
+          "city": "Novato",
+          "lat": 38.11,
+          "lon": -122.57,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
+        },
+        {
+          "city": "Toronto",
+          "lat": 43.65,
+          "lon": -79.38,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
+        },
+        {
+          "city": "London",
+          "lat": 51.51,
+          "lon": -0.13,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
+        }
+      ]
+    },
+    {
+      "name": "That's No Moon Entertainment",
+      "locations": [
+        {
+          "city": "Los Angeles",
+          "lat": 34.05,
+          "lon": -118.24,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/thatsnomoonentertainment/jobs"
+        }
+      ]
+    },
+    {
+      "name": "The Pokémon Company International",
+      "locations": [
+        {
+          "city": "Bellevue",
+          "lat": 47.61,
+          "lon": -122.2,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/pokemoncareers/jobs"
+        },
+        {
+          "city": "London",
+          "lat": 51.51,
+          "lon": -0.13,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/pokemoncareers/jobs"
+        },
+        {
+          "city": "Redmond",
+          "lat": 47.67,
+          "lon": -122.12,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/pokemoncareers/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Wargaming",
+      "locations": [
+        {
+          "city": "Berlin",
+          "lat": 52.52,
+          "lon": 13.41,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/wargamingen/jobs"
+        },
+        {
+          "city": "Kyiv",
+          "lat": 50.45,
+          "lon": 30.52,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/wargamingen/jobs"
+        },
+        {
+          "city": "Austin",
+          "lat": 30.27,
+          "lon": -97.74,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/wargamingen/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Zynga",
+      "locations": [
+        {
+          "city": "Barcelona",
+          "lat": 41.39,
+          "lon": 2.17,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/zyngacareers/jobs"
+        },
+        {
+          "city": "Toronto",
+          "lat": 43.65,
+          "lon": -79.38,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/zyngacareers/jobs"
+        },
+        {
+          "city": "London",
+          "lat": 51.51,
+          "lon": -0.13,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/zyngacareers/jobs"
+        },
+        {
+          "city": "Austin",
+          "lat": 30.27,
+          "lon": -97.74,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/zyngacareers/jobs"
+        },
+        {
+          "city": "Bengaluru",
+          "lat": 12.97,
+          "lon": 77.59,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/zyngacareers/jobs"
+        },
+        {
+          "city": "Istanbul",
+          "lat": 41.01,
+          "lon": 28.98,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/zyngacareers/jobs"
+        },
+        {
+          "city": "Carlsbad",
+          "lat": 33.16,
+          "lon": -117.35,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/zyngacareers/jobs"
+        },
+        {
+          "city": "Helsinki",
+          "lat": 60.17,
+          "lon": 24.94,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/zyngacareers/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Avalanche Studios Group",
+      "locations": [
+        {
+          "city": "Malmö",
+          "lat": 55.61,
+          "lon": 13.0,
+          "evidence": "https://api.lever.co/v0/postings/avalanchestudios?mode=json"
+        }
+      ]
+    },
+    {
+      "name": "Kolibri Games",
+      "locations": [
+        {
+          "city": "Berlin",
+          "lat": 52.52,
+          "lon": 13.41,
+          "evidence": "https://api.lever.co/v0/postings/kolibrigames?mode=json"
+        }
+      ]
+    },
+    {
+      "name": "Skydance",
+      "locations": [
+        {
+          "city": "Madrid",
+          "lat": 40.42,
+          "lon": -3.7,
+          "evidence": "https://api.lever.co/v0/postings/skydance?mode=json"
+        }
+      ]
+    },
+    {
+      "name": "Spyke Games",
+      "locations": [
+        {
+          "city": "Istanbul",
+          "lat": 41.01,
+          "lon": 28.98,
+          "evidence": "https://api.lever.co/v0/postings/spyke-games?mode=json"
+        }
+      ]
+    },
+    {
+      "name": "Ryse Up Studios",
+      "locations": [
+        {
+          "city": "Lyon",
+          "lat": 45.76,
+          "lon": 4.84,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/ryseupstudios/postings?limit=100"
+        }
+      ]
+    },
+    {
+      "name": "Tactical Adventures",
+      "locations": []
+    },
+    {
+      "name": "Bigpoint",
+      "locations": [
+        {
+          "city": "Hamburg",
+          "lat": 53.55,
+          "lon": 9.99,
+          "evidence": "https://bigpoint.jobs.personio.de/xml?language=en"
+        }
+      ]
+    },
+    {
+      "name": "Competition Company",
+      "locations": []
+    },
+    {
+      "name": "Playa Games",
+      "locations": []
+    },
+    {
+      "name": "INSTINCT3",
+      "locations": [
+        {
+          "city": "Berlin",
+          "lat": 52.52,
+          "lon": 13.41,
+          "evidence": "https://instinct3.jobs.personio.de/xml?language=en"
+        }
+      ]
+    },
+    {
+      "name": "Twin Harbour Interactive",
+      "locations": []
+    },
+    {
+      "name": "united games",
+      "locations": []
+    },
+    {
+      "name": "Bespoke Pixel",
+      "locations": []
+    },
+    {
+      "name": "Tanglewood Games",
+      "locations": []
+    },
+    {
+      "name": "Awaceb",
+      "locations": []
+    },
+    {
+      "name": "Absurd Ventures",
+      "locations": [
+        {
+          "city": "Santa Monica",
+          "lat": 34.02,
+          "lon": -118.49,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/absurdventures/jobs"
+        }
+      ]
+    },
+    {
+      "name": "Eleventh Hour Games",
+      "locations": []
+    },
+    {
+      "name": "Fire Hose Games",
+      "locations": [
+        {
+          "city": "Boston",
+          "lat": 42.36,
+          "lon": -71.06,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/FireHoseGames/postings?limit=100"
+        }
+      ]
+    },
+    {
+      "name": "Ghost Story Games",
+      "locations": []
+    },
+    {
+      "name": "teamLFG",
+      "locations": []
+    },
+    {
+      "name": "OmniCraft Labs",
+      "locations": [
+        {
+          "city": "Seoul",
+          "lat": 37.57,
+          "lon": 126.98,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/omnicraftlabs/jobs"
+        }
+      ]
+    },
+    {
+      "name": "THQ Nordic",
+      "locations": []
+    },
+    {
+      "name": "MADFINGER Games",
+      "locations": []
+    },
+    {
+      "name": "Funday Games",
+      "locations": []
+    },
+    {
+      "name": "LEGO Digital Play",
+      "locations": []
+    },
+    {
+      "name": "Raw Power Games",
+      "locations": []
+    },
+    {
+      "name": "Drama Studios",
+      "locations": []
+    },
+    {
+      "name": "Crytek",
+      "locations": []
+    },
+    {
+      "name": "kaleidoscube",
+      "locations": []
+    },
+    {
+      "name": "welevel Studios",
+      "locations": []
+    },
+    {
+      "name": "Gaijin Entertainment",
+      "locations": []
+    },
+    {
+      "name": "VOID Interactive",
+      "locations": []
+    },
+    {
+      "name": "Nordcurrent",
+      "locations": []
+    },
+    {
+      "name": "Paradox Interactive",
+      "locations": []
+    },
+    {
+      "name": "Byte Barrel",
+      "locations": []
+    },
+    {
+      "name": "Donkey Crew",
+      "locations": []
+    },
+    {
+      "name": "Enjoy Studio",
+      "locations": []
+    },
+    {
+      "name": "QLOC",
+      "locations": []
+    },
+    {
+      "name": "Rebel Wolves",
+      "locations": []
+    },
+    {
+      "name": "Mad Head Games",
+      "locations": []
+    },
+    {
+      "name": "Coffee Stain",
+      "locations": []
+    },
+    {
+      "name": "GeoGuessr",
+      "locations": []
+    },
+    {
+      "name": "Goodbye Kansas Studios",
+      "locations": []
+    },
+    {
+      "name": "Stunlock Studios",
+      "locations": []
+    },
+    {
+      "name": "Kepler Interactive",
+      "locations": []
+    },
+    {
+      "name": "Kinetic Games",
+      "locations": []
+    },
+    {
+      "name": "Playground Games",
+      "locations": []
+    },
+    {
+      "name": "Slug Disco",
+      "locations": []
+    },
+    {
+      "name": "Sports Interactive",
+      "locations": []
+    },
+    {
+      "name": "Steel City Interactive",
+      "locations": []
+    },
+    {
+      "name": "Frima Studio",
+      "locations": []
+    },
+    {
+      "name": "Haven Studios",
+      "locations": []
+    },
+    {
+      "name": "Adhoc Studio",
+      "locations": []
+    },
+    {
+      "name": "Gunfire Games",
+      "locations": []
+    },
+    {
+      "name": "Retro Studios",
+      "locations": []
+    },
+    {
+      "name": "Saber Interactive",
+      "locations": []
+    },
+    {
+      "name": "Unknown Worlds Entertainment",
+      "locations": []
+    },
+    {
+      "name": "Valve",
+      "locations": []
+    },
+    {
+      "name": "Agate",
+      "locations": []
+    },
+    {
+      "name": "Compile Heart",
+      "locations": []
+    },
+    {
+      "name": "Airship Interactive",
+      "locations": []
+    },
+    {
+      "name": "Cast Iron Games",
+      "locations": []
+    },
+    {
+      "name": "Elephant Games",
+      "locations": []
+    },
+    {
+      "name": "Goodgame Studios",
+      "locations": []
+    },
+    {
+      "name": "Hello Games",
+      "locations": []
+    },
+    {
+      "name": "Mythical Games",
+      "locations": []
+    },
+    {
+      "name": "Silent Games",
+      "locations": [
+        {
+          "city": "Newcastle",
+          "lat": 54.98,
+          "lon": -1.61,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/silentgames/postings?limit=100"
+        }
+      ]
+    },
+    {
+      "name": "Skyhook Games Studio",
+      "locations": []
+    },
+    {
+      "name": "Trailmix Games",
+      "locations": []
+    },
+    {
+      "name": "Meeple Corp",
+      "locations": []
+    },
+    {
+      "name": "The Artistocrats",
+      "locations": []
+    },
+    {
+      "name": "Keen Software House",
+      "locations": []
+    },
+    {
+      "name": "Finitude",
+      "locations": []
+    },
+    {
+      "name": "gameXcite",
+      "locations": []
+    },
+    {
+      "name": "KING Art Games",
+      "locations": []
+    },
+    {
+      "name": "Jyamma Games",
+      "locations": []
+    },
+    {
+      "name": "Lion Castle Entertainment",
+      "locations": []
+    },
+    {
+      "name": "Bullets Forge",
+      "locations": []
+    },
+    {
+      "name": "Inverge Studios",
+      "locations": []
+    },
+    {
+      "name": "Ichigoichie",
+      "locations": []
+    },
+    {
+      "name": "Kwalee",
+      "locations": []
+    },
+    {
+      "name": "Playstack",
+      "locations": []
+    },
+    {
+      "name": "Secret Mode",
+      "locations": []
+    },
+    {
+      "name": "Beamdog",
+      "locations": []
+    },
+    {
+      "name": "Firaxis Games",
+      "locations": []
+    },
+    {
+      "name": "Streamline Studios",
+      "locations": []
+    },
+    {
+      "name": "ARVORE Immersive Experiences",
+      "locations": []
+    },
+    {
+      "name": "Fair Play Labs",
+      "locations": []
+    },
+    {
+      "name": "Steer Studios",
+      "locations": []
+    },
+    {
+      "name": "Whimsy Games",
+      "locations": []
     },
     {
       "name": "Hexworks",

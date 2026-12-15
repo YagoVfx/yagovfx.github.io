@@ -192,12 +192,12 @@
     }
   },
   {
-    "name": "2K Cloud Chamber",
-    "careersUrl": "https://job-boards.greenhouse.io/cloudchamberen",
+    "name": "Lightkeeper (2K)",
+    "careersUrl": "https://job-boards.greenhouse.io/lightkeepercareers",
     "type": "greenhouse",
     "sourceEvidence": {
-      "url": "https://2k.com/studios/cloud-chamber/careers/",
-      "verifiedAt": "2026-10-23",
+      "url": "https://newsroom-uk.2k.com/news/a-new-era-of-bioshock-begins-now",
+      "verifiedAt": "2026-12-15",
       "method": "Official employer page, embedded board identifier, or employer identity in ATS postings verified live"
     }
   },
@@ -628,6 +628,1386 @@
       "url": "https://www.rovio.com/game-studios/rovio-barcelona/",
       "verifiedAt": "2026-10-24",
       "method": "Official employer website links this public careers listing"
+    }
+  },
+  {
+    "name": "Firesprite",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/firesprite",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/firesprite",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Housemarque",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/housemarque",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/housemarque",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Atomic Cartoons",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/atomiccartoons",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/atomiccartoons",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Blur Studio",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/blurstudio",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/blurstudio",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "NetEase Games",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/neteasegames",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/neteasegames",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "KRAFTON",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/krafton",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/krafton",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Dream Games",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/dreamgames",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/dreamgames",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Tripledot Studios",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/tripledotstudios",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/tripledotstudios",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Nordeus",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/nordeus",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/nordeus",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Wooga",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/wooga",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/wooga",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Wildlife Studios",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/wildlifestudios",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/wildlifestudios",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Linden Lab",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/lindenlab",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/lindenlab",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "PlayQ",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/playq",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/playq",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Jam City",
+    "type": "lever",
+    "careersUrl": "https://jobs.lever.co/jamcity",
+    "sourceEvidence": {
+      "url": "https://jobs.lever.co/jamcity",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "VRChat",
+    "type": "lever",
+    "careersUrl": "https://jobs.lever.co/vrchat",
+    "sourceEvidence": {
+      "url": "https://jobs.lever.co/vrchat",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Behaviour Interactive",
+    "type": "lever",
+    "careersUrl": "https://jobs.lever.co/bhvr",
+    "sourceEvidence": {
+      "url": "https://jobs.lever.co/bhvr",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Sandbox VR",
+    "type": "lever",
+    "careersUrl": "https://jobs.lever.co/sandboxvr",
+    "sourceEvidence": {
+      "url": "https://jobs.lever.co/sandboxvr",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Animoca Brands",
+    "type": "lever",
+    "careersUrl": "https://jobs.lever.co/animocabrands",
+    "sourceEvidence": {
+      "url": "https://jobs.lever.co/animocabrands",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Immutable",
+    "type": "lever",
+    "careersUrl": "https://jobs.lever.co/immutable",
+    "sourceEvidence": {
+      "url": "https://jobs.lever.co/immutable",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Sperasoft",
+    "type": "workable",
+    "careersUrl": "https://apply.workable.com/sperasoft",
+    "sourceEvidence": {
+      "url": "https://apply.workable.com/sperasoft",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Testronic",
+    "type": "workable",
+    "careersUrl": "https://apply.workable.com/testronic",
+    "sourceEvidence": {
+      "url": "https://apply.workable.com/testronic",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Supermassive Games",
+    "type": "workable",
+    "careersUrl": "https://apply.workable.com/supermassive-games",
+    "sourceEvidence": {
+      "url": "https://apply.workable.com/supermassive-games",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Climax Studios",
+    "type": "workable",
+    "careersUrl": "https://apply.workable.com/climax-studios",
+    "sourceEvidence": {
+      "url": "https://apply.workable.com/climax-studios",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Double Eleven",
+    "type": "workable",
+    "careersUrl": "https://apply.workable.com/double-eleven",
+    "sourceEvidence": {
+      "url": "https://apply.workable.com/double-eleven",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Bigger Games",
+    "type": "ashby",
+    "careersUrl": "https://jobs.ashbyhq.com/biggergames",
+    "sourceEvidence": {
+      "url": "https://jobs.ashbyhq.com/biggergames",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "FS Studio",
+    "type": "ashby",
+    "careersUrl": "https://jobs.ashbyhq.com/fs-studio",
+    "sourceEvidence": {
+      "url": "https://jobs.ashbyhq.com/fs-studio",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Gardens Interactive",
+    "type": "ashby",
+    "careersUrl": "https://jobs.ashbyhq.com/gardens",
+    "sourceEvidence": {
+      "url": "https://jobs.ashbyhq.com/gardens",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Promise Studios",
+    "type": "ashby",
+    "careersUrl": "https://jobs.ashbyhq.com/promise-studios",
+    "sourceEvidence": {
+      "url": "https://jobs.ashbyhq.com/promise-studios",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Runway",
+    "type": "ashby",
+    "careersUrl": "https://jobs.ashbyhq.com/runway-ml",
+    "sourceEvidence": {
+      "url": "https://jobs.ashbyhq.com/runway-ml",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Stellar Entertainment Software Ltd",
+    "type": "ashby",
+    "careersUrl": "https://jobs.ashbyhq.com/stellarentertainment",
+    "sourceEvidence": {
+      "url": "https://jobs.ashbyhq.com/stellarentertainment",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Supercell",
+    "type": "ashby",
+    "careersUrl": "https://jobs.ashbyhq.com/supercell",
+    "sourceEvidence": {
+      "url": "https://jobs.ashbyhq.com/supercell",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "thatgamecompany",
+    "type": "ashby",
+    "careersUrl": "https://jobs.ashbyhq.com/thatgamecompany",
+    "sourceEvidence": {
+      "url": "https://jobs.ashbyhq.com/thatgamecompany",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Voldex Games",
+    "type": "ashby",
+    "careersUrl": "https://jobs.ashbyhq.com/voldex",
+    "sourceEvidence": {
+      "url": "https://jobs.ashbyhq.com/voldex",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Wolfjaw Studios",
+    "type": "ashby",
+    "careersUrl": "https://jobs.ashbyhq.com/wolfjaw-careers",
+    "sourceEvidence": {
+      "url": "https://jobs.ashbyhq.com/wolfjaw-careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Bandai Namco Entertainment America Inc.",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/bandainamco",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/bandainamco",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Digital Eclipse Entertainment Partners",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/digitaleclipse",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/digitaleclipse",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "KRAFTON Americas",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/kraftonamericas",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/kraftonamericas",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "KRAFTON Montréal Studio",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/studiokraftonboard",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/studiokraftonboard",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Mojang Studios",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/mojangab",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/mojangab",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "PlayStation Global",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Sony Interactive Entertainment Inc.",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/siei",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/siei",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Sony Pictures Animation",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/sonypicturesanimation",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/sonypicturesanimation",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Sony Pictures Imageworks",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/sonypicturesimageworks",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/sonypicturesimageworks",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Take-Two Interactive Software, Inc.",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/taketwo",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/taketwo",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "That's No Moon Entertainment",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/thatsnomoonentertainment",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/thatsnomoonentertainment",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "The Pokémon Company International",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/pokemoncareers",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/pokemoncareers",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Wargaming",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/wargamingen",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/wargamingen",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Zynga",
+    "type": "greenhouse",
+    "careersUrl": "https://job-boards.greenhouse.io/zyngacareers",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/zyngacareers",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Avalanche Studios Group",
+    "type": "lever",
+    "careersUrl": "https://jobs.lever.co/avalanchestudios",
+    "sourceEvidence": {
+      "url": "https://jobs.lever.co/avalanchestudios",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Kolibri Games",
+    "type": "lever",
+    "careersUrl": "https://jobs.lever.co/kolibrigames",
+    "sourceEvidence": {
+      "url": "https://jobs.lever.co/kolibrigames",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Skydance",
+    "type": "lever",
+    "careersUrl": "https://jobs.lever.co/skydance",
+    "sourceEvidence": {
+      "url": "https://jobs.lever.co/skydance",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Spyke Games",
+    "type": "lever",
+    "careersUrl": "https://jobs.lever.co/spyke-games",
+    "sourceEvidence": {
+      "url": "https://jobs.lever.co/spyke-games",
+      "verifiedAt": "2026-12-15",
+      "method": "Public employer board with active listings"
+    }
+  },
+  {
+    "name": "Ryse Up Studios",
+    "careersUrl": "https://jobs.smartrecruiters.com/ryseupstudios",
+    "type": "smartrecruiters",
+    "sourceEvidence": {
+      "url": "https://jobs.smartrecruiters.com/ryseupstudios",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Tactical Adventures",
+    "careersUrl": "https://tacticaladventures.teamtailor.com/",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://tacticaladventures.teamtailor.com/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Bigpoint",
+    "careersUrl": "https://bigpoint.jobs.personio.de/",
+    "type": "personio",
+    "sourceEvidence": {
+      "url": "https://bigpoint.jobs.personio.de/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Competition Company",
+    "careersUrl": "https://competition-company-gmbh.jobs.personio.de/",
+    "type": "personio",
+    "sourceEvidence": {
+      "url": "https://competition-company-gmbh.jobs.personio.de/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Playa Games",
+    "careersUrl": "https://playagames.teamtailor.com/jobs",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://playagames.teamtailor.com/jobs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "INSTINCT3",
+    "careersUrl": "https://instinct3.jobs.personio.de/",
+    "type": "personio",
+    "sourceEvidence": {
+      "url": "https://instinct3.jobs.personio.de/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Twin Harbour Interactive",
+    "careersUrl": "https://twinharbour.teamtailor.com/jobs",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://twinharbour.teamtailor.com/jobs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "united games",
+    "careersUrl": "https://unitedgames.jobs.personio.de/",
+    "type": "personio",
+    "sourceEvidence": {
+      "url": "https://unitedgames.jobs.personio.de/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Bespoke Pixel",
+    "careersUrl": "https://bespokepixel.teamtailor.com/jobs",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://bespokepixel.teamtailor.com/jobs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Tanglewood Games",
+    "careersUrl": "https://tanglewoodgameslive-1744291072.teamtailor.com/",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://tanglewoodgameslive-1744291072.teamtailor.com/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Awaceb",
+    "careersUrl": "https://awaceb.teamtailor.com/",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://awaceb.teamtailor.com/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Absurd Ventures",
+    "careersUrl": "https://job-boards.greenhouse.io/absurdventures",
+    "type": "greenhouse",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/absurdventures",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Eleventh Hour Games",
+    "careersUrl": "https://job-boards.greenhouse.io/eleventhhourgames",
+    "type": "greenhouse",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/eleventhhourgames",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Fire Hose Games",
+    "careersUrl": "https://careers.smartrecruiters.com/FireHoseGames",
+    "type": "smartrecruiters",
+    "sourceEvidence": {
+      "url": "https://careers.smartrecruiters.com/FireHoseGames",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Ghost Story Games",
+    "careersUrl": "https://job-boards.greenhouse.io/gsgcareers",
+    "type": "greenhouse",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/gsgcareers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "teamLFG",
+    "careersUrl": "https://job-boards.greenhouse.io/teamlfg",
+    "type": "greenhouse",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/teamlfg",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "OmniCraft Labs",
+    "careersUrl": "https://job-boards.greenhouse.io/omnicraftlabs",
+    "type": "greenhouse",
+    "sourceEvidence": {
+      "url": "https://job-boards.greenhouse.io/omnicraftlabs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "THQ Nordic",
+    "careersUrl": "https://thqnordic.com/company/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://thqnordic.com/company/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "MADFINGER Games",
+    "careersUrl": "https://www.madfingergames.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.madfingergames.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Funday Games",
+    "careersUrl": "https://joinus.fundaygames.dk",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://joinus.fundaygames.dk",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "LEGO Digital Play",
+    "careersUrl": "https://careers.legodigitalplay.com",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://careers.legodigitalplay.com",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Raw Power Games",
+    "careersUrl": "https://careers.rawpowergames.com",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://careers.rawpowergames.com",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Drama Studios",
+    "careersUrl": "https://studiosdrama.com/career/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://studiosdrama.com/career/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Crytek",
+    "careersUrl": "https://www.crytek.com/career",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.crytek.com/career",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "kaleidoscube",
+    "careersUrl": "https://www.kaleidoscube.com/jobs",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.kaleidoscube.com/jobs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "welevel Studios",
+    "careersUrl": "https://career.welevel.com/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://career.welevel.com/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Gaijin Entertainment",
+    "careersUrl": "https://gaijinent.com/job",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://gaijinent.com/job",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "VOID Interactive",
+    "careersUrl": "https://voidinteractive.net/careers/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://voidinteractive.net/careers/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Nordcurrent",
+    "careersUrl": "https://nordcurrent.com/jobs/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://nordcurrent.com/jobs/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Paradox Interactive",
+    "careersUrl": "https://career.paradoxplaza.com",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://career.paradoxplaza.com",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Byte Barrel",
+    "careersUrl": "https://bytebarrel.com/careers/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://bytebarrel.com/careers/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Donkey Crew",
+    "careersUrl": "https://www.donkey.team/jobs",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.donkey.team/jobs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Enjoy Studio",
+    "careersUrl": "https://www.skillshot.pl/users/6770",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.skillshot.pl/users/6770",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "QLOC",
+    "careersUrl": "https://q-loc.com/career",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://q-loc.com/career",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Rebel Wolves",
+    "careersUrl": "https://rebel-wolves.com/en/join-us",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://rebel-wolves.com/en/join-us",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Mad Head Games",
+    "careersUrl": "https://www.madheadgames.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.madheadgames.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Coffee Stain",
+    "careersUrl": "https://jobs.coffeestain.com",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://jobs.coffeestain.com",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "GeoGuessr",
+    "careersUrl": "https://career.geoguessr.com",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://career.geoguessr.com",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Goodbye Kansas Studios",
+    "careersUrl": "https://career.goodbyekansas.com",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://career.goodbyekansas.com",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Stunlock Studios",
+    "careersUrl": "https://www.stunlock.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.stunlock.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Kepler Interactive",
+    "careersUrl": "https://careers.kepler-interactive.com",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://careers.kepler-interactive.com",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Kinetic Games",
+    "careersUrl": "https://ats.rippling.com/en-GB/kinetic-games-careers/jobs",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://ats.rippling.com/en-GB/kinetic-games-careers/jobs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Playground Games",
+    "careersUrl": "https://www.playground-games.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.playground-games.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Slug Disco",
+    "careersUrl": "https://slugdisco.com/category/jobs/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://slugdisco.com/category/jobs/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Sports Interactive",
+    "careersUrl": "https://www.sigames.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.sigames.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Steel City Interactive",
+    "careersUrl": "https://careers.steelcityinteractive.co.uk",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://careers.steelcityinteractive.co.uk",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Frima Studio",
+    "careersUrl": "https://www.frimastudio.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.frimastudio.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Haven Studios",
+    "careersUrl": "https://www.havenstudios.com/en/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.havenstudios.com/en/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Adhoc Studio",
+    "careersUrl": "https://careers.adhocla.com",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://careers.adhocla.com",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Gunfire Games",
+    "careersUrl": "https://gunfiregames.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://gunfiregames.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Retro Studios",
+    "careersUrl": "https://www.retrostudios.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.retrostudios.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Saber Interactive",
+    "careersUrl": "https://saber.games/careers/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://saber.games/careers/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Unknown Worlds Entertainment",
+    "careersUrl": "https://unknownworlds.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://unknownworlds.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Valve",
+    "careersUrl": "https://www.valvesoftware.com/en/jobs",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.valvesoftware.com/en/jobs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Agate",
+    "careersUrl": "https://www.agate.id/career",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.agate.id/career",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Compile Heart",
+    "careersUrl": "https://www.ideaf.co.jp/recruit",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.ideaf.co.jp/recruit",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Airship Interactive",
+    "careersUrl": "https://careers.airshipinteractive.com",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://careers.airshipinteractive.com",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Cast Iron Games",
+    "careersUrl": "https://careers.castirongames.com",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://careers.castirongames.com",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Elephant Games",
+    "careersUrl": "https://elephant-games.com/career/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://elephant-games.com/career/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Goodgame Studios",
+    "careersUrl": "https://goodgamestudios.teamtailor.com/jobs",
+    "type": "teamtailor",
+    "sourceEvidence": {
+      "url": "https://goodgamestudios.teamtailor.com/jobs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Hello Games",
+    "careersUrl": "https://hellogames.org/join-us",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://hellogames.org/join-us",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Mythical Games",
+    "careersUrl": "https://mythicalgames.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://mythicalgames.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Silent Games",
+    "careersUrl": "https://careers.smartrecruiters.com/silentgames",
+    "type": "smartrecruiters",
+    "sourceEvidence": {
+      "url": "https://careers.smartrecruiters.com/silentgames",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Skyhook Games Studio",
+    "careersUrl": "https://skyhookgames.com/game-careers/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://skyhookgames.com/game-careers/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Trailmix Games",
+    "careersUrl": "https://www.trailmixgames.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.trailmixgames.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Meeple Corp",
+    "careersUrl": "https://meeplecorp.com/careers/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://meeplecorp.com/careers/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "The Artistocrats",
+    "careersUrl": "https://www.the-artistocrats.com/jobs",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.the-artistocrats.com/jobs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Keen Software House",
+    "careersUrl": "https://www.keenswh.com/careers/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.keenswh.com/careers/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Finitude",
+    "careersUrl": "https://www.finitude.dev/careers/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.finitude.dev/careers/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "gameXcite",
+    "careersUrl": "https://www.gamexcite.de/jobs",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.gamexcite.de/jobs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "KING Art Games",
+    "careersUrl": "https://king-art-gmbh.jobs.personio.com",
+    "type": "personio",
+    "sourceEvidence": {
+      "url": "https://www.kingart-games.com/jobs",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Jyamma Games",
+    "careersUrl": "https://jyammagames.com/careersjyamma/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://jyammagames.com/careersjyamma/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Lion Castle Entertainment",
+    "careersUrl": "https://www.lion-castle.com/career/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.lion-castle.com/career/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Bullets Forge",
+    "careersUrl": "https://bulletsforge.com/en",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://bulletsforge.com/en",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Inverge Studios",
+    "careersUrl": "https://invergestudios.com/jobs/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://invergestudios.com/jobs/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Ichigoichie",
+    "careersUrl": "https://ichigoichie.org/en/jobs/",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://ichigoichie.org/en/jobs/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Kwalee",
+    "careersUrl": "https://www.kwalee.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.kwalee.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Playstack",
+    "careersUrl": "https://www.playstack.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.playstack.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Secret Mode",
+    "careersUrl": "https://wearesecretmode.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://wearesecretmode.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Beamdog",
+    "careersUrl": "https://beamdog.bamboohr.com/careers",
+    "type": "bamboo",
+    "sourceEvidence": {
+      "url": "https://www.beamdog.com/careers/",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Firaxis Games",
+    "careersUrl": "https://firaxis.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://firaxis.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Streamline Studios",
+    "careersUrl": "https://streamlinestudios.bamboohr.com/careers",
+    "type": "bamboo",
+    "sourceEvidence": {
+      "url": "https://www.streamline-studios.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "ARVORE Immersive Experiences",
+    "careersUrl": "https://arvore.bamboohr.com/careers",
+    "type": "bamboo",
+    "sourceEvidence": {
+      "url": "https://arvore.io/work-with-us",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Fair Play Labs",
+    "careersUrl": "https://www.fairplaylabs.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.fairplaylabs.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Steer Studios",
+    "careersUrl": "https://www.steerstudios.com/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://www.steerstudios.com/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
+    }
+  },
+  {
+    "name": "Whimsy Games",
+    "careersUrl": "https://whimsygames.co/careers",
+    "type": "custom",
+    "sourceEvidence": {
+      "url": "https://whimsygames.co/careers",
+      "verifiedAt": "2026-12-15",
+      "method": "Employer careers page with vacancy links"
     }
   }
 ]

@@ -1,262 +1,1738 @@
 {
   "schemaVersion": 2,
   "sourcePolicy": "direct-only",
-  "lastUpdated": "2026-12-15T10:47:07Z",
-  "companiesScanned": 73,
-  "companiesSucceeded": 68,
-  "companiesFailed": 5,
-  "totalVfxJobs": 56,
+  "lastUpdated": "2026-12-15T14:04:46Z",
+  "health": {
+    "at": "2026-12-15T14:04:46Z",
+    "sources": [
+      {
+        "name": "Build A Rocket Boy",
+        "state": "ok",
+        "emptyRuns": 21,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "CD Project",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "CI Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Respawn",
+        "state": "partial",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Epic Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Frontier",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Embark Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Jagex",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:47Z",
+        "failures": 0
+      },
+      {
+        "name": "PTW",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 5,
+        "lastSuccess": "2026-12-15T14:03:47Z",
+        "failures": 0
+      },
+      {
+        "name": "Guerrilla",
+        "state": "ok",
+        "emptyRuns": 21,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Rebellion",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:47Z",
+        "failures": 0
+      },
+      {
+        "name": "Room8",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "EA",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Ubisoft",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 16,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Sumo Digital",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Massive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 3,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Blizzard",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "2K",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Activision",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 3,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Bungie",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "EidosMontreal",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Roblox",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "LightHouseGames",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:47Z",
+        "failures": 0
+      },
+      {
+        "name": "Mundfish",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "AXIOM VFX",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Larian Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Saber Interactive Spain",
+        "state": "ok",
+        "emptyRuns": 21,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Keywords Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 2,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Scopely",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 2,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Gameloft",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 2,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "2K Valencia / 31st Union",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Lightkeeper (2K)",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "IO Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Escape Velocity Entertainment",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Aesir Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Deck 13",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Blackbird Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Digital Extremes",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Naughty Dog",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Riot Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 6,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Mob Entertainment",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Velan Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T14:03:47Z",
+        "failures": 0
+      },
+      {
+        "name": "Liquid Development",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 3,
+        "lastSuccess": "2026-12-15T14:03:47Z",
+        "failures": 0
+      },
+      {
+        "name": "Magic Media",
+        "state": "ok",
+        "emptyRuns": 21,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:47Z",
+        "failures": 0
+      },
+      {
+        "name": "Believer",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Voodoo",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 3,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Hasbro",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 2,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Insomniac Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Turtle Rock Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Kabam",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Amanotes",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Weltenbauer",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Asobo Studio",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Homa",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:47Z",
+        "failures": 0
+      },
+      {
+        "name": "2K Hangar 13",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "2K Gearbox",
+        "state": "ok",
+        "emptyRuns": 21,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Cloud Imperium Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Gram Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Ember Lab",
+        "state": "ok",
+        "emptyRuns": 21,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Highdive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Mobilityware",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Socialpoint",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "King",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Rockstar Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Funcom",
+        "state": "ok",
+        "emptyRuns": 21,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Arrowhead Game Studios",
+        "state": "ok",
+        "emptyRuns": 21,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Fatshark",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "People Can Fly",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Infinite Plus",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "MercurySteam",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "SNK",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:47Z",
+        "failures": 0
+      },
+      {
+        "name": "Capcom",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Rovio",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Firesprite",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Housemarque",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Atomic Cartoons",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Blur Studio",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "NetEase Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "KRAFTON",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Dream Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Tripledot Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Nordeus",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Wooga",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Wildlife Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Linden Lab",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "PlayQ",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Jam City",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "VRChat",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Behaviour Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Sandbox VR",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Animoca Brands",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Immutable",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Sperasoft",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Testronic",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Supermassive Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Climax Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Double Eleven",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Bigger Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "FS Studio",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Gardens Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Promise Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Runway",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Stellar Entertainment Software Ltd",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Supercell",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "thatgamecompany",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Voldex Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Wolfjaw Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Bandai Namco Entertainment America Inc.",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Digital Eclipse Entertainment Partners",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "KRAFTON Americas",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "KRAFTON Montréal Studio",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Mojang Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "PlayStation Global",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Sony Interactive Entertainment Inc.",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Sony Pictures Animation",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Sony Pictures Imageworks",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 4,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Take-Two Interactive Software, Inc.",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "That's No Moon Entertainment",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "The Pokémon Company International",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Wargaming",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Zynga",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Avalanche Studios Group",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Kolibri Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Skydance",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Spyke Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T13:57:52Z",
+        "failures": 0
+      },
+      {
+        "name": "Ryse Up Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Tactical Adventures",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Bigpoint",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Competition Company",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Playa Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "INSTINCT3",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Twin Harbour Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "united games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Bespoke Pixel",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Tanglewood Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Awaceb",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Absurd Ventures",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Eleventh Hour Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Fire Hose Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Ghost Story Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "teamLFG",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "OmniCraft Labs",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "THQ Nordic",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "MADFINGER Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Funday Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "LEGO Digital Play",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Raw Power Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Drama Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Crytek",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "kaleidoscube",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "welevel Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Gaijin Entertainment",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "VOID Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Nordcurrent",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Paradox Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Byte Barrel",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Donkey Crew",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Enjoy Studio",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "QLOC",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Rebel Wolves",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Mad Head Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Coffee Stain",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "GeoGuessr",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Goodbye Kansas Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Stunlock Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Kepler Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Kinetic Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Playground Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Slug Disco",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Sports Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Steel City Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Frima Studio",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Haven Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Adhoc Studio",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Gunfire Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Retro Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Saber Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Unknown Worlds Entertainment",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Valve",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Agate",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Compile Heart",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Airship Interactive",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Cast Iron Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Elephant Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Goodgame Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Hello Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Mythical Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Silent Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Skyhook Games Studio",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Trailmix Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "Meeple Corp",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:02:18Z",
+        "failures": 0
+      },
+      {
+        "name": "The Artistocrats",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Keen Software House",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Finitude",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "gameXcite",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "KING Art Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Jyamma Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Lion Castle Entertainment",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Bullets Forge",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Inverge Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Ichigoichie",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Kwalee",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Playstack",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Secret Mode",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Beamdog",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Firaxis Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Streamline Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "ARVORE Immersive Experiences",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Fair Play Labs",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 1,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Steer Studios",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      },
+      {
+        "name": "Whimsy Games",
+        "state": "ok",
+        "emptyRuns": 0,
+        "jobs": 0,
+        "lastSuccess": "2026-12-15T14:03:34Z",
+        "failures": 0
+      }
+    ],
+    "active": 71,
+    "new": 15,
+    "closed": 0,
+    "coverage": {
+      "postedDate": 51,
+      "workplaceType": 22,
+      "salaryEvidence": 7,
+      "experienceEvidence": 17,
+      "tools": 51
+    }
+  },
+  "companiesScanned": 211,
+  "companiesSucceeded": 211,
+  "companiesFailed": 0,
+  "totalVfxJobs": 71,
   "totalStale": 0,
   "jobsByAts": {
-    "workable": 9,
-    "smartrecruiters": 20,
-    "custom": 5,
+    "smartrecruiters": 21,
+    "custom": 11,
     "massive-wp": 3,
+    "workday": 4,
     "lever": 1,
-    "greenhouse": 11,
+    "greenhouse": 18,
     "ashby": 3,
-    "workday": 4
+    "teamtailor": 1,
+    "workable": 9
   },
   "jobsBySource": {
-    "ats": 51,
-    "official-site": 5,
+    "ats": 60,
+    "official-site": 11,
     "aggregator": 0,
     "signal": 0
   },
   "jobs": [
     {
-      "id": "wk-3bd65f17f7",
-      "company": "PTW",
-      "title": "Tech & VFX Artist - Talent Pool (APAC)",
-      "url": "https://apply.workable.com/j/3BD65F17F7",
-      "location": "Manila, Philippines; Bengaluru, India; Kuala Lumpur, Malaysia; Taipei, Taiwan; Auckland, New Zealand",
-      "workplaceType": "unknown",
-      "remoteScope": "Unknown",
-      "ats": "workable",
-      "matchType": "exactMatch",
-      "companyCategory": "indie",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
-      "status": "active",
-      "postedDate": "2025-08-21",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [
-        "unreal",
-        "unity",
-        "houdini"
-      ],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 37,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "+15 Menciona Unreal/Niagara",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0
-    },
-    {
-      "id": "wk-2d57843eca",
-      "company": "PTW",
-      "title": "Tech & VFX Artist - Talent Pool (EU)",
-      "url": "https://apply.workable.com/j/2D57843ECA",
-      "location": "London, United Kingdom; Stockholm, Sweden; Warsaw, Poland; Berlin, Germany; Madrid, Spain",
-      "workplaceType": "unknown",
-      "remoteScope": "UK",
-      "ats": "workable",
-      "matchType": "exactMatch",
-      "companyCategory": "indie",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
-      "status": "active",
-      "postedDate": "2025-08-20",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [
-        "unreal",
-        "unity",
-        "houdini"
-      ],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 37,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "+15 Menciona Unreal/Niagara",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0
-    },
-    {
-      "id": "wk-9a7fb5dc83",
-      "company": "PTW",
-      "title": "Tech & VFX Artist - Talent Pool - Talent Pool (LATAM)",
-      "url": "https://apply.workable.com/j/9A7FB5DC83",
-      "location": "São Paulo, Brazil; Mexico City, Mexico; Guadalajara, Mexico; Buenos Aires, Argentina; Bogotá, Colombia",
-      "workplaceType": "remote",
-      "remoteScope": "Unknown",
-      "ats": "workable",
-      "matchType": "exactMatch",
-      "companyCategory": "indie",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
-      "status": "active",
-      "postedDate": "2025-08-22",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [
-        "unreal",
-        "unity",
-        "houdini"
-      ],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 47,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "+15 Menciona Unreal/Niagara",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0
-    },
-    {
-      "id": "wk-868f69ac8c",
-      "company": "PTW",
-      "title": "Tech & VFX Artist - Talent Pool - Talent Pool (MEA)",
-      "url": "https://apply.workable.com/j/868F69AC8C",
-      "location": "Bucharest, Romania; Tel Aviv-Yafo, Israel; Riyadh, Saudi Arabia; Johannesburg, South Africa; Dubai, United Arab Emirates",
-      "workplaceType": "unknown",
-      "remoteScope": "Unknown",
-      "ats": "workable",
-      "matchType": "exactMatch",
-      "companyCategory": "indie",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
-      "status": "active",
-      "postedDate": "2025-08-20",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [
-        "unreal",
-        "unity",
-        "houdini"
-      ],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 37,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "+15 Menciona Unreal/Niagara",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0
-    },
-    {
-      "id": "wk-c80d94688e",
-      "company": "PTW",
-      "title": "VFX Artist",
-      "url": "https://apply.workable.com/j/C80D94688E",
-      "location": "São Paulo, Brazil",
-      "workplaceType": "remote",
-      "remoteScope": "Unknown",
-      "ats": "workable",
-      "matchType": "exactMatch",
-      "companyCategory": "indie",
-      "viaAggregator": false,
-      "firstSeen": "2026-12-15T10:05:24Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
-      "status": "active",
-      "postedDate": "2026-12-14",
-      "spainEligibility": "possible",
-      "spainReason": "Remoto 'worldwide/global': no garantiza contratación en España.",
-      "contractType": "freelance",
-      "contractEvidence": "Freelance",
-      "hours": "unknown",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [
-        "unity"
-      ],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "incompatible",
-      "relevance": {
-        "score": -25,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "+15 Remoto UE/global (España posible, sin confirmar)",
-          "-80 Freelance/B2B: incompatible con el objetivo",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0,
-      "sourceIds": [
-        "career-hitmarker-5843974",
-        "wk-c80d94688e"
-      ],
-      "foundIn": [
-        "workable",
-        "Hitmarker"
-      ]
-    },
-    {
       "id": "sr-744000166259329",
       "company": "Ubisoft",
       "title": "Executive Producer – VFX & Business Development | Hybride ",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166259329-executive-producer-vfx-business-development-hybride",
+      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166259329-executive-producer-vfx-business-development-hybride-",
       "location": "Montreal, QC, Canada",
       "workplaceType": "unknown",
       "remoteScope": "Canada",
@@ -265,13 +1741,15 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-12-10T02:50:45Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-12-09T15:37:11.563000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "other",
       "engines": [],
@@ -288,6 +1766,9 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "experienceEvidence": "10+ years of experience",
+      "tools": [],
+      "specialty": "FX cinematográfico",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5801739",
@@ -302,7 +1783,7 @@
       "id": "sr-744000166256095",
       "company": "Ubisoft",
       "title": "Producteur exécutif / Productrice exécutive – VFX et développement des affaires | Hybride",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166256095-producteur-ex-cutif-productrice-ex-cutive-vfx-et-d-veloppement-des-affaires-hybride",
+      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000166256095-producteur-executif-productrice-executive-vfx-et-developpement-des-affaires-hybride",
       "location": "Montreal, QC, Canada",
       "workplaceType": "unknown",
       "remoteScope": "Canada",
@@ -311,13 +1792,15 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-12-10T02:50:45Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-12-09T15:34:50.846000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
       "engines": [],
@@ -335,6 +1818,8 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
@@ -350,30 +1835,41 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-25T21:33:49Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-25T16:49:36.195000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "unreal"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
       "compatibility": "review",
       "relevance": {
-        "score": 22,
+        "score": 37,
         "reasons": [
           "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
           "-5 Elegibilidad España desconocida (no es rechazo)",
           "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
           "-3 Contrato desconocido (no es rechazo)",
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Niagara",
+        "Unreal Engine",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5702748",
@@ -388,7 +1884,7 @@
       "id": "sr-744000163561789",
       "company": "Ubisoft",
       "title": "FX Artist - Hybride VFX ",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000163561789-fx-artist-hybride-vfx",
+      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000163561789-fx-artist-hybride-vfx-",
       "location": "Montreal, QC, Canada",
       "workplaceType": "unknown",
       "remoteScope": "Canada",
@@ -397,16 +1893,20 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-25T08:12:57Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-25T00:16:29.589000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "houdini"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
@@ -421,6 +1921,11 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "experienceEvidence": "5+ years of experience",
+      "tools": [
+        "Houdini"
+      ],
+      "specialty": "FX cinematográfico",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5697794",
@@ -444,16 +1949,20 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-25T08:12:57Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-25T00:13:24.423000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "houdini"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
@@ -468,6 +1977,10 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Houdini"
+      ],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
@@ -483,16 +1996,20 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-16T21:54:59Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-16T18:21:56.478000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "houdini"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
@@ -507,6 +2024,13 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "experienceEvidence": "5+ years of experience",
+      "tools": [
+        "Houdini",
+        "Nuke",
+        "Maya"
+      ],
+      "specialty": "VFX",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5628116",
@@ -521,7 +2045,7 @@
       "id": "sr-744000161884799",
       "company": "Ubisoft",
       "title": "Artiste LookDev - Hybride VFX ",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000161884799-artiste-lookdev-hybride-vfx",
+      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000161884799-artiste-lookdev-hybride-vfx-",
       "location": "Montreal, QC, Canada",
       "workplaceType": "unknown",
       "remoteScope": "Canada",
@@ -530,16 +2054,20 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-16T21:54:59Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-16T18:18:00.519000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "houdini"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
@@ -554,6 +2082,12 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Houdini",
+        "Nuke",
+        "Maya"
+      ],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
@@ -569,13 +2103,15 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-16T21:54:59Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-16T18:14:27.558000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
       "engines": [],
@@ -593,6 +2129,10 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Maya"
+      ],
+      "specialty": "FX cinematográfico",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5628118",
@@ -616,13 +2156,15 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-16T21:54:59Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-16T18:10:09.374000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
       "engines": [],
@@ -640,13 +2182,17 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Maya"
+      ],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
       "id": "sr-744000161340439",
       "company": "Ubisoft",
       "title": "VFX Artist (Assassin's Creed Invictus)",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000161340439-vfx-artist-assassin-s-creed-invictus",
+      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000161340439-vfx-artist-assassin-s-creed-invictus-",
       "location": "Montreal, QC, Canada",
       "workplaceType": "unknown",
       "remoteScope": "Canada",
@@ -655,13 +2201,15 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-12T23:28:31Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-12T16:16:51.281000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
       "engines": [],
@@ -679,6 +2227,8 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5589030",
@@ -693,7 +2243,7 @@
       "id": "sr-744000160696549",
       "company": "Ubisoft",
       "title": "TEXTURE & LOOKDEV SUPERVISOR - Hybride VFX ",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000160696549-texture-lookdev-supervisor-hybride-vfx",
+      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000160696549-texture-lookdev-supervisor-hybride-vfx-",
       "location": "Montreal, QC, Canada",
       "workplaceType": "unknown",
       "remoteScope": "Canada",
@@ -702,16 +2252,20 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-10T01:25:55Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-09T18:55:24.527000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "lead",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "houdini"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
@@ -727,6 +2281,11 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Houdini",
+        "Nuke"
+      ],
+      "specialty": "FX cinematográfico",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5544037",
@@ -750,16 +2309,20 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-06T19:15:21Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-06T15:01:26.091000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "houdini"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
@@ -774,6 +2337,11 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Houdini",
+        "Nuke"
+      ],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
@@ -789,16 +2357,20 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-04T23:32:06Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-04T15:06:51.808000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "houdini"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
@@ -813,13 +2385,17 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Houdini"
+      ],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
       "id": "sr-744000158771914",
       "company": "Ubisoft",
       "title": "Senior VFX Artist [Tom Clancy's The Division 3]",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158771914-senior-vfx-artist-tom-clancy-s-the-division-3",
+      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000158771914-senior-vfx-artist-tom-clancy-s-the-division-3-",
       "location": "Malmö, Skåne County, Sweden",
       "workplaceType": "unknown",
       "remoteScope": "Unknown",
@@ -828,13 +2404,15 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-30T22:11:30Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-10-30T15:04:34.927000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
+      "contractType": "temporary",
+      "contractEvidence": "fixed-term",
+      "hours": "full",
       "seniority": "senior",
       "role": "vfx",
       "engines": [],
@@ -843,16 +2421,18 @@
       "directUrl": true,
       "compatibility": "review",
       "relevance": {
-        "score": 42,
+        "score": 30,
         "reasons": [
           "+30 Rol VFX especializado",
           "+20 Nivel Senior",
           "-5 Elegibilidad España desconocida (no es rechazo)",
           "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
+          "-15 Contrato temporal",
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5442263",
@@ -876,8 +2456,10 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-08T13:17:07Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-10-08T09:49:25.733000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -885,21 +2467,30 @@
       "hours": "unknown",
       "seniority": "junior",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "unreal",
+        "unity"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
       "compatibility": "review",
       "relevance": {
-        "score": 22,
+        "score": 37,
         "reasons": [
           "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
           "-5 Elegibilidad España desconocida (no es rechazo)",
           "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
           "-3 Contrato desconocido (no es rechazo)",
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Unreal Engine",
+        "Unity"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5151255",
@@ -914,7 +2505,7 @@
       "id": "sr-744000153412618",
       "company": "Ubisoft",
       "title": "Senior VFX Artist [Tom Clancy's The Division 3]",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000153412618-senior-vfx-artist-tom-clancy-s-the-division-3",
+      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000153412618-senior-vfx-artist-tom-clancy-s-the-division-3-",
       "location": "Malmö, Skåne County, Sweden",
       "workplaceType": "unknown",
       "remoteScope": "Unknown",
@@ -923,13 +2514,15 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-05T14:23:59Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-10-05T06:50:46.128000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "senior",
       "role": "vfx",
       "engines": [],
@@ -948,6 +2541,10 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5490276",
@@ -971,8 +2568,9 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "dateSource": "firstSeen",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "employee",
@@ -995,6 +2593,8 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
@@ -1010,8 +2610,9 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-30T22:11:30Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "dateSource": "firstSeen",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1035,6 +2636,8 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
@@ -1050,8 +2653,9 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-05T14:24:00Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "dateSource": "firstSeen",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1075,6 +2679,8 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
@@ -1090,8 +2696,9 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-11-25T21:33:49Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "dateSource": "firstSeen",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1114,6 +2721,228 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX",
+      "missCount": 0
+    },
+    {
+      "id": "wd-r028376",
+      "company": "Blizzard",
+      "title": "Blizzard 2027 Summer Internships - VFX",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---VFX_R028376",
+      "location": "Irvine - Blizzard - Blizzard Way",
+      "workplaceType": "unknown",
+      "remoteScope": "Unknown",
+      "ats": "workday",
+      "matchType": "possibleMatch",
+      "companyCategory": "aaa",
+      "viaAggregator": false,
+      "firstSeen": "2026-11-18T07:06:27Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
+      "status": "active",
+      "dateSource": "firstSeen",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "temporary",
+      "contractEvidence": "temporary",
+      "hours": "part",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unity"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "incompatible",
+      "relevance": {
+        "score": -30,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-15 Contrato temporal",
+          "-40 Jornada parcial",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "salaryEvidence": "$20.00 - $50.00",
+      "tools": [
+        "Unity",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0,
+      "sourceIds": [
+        "career-hitmarker-5649214",
+        "wd-r028376"
+      ],
+      "foundIn": [
+        "workday",
+        "Hitmarker"
+      ]
+    },
+    {
+      "id": "wd-r028074",
+      "company": "Activision",
+      "title": "Activision 2027 Summer Internships - VFX",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Playa-Vista/Activision-2027-Summer-Internships---VFX_R028074",
+      "location": "2 Locations",
+      "workplaceType": "unknown",
+      "remoteScope": "Unknown",
+      "ats": "workday",
+      "matchType": "possibleMatch",
+      "companyCategory": "aaa",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T13:41:12Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
+      "status": "active",
+      "dateSource": "firstSeen",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "temporary",
+      "contractEvidence": "temporary",
+      "hours": "part",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "unity",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "incompatible",
+      "relevance": {
+        "score": -15,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-15 Contrato temporal",
+          "-40 Jornada parcial",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "salaryEvidence": "$20.00 - $50.00",
+      "tools": [
+        "Houdini",
+        "Unreal Engine",
+        "Unity",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "wd-r028050",
+      "company": "Activision",
+      "title": "Lead VFX Artist - Raven - Middleton, WI",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Lead-VFX-Artist---Raven---Middleton--WI_R028050",
+      "location": "Middleton",
+      "workplaceType": "onsite",
+      "remoteScope": "Unknown",
+      "ats": "workday",
+      "matchType": "exactMatch",
+      "companyCategory": "aaa",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T13:41:12Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
+      "status": "active",
+      "dateSource": "firstSeen",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "temporary",
+      "contractEvidence": "temporary",
+      "hours": "part",
+      "seniority": "lead",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "unity",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "incompatible",
+      "relevance": {
+        "score": -10,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+20 Nivel Lead",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-25 Presencial/híbrida: no es 100 % remota",
+          "-15 Contrato temporal",
+          "-40 Jornada parcial",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "salaryEvidence": "$99,200.00 - $183,520.00",
+      "tools": [
+        "Houdini",
+        "Unreal Engine",
+        "Unity",
+        "EmberGen",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "wd-r027861",
+      "company": "Activision",
+      "title": "Senior VFX Artist - Gameplay",
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Warsaw/Senior-VFX-Artist---Gameplay_R027861",
+      "location": "Warsaw",
+      "workplaceType": "onsite",
+      "remoteScope": "Unknown",
+      "ats": "workday",
+      "matchType": "exactMatch",
+      "companyCategory": "aaa",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T13:41:12Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
+      "status": "active",
+      "dateSource": "firstSeen",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "full",
+      "seniority": "senior",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "unity",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 42,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+20 Nivel Senior",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-25 Presencial/híbrida: no es 100 % remota",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [
+        "Houdini",
+        "Unreal Engine",
+        "Unity",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0
     },
     {
@@ -1129,8 +2958,9 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-11-23T23:45:38Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "dateSource": "firstSeen",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1152,6 +2982,8 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
@@ -1167,8 +2999,9 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "dateSource": "firstSeen",
       "spainEligibility": "possible",
       "spainReason": "Remoto worldwide/global: no garantiza contratación en España.",
       "contractType": "unknown",
@@ -1191,6 +3024,8 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
@@ -1206,8 +3041,9 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "dateSource": "firstSeen",
       "spainEligibility": "possible",
       "spainReason": "Remoto worldwide/global: no garantiza contratación en España.",
       "contractType": "unknown",
@@ -1229,6 +3065,8 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX en tiempo real",
       "missCount": 0
     },
     {
@@ -1237,15 +3075,16 @@
       "title": "VFX Artist – Open Application | Artiste spécialiste des effets visuels - candidature libre",
       "url": "https://jobs.lever.co/larian/04cb183c-c7a0-42a5-93f9-8782b9b198a9",
       "location": "Any/Tous les studios",
-      "workplaceType": "unknown",
+      "workplaceType": "onsite",
       "remoteScope": "Unknown",
       "ats": "lever",
       "matchType": "exactMatch",
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "dateSource": "firstSeen",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1259,22 +3098,24 @@
       "directUrl": true,
       "compatibility": "review",
       "relevance": {
-        "score": 22,
+        "score": 7,
         "reasons": [
           "+30 Rol VFX especializado",
           "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-25 Presencial/híbrida: no es 100 % remota",
           "-3 Contrato desconocido (no es rechazo)",
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX en tiempo real",
       "missCount": 0
     },
     {
       "id": "sr-744000138023389",
       "company": "Keywords Studios",
       "title": "シニアエフェクトアーティスト (VFX)",
-      "url": "https://jobs.smartrecruiters.com/keywordsstudios/744000138023389-vfx",
+      "url": "https://jobs.smartrecruiters.com/KeywordsStudios/744000138023389--vfx-",
       "location": "Tokyo, Tokyo, Japan",
       "workplaceType": "remote",
       "remoteScope": "Unknown",
@@ -1283,36 +3124,48 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-07-16T04:05:45.465000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
+      "contractType": "employee",
+      "contractEvidence": "Permanent",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "unreal",
+        "houdini"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
       "compatibility": "review",
       "relevance": {
-        "score": 32,
+        "score": 80,
         "reasons": [
           "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
           "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
+          "+30 Empleo asalariado indefinido con evidencia",
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Niagara",
+        "Houdini",
+        "Unreal Engine"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0
     },
     {
       "id": "sr-744000138023359",
       "company": "Keywords Studios",
       "title": "エフェクトアーティスト (VFX)",
-      "url": "https://jobs.smartrecruiters.com/keywordsstudios/744000138023359-vfx",
+      "url": "https://jobs.smartrecruiters.com/KeywordsStudios/744000138023359--vfx-",
       "location": "Tokyo, Tokyo, Japan",
       "workplaceType": "remote",
       "remoteScope": "Unknown",
@@ -1321,29 +3174,41 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-07-16T04:05:22.354000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
+      "contractType": "employee",
+      "contractEvidence": "Permanent",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "unreal",
+        "houdini"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
       "compatibility": "review",
       "relevance": {
-        "score": 32,
+        "score": 80,
         "reasons": [
           "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
           "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
+          "+30 Empleo asalariado indefinido con evidencia",
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Niagara",
+        "Houdini",
+        "Unreal Engine"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0
     },
     {
@@ -1359,8 +3224,10 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-16T21:54:59Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-16T17:25:27Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1385,6 +3252,12 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "experienceEvidence": "5+ years of professional experience",
+      "tools": [
+        "Unity",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5626187",
@@ -1401,15 +3274,17 @@
       "title": "Technical VFX Artist - Pokémon GO | テクニカル VFX アーティスト - ポケモンGO",
       "url": "https://job-boards.greenhouse.io/scopely/jobs/5467727008?gh_jid=5467727008",
       "location": "JP - Tokyo, Japan",
-      "workplaceType": "unknown",
+      "workplaceType": "hybrid",
       "remoteScope": "Unknown",
       "ats": "greenhouse",
       "matchType": "exactMatch",
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-06T06:19:26Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-06T02:42:34Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1425,15 +3300,20 @@
       "directUrl": true,
       "compatibility": "review",
       "relevance": {
-        "score": 27,
+        "score": 12,
         "reasons": [
           "+35 Rol Technical VFX",
           "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-25 Presencial/híbrida: no es 100 % remota",
           "-3 Contrato desconocido (no es rechazo)",
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Unity",
+        "HLSL"
+      ],
+      "specialty": "Technical VFX",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5512683",
@@ -1448,39 +3328,51 @@
       "id": "sr-744000164785109",
       "company": "Gameloft",
       "title": "Lead VFX Artist",
-      "url": "https://jobs.smartrecruiters.com/gameloft/744000164785109-lead-vfx-artist",
+      "url": "https://jobs.smartrecruiters.com/Gameloft/744000164785109-lead-vfx-artist",
       "location": "Barcelona, CT, Spain",
-      "workplaceType": "unknown",
+      "workplaceType": "hybrid",
       "remoteScope": "Spain",
       "ats": "smartrecruiters",
       "matchType": "exactMatch",
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-12-03T06:56:25Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-12-02T12:29:16.225000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
+      "contractType": "employee",
+      "contractEvidence": "Permanent",
+      "hours": "full",
       "seniority": "lead",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "houdini"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
       "compatibility": "review",
       "relevance": {
-        "score": 52,
+        "score": 60,
         "reasons": [
           "+30 Rol VFX especializado",
           "+20 Nivel Lead",
           "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
+          "-25 Presencial/híbrida: no es 100 % remota",
+          "+30 Empleo asalariado indefinido con evidencia",
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Houdini",
+        "EmberGen",
+        "HLSL",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5757190",
@@ -1495,7 +3387,7 @@
       "id": "sr-744000164748402",
       "company": "Gameloft",
       "title": "VFX Artist",
-      "url": "https://jobs.smartrecruiters.com/gameloft/744000164748402-vfx-artist",
+      "url": "https://jobs.smartrecruiters.com/Gameloft/744000164748402-vfx-artist",
       "location": "Lviv, Lviv Oblast, Ukraine",
       "workplaceType": "unknown",
       "remoteScope": "Unknown",
@@ -1504,16 +3396,21 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-12-03T06:56:25Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-12-02T09:25:49.322000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
       "contractEvidence": "",
-      "hours": "unknown",
+      "hours": "full",
       "seniority": "unknown",
       "role": "vfx",
-      "engines": [],
+      "engines": [
+        "unity",
+        "houdini"
+      ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
@@ -1528,6 +3425,13 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Houdini",
+        "Unity",
+        "EmberGen",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5757188",
@@ -1551,8 +3455,10 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2025-10-13T07:36:40Z",
+      "dateSource": "published",
       "spainEligibility": "possible",
       "spainReason": "Remoto 'worldwide/global': no garantiza contratación en España.",
       "contractType": "unknown",
@@ -1577,6 +3483,13 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "experienceEvidence": "5+ years professional experience",
+      "tools": [
+        "Unreal Engine",
+        "Unity",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-4829960",
@@ -1600,8 +3513,10 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-04-09T14:27:16Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1627,6 +3542,12 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "experienceEvidence": "7+ years of professional experience",
+      "tools": [
+        "Unreal Engine",
+        "Unity"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-4849647",
@@ -1650,8 +3571,10 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-07-20T05:43:33Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1677,6 +3600,12 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Niagara",
+        "Houdini",
+        "Unreal Engine"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-4792955",
@@ -1700,8 +3629,10 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-19T07:06:50Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-18T23:23:22Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1729,6 +3660,15 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "experienceEvidence": "8+ years of experience",
+      "tools": [
+        "Niagara",
+        "Houdini",
+        "Unreal Engine",
+        "HLSL",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5655091",
@@ -1752,8 +3692,10 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-10-15T07:02:01Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1781,6 +3723,14 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "experienceEvidence": "8+ years of professional experience",
+      "tools": [
+        "Niagara",
+        "Houdini",
+        "Unreal Engine",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5243909",
@@ -1804,8 +3754,10 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-10-16T05:51:59Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -1833,6 +3785,13 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Niagara",
+        "Houdini",
+        "Unreal Engine",
+        "HLSL"
+      ],
+      "specialty": "Technical VFX",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5257096",
@@ -1842,184 +3801,6 @@
         "greenhouse",
         "Hitmarker"
       ]
-    },
-    {
-      "id": "wk-3422dbf1d7",
-      "company": "Velan Studios",
-      "title": "VFX Artist",
-      "url": "https://apply.workable.com/j/3422DBF1D7",
-      "location": "Toronto, Canada",
-      "workplaceType": "unknown",
-      "remoteScope": "Canada",
-      "ats": "workable",
-      "matchType": "exactMatch",
-      "companyCategory": "indie",
-      "viaAggregator": false,
-      "firstSeen": "2026-11-06T19:15:21Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
-      "status": "active",
-      "postedDate": "2026-11-06",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "full",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 22,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0,
-      "sourceIds": [
-        "career-hitmarker-5524172",
-        "wk-3422dbf1d7"
-      ],
-      "foundIn": [
-        "workable",
-        "Hitmarker"
-      ]
-    },
-    {
-      "id": "wk-988df1c833",
-      "company": "Liquid Development",
-      "title": "VFX Artist - GameSim - Talent Pipeline",
-      "url": "https://apply.workable.com/j/988DF1C833",
-      "location": "Mexico City, Mexico",
-      "workplaceType": "remote",
-      "remoteScope": "Unknown",
-      "ats": "workable",
-      "matchType": "exactMatch",
-      "companyCategory": "indie",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
-      "status": "active",
-      "postedDate": "2026-07-10",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "full",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [
-        "unreal",
-        "unity",
-        "houdini"
-      ],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 47,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "+15 Menciona Unreal/Niagara",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0
-    },
-    {
-      "id": "wk-c79a085dc7",
-      "company": "Liquid Development",
-      "title": "VFX Artist - Talent Pool (2026 Opportunities)",
-      "url": "https://apply.workable.com/j/C79A085DC7",
-      "location": "Mexico City, Mexico",
-      "workplaceType": "remote",
-      "remoteScope": "Unknown",
-      "ats": "workable",
-      "matchType": "exactMatch",
-      "companyCategory": "indie",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
-      "status": "active",
-      "postedDate": "2026-03-25",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "full",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [
-        "unreal",
-        "houdini"
-      ],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 47,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "+15 Menciona Unreal/Niagara",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0
-    },
-    {
-      "id": "wk-5b95f21b06",
-      "company": "Liquid Development",
-      "title": "VFX Artist - Talent Pool (2026 Opportunities)",
-      "url": "https://apply.workable.com/j/5B95F21B06",
-      "location": "Portland, United States",
-      "workplaceType": "remote",
-      "remoteScope": "US",
-      "ats": "workable",
-      "matchType": "exactMatch",
-      "companyCategory": "indie",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
-      "status": "active",
-      "postedDate": "2026-06-25",
-      "spainEligibility": "restricted",
-      "spainReason": "Remoto limitado a EE. UU. según el alcance detectado en la fuente.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "full",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [
-        "unreal",
-        "houdini"
-      ],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "incompatible",
-      "relevance": {
-        "score": -8,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "+15 Menciona Unreal/Niagara",
-          "-60 Restringida a otro país",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0
     },
     {
       "id": "ab-36027799-383b-49b5-af7c-8653745d2238",
@@ -2034,8 +3815,10 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-07-28T09:00:41.829000Z",
+      "dateSource": "published",
       "spainEligibility": "possible",
       "spainReason": "Remoto 'worldwide/global': no garantiza contratación en España.",
       "contractType": "unknown",
@@ -2059,6 +3842,10 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Unity"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0
     },
     {
@@ -2074,8 +3861,10 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-11-27T08:02:11Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-27T06:54:16.745000Z",
+      "dateSource": "published",
       "spainEligibility": "possible",
       "spainReason": "Remoto 'worldwide/global': no garantiza contratación en España.",
       "contractType": "unknown",
@@ -2100,6 +3889,11 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "experienceEvidence": "5+ years of professional experience",
+      "tools": [
+        "Unity"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0
     },
     {
@@ -2115,8 +3909,10 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-11-27T08:02:11Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-27T06:54:54.429000Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -2142,6 +3938,11 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "experienceEvidence": "5+ years of professional experience",
+      "tools": [
+        "Unity"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5722597",
@@ -2165,8 +3966,10 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-10-02T20:29:20Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -2193,6 +3996,14 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Niagara",
+        "Houdini",
+        "Unreal Engine",
+        "EmberGen",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5042600",
@@ -2216,8 +4027,10 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-10-02T20:23:29Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -2245,6 +4058,14 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Niagara",
+        "Houdini",
+        "Unreal Engine",
+        "EmberGen",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0,
       "sourceIds": [
         "career-hitmarker-5042602",
@@ -2261,15 +4082,17 @@
       "title": "Senior VFX Artist",
       "url": "https://job-boards.greenhouse.io/spcareers/jobs/6273382004",
       "location": "Barcelona, Spain",
-      "workplaceType": "unknown",
+      "workplaceType": "hybrid",
       "remoteScope": "Spain",
       "ats": "greenhouse",
       "matchType": "exactMatch",
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-01T01:46:36Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "postedDate": "2026-11-30T13:52:57Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -2286,15 +4109,24 @@
       "directUrl": true,
       "compatibility": "review",
       "relevance": {
-        "score": 52,
+        "score": 27,
         "reasons": [
           "+30 Rol VFX especializado",
           "+20 Nivel Senior",
           "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-25 Presencial/híbrida: no es 100 % remota",
           "-3 Contrato desconocido (no es rechazo)",
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [
+        "Houdini",
+        "Unity",
+        "Shader Graph",
+        "EmberGen",
+        "HLSL"
+      ],
+      "specialty": "VFX en tiempo real",
       "missCount": 0
     },
     {
@@ -2310,8 +4142,9 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-24T07:13:29Z",
-      "lastSeen": "2026-12-15T10:47:07Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
       "status": "active",
+      "dateSource": "firstSeen",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
       "contractType": "unknown",
@@ -2334,200 +4167,33 @@
           "+10 Fuente oficial con enlace directo"
         ]
       },
+      "tools": [],
+      "specialty": "VFX",
       "missCount": 0
     },
     {
-      "id": "wd-r028376",
-      "company": "Blizzard",
-      "title": "Blizzard 2027 Summer Internships - VFX",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---VFX_R028376",
-      "location": "Irvine - Blizzard - Blizzard Way",
+      "id": "gh-4363707003",
+      "company": "Sony Pictures Imageworks",
+      "title": "Character FX Artist ",
+      "url": "https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363707003",
+      "location": "Vancouver, British Columbia, Canada",
       "workplaceType": "unknown",
-      "remoteScope": "unknown",
-      "ats": "workday",
-      "matchType": "possibleMatch",
-      "companyCategory": "aaa",
-      "viaAggregator": false,
-      "firstSeen": "2026-11-18T07:06:27Z",
-      "lastSeen": "2026-12-15T10:05:24Z",
-      "status": "active",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 22,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0,
-      "sourceIds": [
-        "career-hitmarker-5649214",
-        "wd-r028376"
-      ],
-      "foundIn": [
-        "workday",
-        "Hitmarker"
-      ],
-      "lastError": "Workday request failed for https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/Blizzard_External_Careers/jobs: 429 Client Error: Too Many Requests for url: https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/Blizzard_External_Careers/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    "
-    },
-    {
-      "id": "wd-r028074",
-      "company": "Activision",
-      "title": "Activision 2027 Summer Internships - VFX",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Playa-Vista/Activision-2027-Summer-Internships---VFX_R028074",
-      "location": "2 Locations",
-      "workplaceType": "unknown",
-      "remoteScope": "unknown",
-      "ats": "workday",
-      "matchType": "possibleMatch",
-      "companyCategory": "aaa",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:05:24Z",
-      "status": "active",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 22,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0,
-      "lastError": "Workday request failed for https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs: 429 Client Error: Too Many Requests for url: https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n           "
-    },
-    {
-      "id": "wd-r028050",
-      "company": "Activision",
-      "title": "Lead VFX Artist - Raven - Middleton, WI",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Lead-VFX-Artist---Raven---Middleton--WI_R028050",
-      "location": "Middleton",
-      "workplaceType": "unknown",
-      "remoteScope": "unknown",
-      "ats": "workday",
-      "matchType": "exactMatch",
-      "companyCategory": "aaa",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:05:24Z",
-      "status": "active",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
-      "seniority": "lead",
-      "role": "vfx",
-      "engines": [],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 42,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "+20 Nivel Lead",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0,
-      "lastError": "Workday request failed for https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs: 429 Client Error: Too Many Requests for url: https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n           "
-    },
-    {
-      "id": "wd-r027861",
-      "company": "Activision",
-      "title": "Senior VFX Artist - Gameplay",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Warsaw/Senior-VFX-Artist---Gameplay_R027861",
-      "location": "Warsaw",
-      "workplaceType": "unknown",
-      "remoteScope": "unknown",
-      "ats": "workday",
-      "matchType": "exactMatch",
-      "companyCategory": "aaa",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-15T10:05:24Z",
-      "status": "active",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
-      "seniority": "senior",
-      "role": "vfx",
-      "engines": [],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 42,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "+20 Nivel Senior",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 0,
-      "lastError": "Workday request failed for https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs: 429 Client Error: Too Many Requests for url: https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n           "
-    },
-    {
-      "id": "wk-822c716bf5",
-      "company": "Rebellion",
-      "title": "Lead VFX Artist",
-      "url": "https://apply.workable.com/j/822C716BF5",
-      "location": "Oxford, United Kingdom; Warwick, United Kingdom; Runcorn, United Kingdom",
-      "workplaceType": "unknown",
-      "remoteScope": "UK",
-      "ats": "workable",
+      "remoteScope": "Canada",
+      "ats": "greenhouse",
       "matchType": "exactMatch",
       "companyCategory": "indie",
       "viaAggregator": false,
-      "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-10T02:50:45Z",
-      "status": "closed",
-      "postedDate": "2026-09-14",
+      "firstSeen": "2026-12-15T13:57:52Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
+      "status": "active",
+      "postedDate": "2021-12-03T22:32:28Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "temporary",
-      "contractEvidence": "temporary",
+      "contractType": "unknown",
+      "contractEvidence": "",
       "hours": "full",
-      "seniority": "lead",
+      "seniority": "unknown",
       "role": "vfx",
       "engines": [
         "houdini"
@@ -2537,63 +4203,286 @@
       "directUrl": true,
       "compatibility": "review",
       "relevance": {
-        "score": 30,
+        "score": 22,
         "reasons": [
           "+30 Rol VFX especializado",
-          "+20 Nivel Lead",
           "-5 Elegibilidad España desconocida (no es rechazo)",
           "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-15 Contrato temporal",
+          "-3 Contrato desconocido (no es rechazo)",
           "+10 Fuente oficial con enlace directo"
         ]
       },
-      "missCount": 1,
-      "closedAt": "2026-12-10T22:23:01Z"
+      "experienceEvidence": "2–3 years of professional experience",
+      "salaryEvidence": "$36.06 - $48.08/h",
+      "tools": [
+        "Houdini"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
     },
     {
-      "id": "wk-6c5cf621ae",
-      "company": "Rebellion",
-      "title": "Senior VFX Artist",
-      "url": "https://apply.workable.com/j/6C5CF621AE",
-      "location": "Oxford, United Kingdom; Warwick, United Kingdom; Runcorn, United Kingdom",
+      "id": "gh-4363708003",
+      "company": "Sony Pictures Imageworks",
+      "title": "Experienced Character FX Artist ",
+      "url": "https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363708003",
+      "location": "Vancouver, British Columbia, Canada",
       "workplaceType": "unknown",
-      "remoteScope": "UK",
-      "ats": "workable",
+      "remoteScope": "Canada",
+      "ats": "greenhouse",
       "matchType": "exactMatch",
       "companyCategory": "indie",
       "viaAggregator": false,
-      "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-10T02:50:45Z",
-      "status": "closed",
-      "postedDate": "2026-07-07",
+      "firstSeen": "2026-12-15T13:57:52Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
+      "status": "active",
+      "postedDate": "2021-12-03T22:31:40Z",
+      "dateSource": "published",
       "spainEligibility": "unknown",
       "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "temporary",
-      "contractEvidence": "temporary",
+      "contractType": "unknown",
+      "contractEvidence": "",
       "hours": "full",
-      "seniority": "senior",
+      "seniority": "unknown",
       "role": "vfx",
       "engines": [
-        "houdini",
-        "proprietary"
+        "houdini"
       ],
       "sourceKind": "ats",
       "verification": "verified",
       "directUrl": true,
       "compatibility": "review",
       "relevance": {
-        "score": 30,
+        "score": 22,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "experienceEvidence": "3+ years of professional experience",
+      "tools": [
+        "Houdini"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "gh-4363728003",
+      "company": "Sony Pictures Imageworks",
+      "title": "Experienced FX Artist",
+      "url": "https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363728003",
+      "location": "Vancouver, British Columbia, Canada",
+      "workplaceType": "unknown",
+      "remoteScope": "Canada",
+      "ats": "greenhouse",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T13:57:52Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
+      "status": "active",
+      "postedDate": "2021-12-03T22:31:43Z",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "full",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 22,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [
+        "Houdini",
+        "Nuke"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "gh-4363727003",
+      "company": "Sony Pictures Imageworks",
+      "title": "FX Artist",
+      "url": "https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/4363727003",
+      "location": "Vancouver, British Columbia, Canada",
+      "workplaceType": "unknown",
+      "remoteScope": "Canada",
+      "ats": "greenhouse",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T13:57:52Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
+      "status": "active",
+      "postedDate": "2021-12-03T22:32:32Z",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "full",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 22,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "salaryEvidence": "$36.06 - $48.08/h",
+      "tools": [
+        "Houdini",
+        "Nuke"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "gh-8413564",
+      "company": "Wargaming",
+      "title": "Lead VFX Artist (World of Tanks, PC)",
+      "url": "https://job-boards.greenhouse.io/wargamingen/jobs/8413564",
+      "location": "Kyiv",
+      "workplaceType": "unknown",
+      "remoteScope": "Unknown",
+      "ats": "greenhouse",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T13:57:52Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
+      "status": "active",
+      "postedDate": "2026-11-25T08:14:51Z",
+      "dateSource": "published",
+      "spainEligibility": "possible",
+      "spainReason": "Remoto 'worldwide/global': no garantiza contratación en España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "lead",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "unity",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "compatible",
+      "relevance": {
+        "score": 87,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+20 Nivel Lead",
+          "+15 Menciona Unreal/Niagara",
+          "+15 Remoto UE/global (España posible, sin confirmar)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "experienceEvidence": "6+ years of experience",
+      "tools": [
+        "Niagara",
+        "Houdini",
+        "Unreal Engine",
+        "Unity",
+        "VFX Graph",
+        "EmberGen",
+        "HLSL",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0,
+      "sourceIds": [
+        "career-hitmarker-5700164",
+        "gh-8413564"
+      ],
+      "foundIn": [
+        "greenhouse",
+        "Hitmarker"
+      ]
+    },
+    {
+      "id": "gh-6216629004",
+      "company": "Zynga",
+      "title": "Senior VFX Artist - Socialpoint",
+      "url": "https://job-boards.greenhouse.io/zyngacareers/jobs/6216629004",
+      "location": "Barcelona, Spain",
+      "workplaceType": "hybrid",
+      "remoteScope": "Spain",
+      "ats": "greenhouse",
+      "matchType": "exactMatch",
+      "companyCategory": "aaa",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T13:57:52Z",
+      "lastSeen": "2026-12-15T13:57:52Z",
+      "status": "active",
+      "postedDate": "2026-11-30T13:52:36Z",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "senior",
+      "role": "vfx",
+      "engines": [
+        "unity",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 27,
         "reasons": [
           "+30 Rol VFX especializado",
           "+20 Nivel Senior",
           "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-15 Contrato temporal",
+          "-25 Presencial/híbrida: no es 100 % remota",
+          "-3 Contrato desconocido (no es rechazo)",
           "+10 Fuente oficial con enlace directo"
         ]
       },
-      "missCount": 1,
-      "closedAt": "2026-12-10T22:23:01Z"
+      "tools": [
+        "Houdini",
+        "Unity",
+        "Shader Graph",
+        "EmberGen",
+        "HLSL"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
     },
     {
       "id": "tt-bark-studios-com-jobs-7869495-vfx-artist",
@@ -3986,6 +5875,984 @@
         "Hitmarker"
       ],
       "closedAt": "2026-11-17T20:46:14Z"
+    },
+    {
+      "id": "sr-743999710587649",
+      "company": "Ryse Up Studios",
+      "title": "VFX artist",
+      "url": "https://jobs.smartrecruiters.com/RyseUpStudios/743999710587649-vfx-artist",
+      "location": "Lyon, Auvergne-Rhône-Alpes, France",
+      "workplaceType": "unknown",
+      "remoteScope": "Unknown",
+      "ats": "smartrecruiters",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T14:02:18Z",
+      "lastSeen": "2026-12-15T14:02:18Z",
+      "status": "active",
+      "postedDate": "2020-04-06T07:36:18Z",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "full",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unreal"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 37,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [
+        "Niagara",
+        "Unreal Engine"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "gh-8788693002",
+      "company": "OmniCraft Labs",
+      "title": "[OmniCraft Labs] VFX 아티스트 (5~10년)",
+      "url": "https://job-boards.greenhouse.io/omnicraftlabs/jobs/8788693002",
+      "location": "Seoul",
+      "workplaceType": "unknown",
+      "remoteScope": "Unknown",
+      "ats": "greenhouse",
+      "matchType": "possibleMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T14:02:18Z",
+      "lastSeen": "2026-12-15T14:02:18Z",
+      "status": "active",
+      "postedDate": "2026-09-23T01:49:12Z",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 37,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [
+        "Niagara",
+        "Houdini",
+        "Unreal Engine",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "ch-s---www-playground-games-com-vacancy-769",
+      "company": "Playground Games",
+      "title": "VFX Artist - Agency Contract View position Art Forza Horizon",
+      "url": "https://www.playground-games.com/vacancy/769",
+      "location": "",
+      "workplaceType": "unknown",
+      "remoteScope": "unknown",
+      "ats": "custom",
+      "matchType": "exactMatch",
+      "companyCategory": "aaa",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T14:02:18Z",
+      "lastSeen": "2026-12-15T14:02:18Z",
+      "status": "active",
+      "dateSource": "firstSeen",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [],
+      "sourceKind": "official-site",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 32,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [],
+      "specialty": "VFX",
+      "missCount": 0
+    },
+    {
+      "id": "ch-https---saber-games-careers-48043",
+      "company": "Saber Interactive",
+      "title": "Senior VFX Niagara Artist (Unreal Engine)",
+      "url": "https://saber.games/careers/48043",
+      "location": "",
+      "workplaceType": "unknown",
+      "remoteScope": "unknown",
+      "ats": "custom",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T14:02:18Z",
+      "lastSeen": "2026-12-15T14:02:18Z",
+      "status": "active",
+      "dateSource": "firstSeen",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "senior",
+      "role": "vfx",
+      "engines": [
+        "unreal"
+      ],
+      "sourceKind": "official-site",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 67,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+20 Nivel Senior",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [
+        "Niagara",
+        "Unreal Engine"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "tt-pinteractive-com-jobs-8281776-vfx-artist",
+      "company": "Airship Interactive",
+      "title": "VFX Artist",
+      "url": "https://careers.airshipinteractive.com/jobs/8281776-vfx-artist",
+      "location": "",
+      "workplaceType": "unknown",
+      "remoteScope": "Unknown",
+      "ats": "teamtailor",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T14:02:18Z",
+      "lastSeen": "2026-12-15T14:02:18Z",
+      "status": "active",
+      "dateSource": "firstSeen",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 32,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [],
+      "specialty": "VFX",
+      "missCount": 0,
+      "sourceIds": [
+        "career-hitmarker-4986295",
+        "tt-pinteractive-com-jobs-8281776-vfx-artist"
+      ],
+      "foundIn": [
+        "teamtailor",
+        "Hitmarker"
+      ]
+    },
+    {
+      "id": "ch-www-the-artistocrats-com-jobs-vfx-artist",
+      "company": "The Artistocrats",
+      "title": "Vfx Artist",
+      "url": "https://www.the-artistocrats.com/jobs-vfx-artist",
+      "location": "",
+      "workplaceType": "unknown",
+      "remoteScope": "unknown",
+      "ats": "custom",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T14:03:34Z",
+      "lastSeen": "2026-12-15T14:03:34Z",
+      "status": "active",
+      "dateSource": "firstSeen",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [],
+      "sourceKind": "official-site",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 32,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [],
+      "specialty": "VFX",
+      "missCount": 0
+    },
+    {
+      "id": "ch-tsforge-com-en-careers-senior-vfx-artist",
+      "company": "Bullets Forge",
+      "title": "Senior Vfx Artist",
+      "url": "https://bulletsforge.com/en/careers/senior-vfx-artist",
+      "location": "",
+      "workplaceType": "unknown",
+      "remoteScope": "unknown",
+      "ats": "custom",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T14:03:34Z",
+      "lastSeen": "2026-12-15T14:03:34Z",
+      "status": "active",
+      "dateSource": "firstSeen",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "senior",
+      "role": "vfx",
+      "engines": [],
+      "sourceKind": "official-site",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 52,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+20 Nivel Senior",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [],
+      "specialty": "VFX",
+      "missCount": 0
+    },
+    {
+      "id": "bamboo-streamlinestudios-109",
+      "company": "Streamline Studios",
+      "title": "VFX Artist",
+      "url": "https://streamlinestudios.bamboohr.com/careers/109",
+      "location": "Remote",
+      "workplaceType": "remote",
+      "remoteScope": "Unknown",
+      "ats": "custom",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T14:03:34Z",
+      "lastSeen": "2026-12-15T14:03:34Z",
+      "status": "active",
+      "dateSource": "firstSeen",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [],
+      "sourceKind": "official-site",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 32,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [],
+      "specialty": "VFX",
+      "missCount": 0
+    },
+    {
+      "id": "ch-labs-com-job-opening-vfx-lead-freelance-",
+      "company": "Fair Play Labs",
+      "title": "Vfx Lead Freelance",
+      "url": "https://fairplaylabs.com/job-opening/vfx-lead-freelance/",
+      "location": "",
+      "workplaceType": "unknown",
+      "remoteScope": "unknown",
+      "ats": "custom",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T14:03:34Z",
+      "lastSeen": "2026-12-15T14:03:34Z",
+      "status": "active",
+      "dateSource": "firstSeen",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "freelance",
+      "contractEvidence": "Freelance",
+      "hours": "unknown",
+      "seniority": "lead",
+      "role": "vfx",
+      "engines": [],
+      "sourceKind": "official-site",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "incompatible",
+      "relevance": {
+        "score": -25,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+20 Nivel Lead",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-80 Freelance/B2B: incompatible con el objetivo",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [],
+      "specialty": "VFX",
+      "missCount": 0
+    },
+    {
+      "id": "wk-3bd65f17f7",
+      "company": "PTW",
+      "title": "Tech & VFX Artist - Talent Pool (APAC)",
+      "url": "https://apply.workable.com/j/3BD65F17F7",
+      "location": "Manila, Philippines; Bengaluru, India; Kuala Lumpur, Malaysia; Taipei, Taiwan; Auckland, New Zealand",
+      "workplaceType": "unknown",
+      "remoteScope": "Unknown",
+      "ats": "workable",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T13:41:12Z",
+      "lastSeen": "2026-12-15T14:03:47Z",
+      "status": "active",
+      "postedDate": "2025-08-21",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "unity",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 37,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "experienceEvidence": "3+ years of experience",
+      "tools": [
+        "Houdini",
+        "Unreal Engine",
+        "Unity",
+        "Shader Graph",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "wk-2d57843eca",
+      "company": "PTW",
+      "title": "Tech & VFX Artist - Talent Pool (EU)",
+      "url": "https://apply.workable.com/j/2D57843ECA",
+      "location": "London, United Kingdom; Stockholm, Sweden; Warsaw, Poland; Berlin, Germany; Madrid, Spain",
+      "workplaceType": "unknown",
+      "remoteScope": "UK",
+      "ats": "workable",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T13:41:12Z",
+      "lastSeen": "2026-12-15T14:03:47Z",
+      "status": "active",
+      "postedDate": "2025-08-20",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "unity",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 37,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "experienceEvidence": "3+ years of experience",
+      "tools": [
+        "Houdini",
+        "Unreal Engine",
+        "Unity",
+        "Shader Graph",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "wk-9a7fb5dc83",
+      "company": "PTW",
+      "title": "Tech & VFX Artist - Talent Pool - Talent Pool (LATAM)",
+      "url": "https://apply.workable.com/j/9A7FB5DC83",
+      "location": "São Paulo, Brazil; Mexico City, Mexico; Guadalajara, Mexico; Buenos Aires, Argentina; Bogotá, Colombia",
+      "workplaceType": "remote",
+      "remoteScope": "Unknown",
+      "ats": "workable",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T13:41:12Z",
+      "lastSeen": "2026-12-15T14:03:47Z",
+      "status": "active",
+      "postedDate": "2025-08-22",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "unity",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 47,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "experienceEvidence": "3+ years of experience",
+      "tools": [
+        "Houdini",
+        "Unreal Engine",
+        "Unity",
+        "Shader Graph",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "wk-868f69ac8c",
+      "company": "PTW",
+      "title": "Tech & VFX Artist - Talent Pool - Talent Pool (MEA)",
+      "url": "https://apply.workable.com/j/868F69AC8C",
+      "location": "Bucharest, Romania; Tel Aviv-Yafo, Israel; Riyadh, Saudi Arabia; Johannesburg, South Africa; Dubai, United Arab Emirates",
+      "workplaceType": "unknown",
+      "remoteScope": "Unknown",
+      "ats": "workable",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T13:41:12Z",
+      "lastSeen": "2026-12-15T14:03:47Z",
+      "status": "active",
+      "postedDate": "2025-08-20",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "unknown",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "unity",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 37,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "experienceEvidence": "3+ years of experience",
+      "tools": [
+        "Houdini",
+        "Unreal Engine",
+        "Unity",
+        "Shader Graph",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "wk-c80d94688e",
+      "company": "PTW",
+      "title": "VFX Artist",
+      "url": "https://apply.workable.com/j/C80D94688E",
+      "location": "São Paulo, Brazil",
+      "workplaceType": "remote",
+      "remoteScope": "Unknown",
+      "ats": "workable",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-12-15T10:05:24Z",
+      "lastSeen": "2026-12-15T14:03:47Z",
+      "status": "active",
+      "postedDate": "2026-12-14",
+      "dateSource": "published",
+      "spainEligibility": "possible",
+      "spainReason": "Remoto 'worldwide/global': no garantiza contratación en España.",
+      "contractType": "freelance",
+      "contractEvidence": "Freelance",
+      "hours": "unknown",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unity"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "incompatible",
+      "relevance": {
+        "score": -25,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+15 Remoto UE/global (España posible, sin confirmar)",
+          "-80 Freelance/B2B: incompatible con el objetivo",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [
+        "Unity"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0,
+      "sourceIds": [
+        "career-hitmarker-5843974",
+        "wk-c80d94688e"
+      ],
+      "foundIn": [
+        "workable",
+        "Hitmarker"
+      ]
+    },
+    {
+      "id": "wk-822c716bf5",
+      "company": "Rebellion",
+      "title": "Lead VFX Artist",
+      "url": "https://apply.workable.com/j/822C716BF5",
+      "location": "Oxford, United Kingdom; Warwick, United Kingdom; Runcorn, United Kingdom",
+      "workplaceType": "unknown",
+      "remoteScope": "UK",
+      "ats": "workable",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T13:41:12Z",
+      "lastSeen": "2026-12-10T02:50:45Z",
+      "status": "closed",
+      "postedDate": "2026-09-14",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "temporary",
+      "contractEvidence": "temporary",
+      "hours": "full",
+      "seniority": "lead",
+      "role": "vfx",
+      "engines": [
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 30,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+20 Nivel Lead",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-15 Contrato temporal",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "missCount": 1,
+      "closedAt": "2026-12-10T22:23:01Z"
+    },
+    {
+      "id": "wk-6c5cf621ae",
+      "company": "Rebellion",
+      "title": "Senior VFX Artist",
+      "url": "https://apply.workable.com/j/6C5CF621AE",
+      "location": "Oxford, United Kingdom; Warwick, United Kingdom; Runcorn, United Kingdom",
+      "workplaceType": "unknown",
+      "remoteScope": "UK",
+      "ats": "workable",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T13:41:12Z",
+      "lastSeen": "2026-12-10T02:50:45Z",
+      "status": "closed",
+      "postedDate": "2026-07-07",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "temporary",
+      "contractEvidence": "temporary",
+      "hours": "full",
+      "seniority": "senior",
+      "role": "vfx",
+      "engines": [
+        "houdini",
+        "proprietary"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 30,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+20 Nivel Senior",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
+          "-15 Contrato temporal",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "missCount": 1,
+      "closedAt": "2026-12-10T22:23:01Z"
+    },
+    {
+      "id": "wk-3422dbf1d7",
+      "company": "Velan Studios",
+      "title": "VFX Artist",
+      "url": "https://apply.workable.com/j/3422DBF1D7",
+      "location": "Toronto, Canada",
+      "workplaceType": "onsite",
+      "remoteScope": "Canada",
+      "ats": "workable",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-11-06T19:15:21Z",
+      "lastSeen": "2026-12-15T14:03:47Z",
+      "status": "active",
+      "postedDate": "2026-11-06",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "full",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 7,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-25 Presencial/híbrida: no es 100 % remota",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "salaryEvidence": "$85,000. - $120,000. CAD",
+      "tools": [],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0,
+      "sourceIds": [
+        "career-hitmarker-5524172",
+        "wk-3422dbf1d7"
+      ],
+      "foundIn": [
+        "workable",
+        "Hitmarker"
+      ]
+    },
+    {
+      "id": "wk-988df1c833",
+      "company": "Liquid Development",
+      "title": "VFX Artist - GameSim - Talent Pipeline",
+      "url": "https://apply.workable.com/j/988DF1C833",
+      "location": "Mexico City, Mexico",
+      "workplaceType": "remote",
+      "remoteScope": "Unknown",
+      "ats": "workable",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T17:32:16Z",
+      "lastSeen": "2026-12-15T14:03:47Z",
+      "status": "active",
+      "postedDate": "2026-07-10",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "full",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "unity",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 47,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [
+        "Niagara",
+        "Houdini",
+        "Unreal Engine",
+        "Unity",
+        "EmberGen",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "wk-c79a085dc7",
+      "company": "Liquid Development",
+      "title": "VFX Artist - Talent Pool (2026 Opportunities)",
+      "url": "https://apply.workable.com/j/C79A085DC7",
+      "location": "Mexico City, Mexico",
+      "workplaceType": "remote",
+      "remoteScope": "Unknown",
+      "ats": "workable",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T17:32:16Z",
+      "lastSeen": "2026-12-15T14:03:47Z",
+      "status": "active",
+      "postedDate": "2026-03-25",
+      "dateSource": "published",
+      "spainEligibility": "unknown",
+      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "full",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "review",
+      "relevance": {
+        "score": 47,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
+          "-5 Elegibilidad España desconocida (no es rechazo)",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "tools": [
+        "Houdini",
+        "Unreal Engine",
+        "EmberGen",
+        "HLSL",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
+    },
+    {
+      "id": "wk-5b95f21b06",
+      "company": "Liquid Development",
+      "title": "VFX Artist - Talent Pool (2026 Opportunities)",
+      "url": "https://apply.workable.com/j/5B95F21B06",
+      "location": "Portland, United States",
+      "workplaceType": "remote",
+      "remoteScope": "US",
+      "ats": "workable",
+      "matchType": "exactMatch",
+      "companyCategory": "indie",
+      "viaAggregator": false,
+      "firstSeen": "2026-10-23T17:32:16Z",
+      "lastSeen": "2026-12-15T14:03:47Z",
+      "status": "active",
+      "postedDate": "2026-06-25",
+      "dateSource": "published",
+      "spainEligibility": "restricted",
+      "spainReason": "Remoto limitado a EE. UU. según el alcance detectado en la fuente.",
+      "contractType": "unknown",
+      "contractEvidence": "",
+      "hours": "full",
+      "seniority": "unknown",
+      "role": "vfx",
+      "engines": [
+        "unreal",
+        "houdini"
+      ],
+      "sourceKind": "ats",
+      "verification": "verified",
+      "directUrl": true,
+      "compatibility": "incompatible",
+      "relevance": {
+        "score": -8,
+        "reasons": [
+          "+30 Rol VFX especializado",
+          "+15 Menciona Unreal/Niagara",
+          "-60 Restringida a otro país",
+          "-3 Contrato desconocido (no es rechazo)",
+          "+10 Fuente oficial con enlace directo"
+        ]
+      },
+      "salaryEvidence": "$65K - $80K per year",
+      "tools": [
+        "Houdini",
+        "Unreal Engine",
+        "EmberGen",
+        "HLSL",
+        "Maya"
+      ],
+      "specialty": "VFX en tiempo real",
+      "missCount": 0
     }
   ]
 }

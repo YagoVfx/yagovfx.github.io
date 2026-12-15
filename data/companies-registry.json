@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T10:47:07Z",
+  "generatedAt": "2026-12-15T14:03:47Z",
   "note": "Evaluada = evidencia directa del portal o su identidad (scanner-run o web-research). Conectada = consulta correcta con listado reconocido; no implica vacantes VFX ni elegibilidad para España.",
   "totals": {
-    "registered": 102,
-    "withDirectEvidence": 97,
+    "registered": 240,
+    "withDirectEvidence": 235,
     "byState": {
-      "active": 69,
-      "pending": 19,
+      "active": 212,
       "blocked": 8,
+      "pending": 14,
       "unsupported": 6
     }
   },
@@ -25,16 +25,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -51,16 +51,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -77,16 +77,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -103,16 +103,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": false,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "sharedSource": "CI Games"
@@ -130,16 +130,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -156,16 +156,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -182,16 +182,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -208,16 +208,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -234,16 +234,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T14:03:47Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -260,16 +260,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T14:03:47Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -286,16 +286,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -312,16 +312,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T14:03:47Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -338,16 +338,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -364,16 +364,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -386,20 +386,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 16 ofertas VFX; 241 anuncios examinados.",
+      "reason": "Portal directo consultado: 16 ofertas VFX; 238 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -416,16 +416,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -442,16 +442,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -463,21 +463,21 @@
       "ats": "workday",
       "method": "api",
       "reliability": "alta",
-      "state": "pending",
-      "reason": "Fallo en el ultimo escaneo: Workday request failed for https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/Blizzard_External_Careers/jobs: 429 Client Error: To",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 49 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -490,20 +490,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 73 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 74 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -515,21 +515,21 @@
       "ats": "workday",
       "method": "api",
       "reliability": "alta",
-      "state": "pending",
-      "reason": "Fallo en el ultimo escaneo: Workday request failed for https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs: 429 Client Error: Too Many Requests f",
+      "state": "active",
+      "reason": "Portal directo consultado: 3 ofertas VFX; 51 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -546,16 +546,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -572,16 +572,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -598,16 +598,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -620,20 +620,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 16 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 14 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T14:03:47Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -650,17 +650,17 @@
       "priority": "alta",
       "spainCompat": "posible: la web declara «global remote work», no nombra España",
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Web oficial lista «VFX Artist #remote #senior» (ficha /careers/vfx-artist) y «Technical Artist #remote #middle». Sin tipo de contrato, salario ni fecha.",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
@@ -683,17 +683,17 @@
       "priority": "media",
       "spainCompat": "posible: oficina en Valencia (España) y trabajo remoto asíncrono; no confirmado para el puesto",
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Una ficha abierta «Real-Time VFX Artist» (Niagara/UE5). Sedes: Austin (EE. UU.) y Valencia (España).",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
@@ -716,17 +716,17 @@
       "priority": "media",
       "spainCompat": "estudio en Barcelona; los puestos VFX vistos exigen trabajo presencial (no remoto)",
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Ofertas «Senior VFX Artist» en Dublín, Quebec y Barcelona, a jornada completa y presenciales.",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
@@ -749,16 +749,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -775,16 +775,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -797,20 +797,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 2 ofertas VFX; 153 anuncios examinados.",
+      "reason": "Portal directo consultado: 2 ofertas VFX; 155 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -827,16 +827,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -853,42 +853,42 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
     {
-      "name": "2K Cloud Chamber",
+      "name": "Lightkeeper (2K)",
       "country": null,
       "officialUrl": null,
-      "careersUrl": "https://job-boards.greenhouse.io/cloudchamberen",
+      "careersUrl": "https://job-boards.greenhouse.io/lightkeepercareers",
       "ats": "greenhouse",
       "method": "api",
       "reliability": "alta",
-      "state": "pending",
-      "reason": "Fallo en el ultimo escaneo: No response from Greenhouse API for board 'cloudchamberen' (https://boards-api.greenhouse.io/v1/boards/cloudchamberen/jobs?content=true)",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 13 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -901,21 +901,21 @@
       "method": "html-adapter",
       "reliability": "baja",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
       "priority": "media",
       "spainCompat": "estudio en Barcelona; ofertas VFX vistas como presenciales/híbridas, remoto no confirmado",
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Estudios en Copenhague, Malmö, Barcelona, Brighton y Estambul; VFX Artist (007 First Light) publicado en Barcelona.",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
@@ -938,17 +938,17 @@
       "priority": "alta",
       "spainCompat": "posible: puestos «Fully Remote» con restricción «North America, Europe» (según agregadores)",
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Varias vacantes VFX/Tech Art remotas (Senior VFX Artist, Lead Outsourcing VFX Artist…). Contrato no indicado.",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
@@ -967,20 +967,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 9 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 7 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -997,16 +997,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1023,16 +1023,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1049,16 +1049,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1075,16 +1075,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1101,16 +1101,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1127,16 +1127,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1153,16 +1153,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T14:03:47Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1179,16 +1179,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T14:03:47Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1205,16 +1205,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T14:03:47Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1231,16 +1231,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1257,16 +1257,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1279,20 +1279,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 2 ofertas VFX; 92 anuncios examinados.",
+      "reason": "Portal directo consultado: 2 ofertas VFX; 90 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1309,16 +1309,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1335,16 +1335,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1361,16 +1361,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1387,16 +1387,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1413,16 +1413,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1439,16 +1439,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1465,16 +1465,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T14:03:47Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1491,16 +1491,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1517,16 +1517,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1539,20 +1539,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 52 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 51 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1569,16 +1569,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1595,16 +1595,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1621,16 +1621,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1647,16 +1647,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1673,16 +1673,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1694,21 +1694,21 @@
       "ats": "workday",
       "method": "api",
       "reliability": "alta",
-      "state": "pending",
-      "reason": "Fallo en el ultimo escaneo: Workday request failed for https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/King_External_Careers/jobs: 429 Client Error: Too Ma",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 6 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1725,16 +1725,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1751,16 +1751,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1777,16 +1777,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1803,16 +1803,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1829,16 +1829,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1855,16 +1855,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1876,29 +1876,30 @@
       "ats": "mercurysteam",
       "method": "html-adapter",
       "reliability": "baja",
-      "state": "pending",
-      "reason": "Fallo en el ultimo escaneo: MercurySteam no longer confirms an empty board; review new listing",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
       "priority": "baja",
       "spainCompat": "Madrid (San Sebastián de los Reyes); trabajo presencial",
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Solicitud por email; sin ATS ni listado oficial verificado.",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
         "kind": "web-research",
         "date": "2026-10-21",
         "source": null
-      }
+      },
+      "historicalResearchReason": "Anunció un proceso de ajuste de plantilla (despidos) en mayo de 2026 según varios medios: baja probabilidad de contratar."
     },
     {
       "name": "SNK",
@@ -1913,16 +1914,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T14:03:47Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T14:03:47Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1939,16 +1940,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1965,16 +1966,3604 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-15T10:47:07Z",
+      "lastChecked": "2026-12-15T13:57:52Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-15T10:47:07Z",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Firesprite",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/firesprite",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Housemarque",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/housemarque",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 4 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Atomic Cartoons",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/atomiccartoons",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 6 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Blur Studio",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/blurstudio",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "NetEase Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/neteasegames",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 29 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "KRAFTON",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/krafton",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 67 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Dream Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/dreamgames",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Tripledot Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/tripledotstudios",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 100 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Nordeus",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/nordeus",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 11 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Wooga",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/wooga",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Wildlife Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/wildlifestudios",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 11 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Linden Lab",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/lindenlab",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "PlayQ",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/playq",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Jam City",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.lever.co/jamcity",
+      "ats": "lever",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 8 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "VRChat",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.lever.co/vrchat",
+      "ats": "lever",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 6 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Behaviour Interactive",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.lever.co/bhvr",
+      "ats": "lever",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 13 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Sandbox VR",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.lever.co/sandboxvr",
+      "ats": "lever",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 36 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Animoca Brands",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.lever.co/animocabrands",
+      "ats": "lever",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 15 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Immutable",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.lever.co/immutable",
+      "ats": "lever",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Sperasoft",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://apply.workable.com/sperasoft",
+      "ats": "workable",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 41 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Testronic",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://apply.workable.com/testronic",
+      "ats": "workable",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 17 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Supermassive Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://apply.workable.com/supermassive-games",
+      "ats": "workable",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Climax Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://apply.workable.com/climax-studios",
+      "ats": "workable",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 6 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Double Eleven",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://apply.workable.com/double-eleven",
+      "ats": "workable",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Bigger Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.ashbyhq.com/biggergames",
+      "ats": "ashby",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 15 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "FS Studio",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.ashbyhq.com/fs-studio",
+      "ats": "ashby",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 9 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Gardens Interactive",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.ashbyhq.com/gardens",
+      "ats": "ashby",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 5 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Promise Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.ashbyhq.com/promise-studios",
+      "ats": "ashby",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 4 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Runway",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.ashbyhq.com/runway-ml",
+      "ats": "ashby",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 37 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Stellar Entertainment Software Ltd",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.ashbyhq.com/stellarentertainment",
+      "ats": "ashby",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Supercell",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.ashbyhq.com/supercell",
+      "ats": "ashby",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 29 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "thatgamecompany",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.ashbyhq.com/thatgamecompany",
+      "ats": "ashby",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 40 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Voldex Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.ashbyhq.com/voldex",
+      "ats": "ashby",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Wolfjaw Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.ashbyhq.com/wolfjaw-careers",
+      "ats": "ashby",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Bandai Namco Entertainment America Inc.",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/bandainamco",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Digital Eclipse Entertainment Partners",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/digitaleclipse",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "KRAFTON Americas",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/kraftonamericas",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "KRAFTON Montréal Studio",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/studiokraftonboard",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Mojang Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/mojangab",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 8 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "PlayStation Global",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 181 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Sony Interactive Entertainment Inc.",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/siei",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 48 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Sony Pictures Animation",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/sonypicturesanimation",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 5 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Sony Pictures Imageworks",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/sonypicturesimageworks",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 4 ofertas VFX; 46 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Take-Two Interactive Software, Inc.",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/taketwo",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 31 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "That's No Moon Entertainment",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/thatsnomoonentertainment",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "The Pokémon Company International",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/pokemoncareers",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 24 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Wargaming",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/wargamingen",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 21 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Zynga",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/zyngacareers",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 33 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Avalanche Studios Group",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.lever.co/avalanchestudios",
+      "ats": "lever",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Kolibri Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.lever.co/kolibrigames",
+      "ats": "lever",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 4 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Skydance",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.lever.co/skydance",
+      "ats": "lever",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Spyke Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.lever.co/spyke-games",
+      "ats": "lever",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 4 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T13:57:52Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T13:57:52Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Ryse Up Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.smartrecruiters.com/ryseupstudios",
+      "ats": "smartrecruiters",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Tactical Adventures",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://tacticaladventures.teamtailor.com/",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Bigpoint",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://bigpoint.jobs.personio.de/",
+      "ats": "personio",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Competition Company",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://competition-company-gmbh.jobs.personio.de/",
+      "ats": "personio",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Playa Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://playagames.teamtailor.com/jobs",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "INSTINCT3",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://instinct3.jobs.personio.de/",
+      "ats": "personio",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 10 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Twin Harbour Interactive",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://twinharbour.teamtailor.com/jobs",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 8 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "united games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://unitedgames.jobs.personio.de/",
+      "ats": "personio",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Bespoke Pixel",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://bespokepixel.teamtailor.com/jobs",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Tanglewood Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://tanglewoodgameslive-1744291072.teamtailor.com/",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Awaceb",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://awaceb.teamtailor.com/",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Absurd Ventures",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/absurdventures",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 12 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Eleventh Hour Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/eleventhhourgames",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Fire Hose Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://careers.smartrecruiters.com/FireHoseGames",
+      "ats": "smartrecruiters",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Ghost Story Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/gsgcareers",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 4 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "teamLFG",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/teamlfg",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "OmniCraft Labs",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://job-boards.greenhouse.io/omnicraftlabs",
+      "ats": "greenhouse",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 5 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "THQ Nordic",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://thqnordic.com/company/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "MADFINGER Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.madfingergames.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 20 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Funday Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://joinus.fundaygames.dk",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "LEGO Digital Play",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://careers.legodigitalplay.com",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 15 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Raw Power Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://careers.rawpowergames.com",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Drama Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://studiosdrama.com/career/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 8 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Crytek",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.crytek.com/career",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 28 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "kaleidoscube",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.kaleidoscube.com/jobs",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "welevel Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://career.welevel.com/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 24 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Gaijin Entertainment",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://gaijinent.com/job",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 5 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "VOID Interactive",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://voidinteractive.net/careers/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Nordcurrent",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://nordcurrent.com/jobs/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 10 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Paradox Interactive",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://career.paradoxplaza.com",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 7 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Byte Barrel",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://bytebarrel.com/careers/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 5 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Donkey Crew",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.donkey.team/jobs",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 4 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Enjoy Studio",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.skillshot.pl/users/6770",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "QLOC",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://q-loc.com/career",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 5 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Rebel Wolves",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://rebel-wolves.com/en/join-us",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Mad Head Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.madheadgames.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 5 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Coffee Stain",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jobs.coffeestain.com",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "GeoGuessr",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://career.geoguessr.com",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Goodbye Kansas Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://career.goodbyekansas.com",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Stunlock Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.stunlock.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Kepler Interactive",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://careers.kepler-interactive.com",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 14 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Kinetic Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://ats.rippling.com/en-GB/kinetic-games-careers/jobs",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 6 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Playground Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.playground-games.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 14 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Slug Disco",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://slugdisco.com/category/jobs/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 4 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Sports Interactive",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.sigames.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Steel City Interactive",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://careers.steelcityinteractive.co.uk",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 4 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Frima Studio",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.frimastudio.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Haven Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.havenstudios.com/en/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Adhoc Studio",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://careers.adhocla.com",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Gunfire Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://gunfiregames.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Retro Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.retrostudios.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Saber Interactive",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://saber.games/careers/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 19 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Unknown Worlds Entertainment",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://unknownworlds.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 6 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Valve",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.valvesoftware.com/en/jobs",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Agate",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.agate.id/career",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 20 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Compile Heart",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.ideaf.co.jp/recruit",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 8 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Airship Interactive",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://careers.airshipinteractive.com",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 12 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Cast Iron Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://careers.castirongames.com",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 7 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Elephant Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://elephant-games.com/career/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Goodgame Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://goodgamestudios.teamtailor.com/jobs",
+      "ats": "teamtailor",
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 4 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Hello Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://hellogames.org/join-us",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Mythical Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://mythicalgames.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Silent Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://careers.smartrecruiters.com/silentgames",
+      "ats": "smartrecruiters",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Skyhook Games Studio",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://skyhookgames.com/game-careers/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Trailmix Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.trailmixgames.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Meeple Corp",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://meeplecorp.com/careers/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 4 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:02:18Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:02:18Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "The Artistocrats",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.the-artistocrats.com/jobs",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Keen Software House",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.keenswh.com/careers/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Finitude",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.finitude.dev/careers/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "gameXcite",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.gamexcite.de/jobs",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "KING Art Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://king-art-gmbh.jobs.personio.com",
+      "ats": "personio",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Jyamma Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://jyammagames.com/careersjyamma/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 3 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Lion Castle Entertainment",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.lion-castle.com/career/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Bullets Forge",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://bulletsforge.com/en",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 6 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Inverge Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://invergestudios.com/jobs/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Ichigoichie",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://ichigoichie.org/en/jobs/",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 5 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Kwalee",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.kwalee.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Playstack",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.playstack.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Secret Mode",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://wearesecretmode.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 7 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Beamdog",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://beamdog.bamboohr.com/careers",
+      "ats": "bamboo",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Firaxis Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://firaxis.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Streamline Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://streamlinestudios.bamboohr.com/careers",
+      "ats": "bamboo",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 18 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "ARVORE Immersive Experiences",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://arvore.bamboohr.com/careers",
+      "ats": "bamboo",
+      "method": "api",
+      "reliability": "alta",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 17 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Fair Play Labs",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.fairplaylabs.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 4 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Steer Studios",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://www.steerstudios.com/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      }
+    },
+    {
+      "name": "Whimsy Games",
+      "country": null,
+      "officialUrl": null,
+      "careersUrl": "https://whimsygames.co/careers",
+      "ats": null,
+      "method": "html-adapter",
+      "reliability": "baja",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "priority": "media",
+      "spainCompat": null,
+      "configured": true,
+      "lastChecked": "2026-12-15T14:03:34Z",
+      "evidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
+        "source": "data/scanner-status.json"
+      },
+      "configuredNotYetRun": false,
+      "runtimeEvidence": {
+        "kind": "scanner-run",
+        "date": "2026-12-15T14:03:34Z",
         "source": "data/scanner-status.json"
       }
     },
