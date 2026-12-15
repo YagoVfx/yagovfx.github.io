@@ -141,7 +141,9 @@ window.renderClassic2 = function (data, actions) {
   for(const [text,icon] of [
     [tr('PC / Console','PC / Consola'),'<path d="M7 6h10q4 0 5 10c.5 4-2 5-5 1l-1-1H8l-1 1c-3 4-5.5 3-5-1Q3 6 7 6zM6 11h4m-2-2v4m7-1h.1m2-2h.1"/>'],
     ['Unreal Engine','<circle cx="12" cy="12" r="11"/><path fill="currentColor" stroke="none" d="M4 13Q6 6 12 5Q9 8 10 15L13 16V9L18 6Q16 10 17 15L19 14L15 19L13 17L10 19L6 16L7 15V11Z"/>'],
-    ['Niagara','<path d="M10 3Q10 11 2 12Q10 13 10 21Q11 13 19 12Q11 11 10 3ZM18 2v5m-2.5-2.5h5M19 16v5m-2.5-2.5h5"/>']
+    ['Niagara','<path d="M10 3Q10 11 2 12Q10 13 10 21Q11 13 19 12Q11 11 10 3ZM18 2v5m-2.5-2.5h5M19 16v5m-2.5-2.5h5"/>'],
+    ['Unity','<path fill="currentColor" stroke="none" d="M11 1 3 5.5l3 1.8 5-2.8v5L8.5 11 12 13l3.5-2L13 9.5v-5l5 2.8 3-1.8L13 1v8h-2ZM2 7v9l3-1.8V12l4 2.4v4.7l-4-2.3v-1.4l-3 1.8v.6l9 5.2V12.2ZM22 7v9l-3-1.8V12l-4 2.4v4.7l4-2.3v-1.4l3 1.8v.6L13 23V12.2Z"/>'],
+    ['Shuriken','<path d="M12 2c0 4 2 6 5 7l5 3c-4 0-6 2-7 5l-3 5c0-4-2-6-5-7l-5-3c4 0 6-2 7-5Z"/><circle cx="12" cy="12" r="2"/>']
   ]){
     const item=make(stack,'span');
     item.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24">'+icon+'</svg>';

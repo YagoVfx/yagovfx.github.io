@@ -16,10 +16,10 @@
 #classic2 h1{font-size:clamp(32px,2.52vw,50px);letter-spacing:-.043em;font-weight:700;line-height:1.16}
 #classic2 .c2-role{font:700 1.07em/1.35 'Space Mono',monospace;text-transform:uppercase;letter-spacing:.038em;color:var(--violet);margin:.58em 0 .85em}
 #classic2 .c2-copy{color:var(--muted);max-width:39ch;text-wrap:pretty}
-#classic2 .c2-stack{margin:1.7em 0;font-size:.74em;white-space:nowrap;color:#e3e3ed}
+#classic2 .c2-stack{display:grid;grid-template-columns:repeat(3,max-content);row-gap:.8em;margin:1.7em 0;font-size:.74em;white-space:nowrap;color:#e3e3ed}
 #classic2 .c2-stack span{display:flex;align-items:center;gap:.65em;padding:0 1.38em;border-left:1px solid var(--edge)}
-#classic2 .c2-stack span:first-child{padding-left:0;border:none}
-#classic2 .c2-stack span:last-child{padding-right:0}
+#classic2 .c2-stack span:nth-child(3n+1){padding-left:0;border:none}
+#classic2 .c2-stack span:nth-child(3n){padding-right:0}
 #classic2 .c2-stack svg{width:2.1em;height:2.1em;fill:none;stroke:currentColor;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
 #classic2 .c2-status{gap:.65em;font-size:.8em;flex-wrap:wrap}
 #classic2 .c2-status span{color:#70ed8e;font-weight:600;white-space:nowrap;background:#15321fbd;padding:.42em .76em;border-radius:.65em}
