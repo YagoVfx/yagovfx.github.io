@@ -52,8 +52,36 @@ window.renderClassic2 = function (data, actions) {
   }
   const nav=make(make(root,'header'),'nav','wrap');
   const brand=make(nav,'div','brand');
+  // Redrawn wordmarks use currentColor to follow the selected theme.
+  const marks={
+    'alkimia interactive':`<svg viewBox="0 0 270 130">
+      <g fill="none" stroke="currentColor" stroke-width="6">
+        <path d="M88 94A59 59 0 1 1 189 37M196 62A59 59 0 0 1 88 94M137 6V45"/>
+        <path stroke-width="7" d="M8 87L19 58 31 87M13 76H26M48 51V84H61M81 51V87M100 52L81 69 100 86M137 51V88M165 87L170 53 181 79 192 53 196 87M223 51V87M240 87L252 58 264 87M246 76H258"/>
+      </g></svg>`,
+    'magic media':`<svg viewBox="0 0 112 82">
+      <path fill="currentColor" d="M50 29L91 3Q96 0 97 7L109 74Q110 81 103 78L58 61 74 52 93 60 86 23 62 38Z"/>
+      <path fill="#ff174d" d="M3 73L14 7Q15 0 21 3L77 35Q83 40 77 44L24 72 27 55 56 40 26 23 16 75Q8 84 3 73Z"/></svg>`,
+    'gato salvaje studio':`<svg viewBox="0 0 250 132">
+      <path fill="#ff613b" d="M2 80L31 45 33 46 64 19 43 46 41 45ZM13 110L40 72 42 73 85 28 86 30 112 9 84 43 86 44 54 74 52 73ZM46 115L69 85 68 84 122 34 104 59 105 60ZM80 115L99 89 101 90 125 68 108 93 106 92Z"/>
+      <g fill="none" stroke="currentColor" stroke-width="6">
+        <path d="M155 5H135V84H154V17H145M166 87V5H184V87M166 76H184M195 5H218M206 5V87M228 5H246V84H228Z"/>
+        <path stroke-width="4" d="M148 95H135V104H147V127H135M155 95H170M163 95V129M179 93V127H191V93M202 95H210L214 99V123L210 127H202ZM223 93V129M233 95H246V127H233Z"/>
+      </g></svg>`
+  };
   function setBrand(){
     brand.replaceChildren();
+    const mark=marks[selected?.name?.trim().toLowerCase()];
+    if(mark){
+      brand.classList.remove('c2-personal');
+      brand.innerHTML=mark;
+      const svg=brand.firstElementChild;
+      svg.setAttribute('role','img');
+      svg.setAttribute('aria-label',selected.name);
+      brand.title=selected.name;
+      return;
+    }
+    brand.removeAttribute('title');
     const logo=make(brand,'img');
     const personal=!selected?.logo || selected.id==='c5' || selected.id==='reel';
     logo.alt=personal?'Yago FX':selected.name;
@@ -203,13 +231,24 @@ window.renderClassic2 = function (data, actions) {
         featured.querySelector('button').focus({preventScroll:true});
         if(featured.getBoundingClientRect().top<0)featured.scrollIntoView({block:'center'});
       });
+      card.dataset.studio=c.id;
       card.setAttribute('aria-pressed',selected===c);
       artwork(card,c,false);
+      const count=clips(c).length;
+      const counter=make(card,'span','count');
+      counter.innerHTML='<svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M2 6l8-4 8 4-8 4zM2 10l8 4 8-4M2 14l8 4 8-4"/></svg>';
+      counter.append(String(count));
+      counter.setAttribute('aria-label',count+tr(' videos',' vídeos'));
       const caption=make(card,'span','caption');
       const project=c.projects?.[0]?.name;
-      make(caption,'span',null,(c.id==='c1'&&project?project:c.name).replace(/^Gothic Remake$/i,'Gothic 1 Remake'));
-      const engine=(c.engine||'').replace(/Unreal Engine\s*/i,'UE');
-      make(caption,'small',null,c.id==='reel'?engine:['VFX',engine].filter(Boolean).join(' · '));
+      const waylanders=/^gato salvaje studio$/i.test(c.name);
+      const name=(project||(waylanders?'The Waylanders':c.name))
+        .replace(/^Gothic Remake$/i,'Gothic 1 Remake').replace(/^Remnant 2$/i,'Remnant II');
+      make(caption,'strong','game',name);
+      if(name!==c.name)make(caption,'span','studio',c.name);
+      if(c.role)make(caption,'span','position',c.role);
+      const engine=(c.engine||'').replace(/unreal engine\s*/i,'UE');
+      if(engine)make(card,'span','engine',engine);
     }
   }
   draw();
