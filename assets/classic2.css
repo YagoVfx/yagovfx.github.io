@@ -41,8 +41,9 @@
 #classic2 .c2-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em;padding:2px .4em}
 #classic2 .c2-card{aspect-ratio:2.2;container-type:inline-size;border-radius:.78em;transition:box-shadow .2s;background:#100f1c;box-shadow:0 0 0 1px #54486e}
 #classic2 .c2-card img{height:81%;filter:brightness(.87)}
-#classic2 .c2-card.c2-gothic img{height:72%;object-position:center 88%}
+#classic2 .c2-card.c2-gothic img{height:72%;object-position:center 83%}
 #classic2 .c2-card[data-studio="c2"] img,#classic2 .c2-card[data-studio="c4"] img{height:75%;transform:scale(1.04)}
+#classic2 .c2-card[data-studio="c4"] img{object-position:center 39%}
 #classic2 .c2-card:after{background:linear-gradient(0deg,#100f1c 0%,#100f1c 22%,#100f1cf2 29%,#100f1cc2 44%,transparent 71%),linear-gradient(90deg,#090b133d,transparent 70%)}
 #classic2 .c2-card:is(:hover,[aria-pressed=true]){box-shadow:0 0 0 2px #ad78fa}
 #classic2 .c2-card:is(:hover,[aria-pressed=true]) img{filter:brightness(1)}
