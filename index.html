@@ -933,6 +933,8 @@ html,body{font-family:var(--sans);background:var(--bg);color:var(--txt);}
 <script src="assets/jobs/jobs-map.js"></script>
 <script src="assets/jobs/jobs-insights.js"></script>
 <script src="assets/jobs/jobs-ui.js"></script>
+<link rel="stylesheet" href="assets/classic2.css">
+<script src="assets/classic2.js" defer></script>
 </head>
 <body>
 <div class="toast" id="toast"></div>
@@ -1044,6 +1046,7 @@ html,body{font-family:var(--sans);background:var(--bg);color:var(--txt);}
      desde aquí — applySkinVisibility() decide cuál de las tres mostrar.
      Todo el contenido se genera en JS (renderCleanSkin) a partir de D,
      los mismos datos que usa Classic, así que nunca se desincroniza. -->
+<div id="classic2" hidden></div>
 <div id="cleanSkinRoot" style="display:none;">
   <div class="cln-topright">
     <button class="cln-langbtn" onclick="toggleLang();renderCleanSkin();">EN / ES</button>
@@ -1350,6 +1353,7 @@ const SIZES=[{id:'small',name:'Small',desc:'140px',h:140},{id:'medium',name:'Med
 function applyPlayerSize(){const s=SIZES.find(x=>x.id===D.playerSize)||SIZES[1];document.documentElement.style.setProperty('--clips-h',s.h+'px');}
 /* ══ AUTOPLAY ══ */
 function autoplayOnLoad(){
+  if(getActiveSkin()==='classic2')return;
   const r=D.reel;
   if(r&&r.enabled!==false&&r.video){
     const iframe=document.getElementById('mainFrame');
@@ -1378,7 +1382,10 @@ let activeCompany=null;
    activo o no; cuando está oculto simplemente no se ve, pero su propio
    código de renderizado no sabe que existe una skin alternativa. */
 
-function getActiveSkin(){return D.skin||'classic';}
+function getActiveSkin(){
+  const preview=new URLSearchParams(location.search).get('skin');
+  return ['classic2','classic','clean','reel'].includes(preview)?preview:(D.skin||'classic');
+}
 
 /* Overlays como el de Devlog (#postOverlay) o VFX Jobs (#vfxJobsOverlay) son
    compartidos por ambas skins y pintan con las MISMAS variables CSS globales
@@ -1418,6 +1425,14 @@ function applySkinVisibility(){
   const reel=document.getElementById('reelSkinRoot');
   if(!app||!cln||!reel)return;
   const skin=getActiveSkin();
+  const c2=document.getElementById('classic2');
+  c2.hidden=skin!=='classic2';
+  if(!c2.hidden){
+    document.getElementById('mainFrame').src='about:blank';
+    window.renderClassic2(D,{devlog:openDevlog,jobs:openVfxJobsPublic,embed:_embed,
+      language:()=>{toggleLang();applySkinVisibility();},available:t('open_to_work')});
+  }else c2.replaceChildren();
+  app.hidden=skin!=='classic';
   app.style.display=skin==='classic'?'':'none';
   cln.style.display=skin==='clean'?'block':'none';
   reel.style.display=skin==='reel'?'block':'none';
