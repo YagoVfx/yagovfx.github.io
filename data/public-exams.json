@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "coverageVersion": 2,
-  "lastAttemptAt": "2026-12-15T10:10:14.568156+00:00",
-  "updatedAt": "2026-12-15T10:10:14.568156+00:00",
+  "lastAttemptAt": "2026-12-15T10:51:32.890986+00:00",
+  "updatedAt": "2026-12-15T10:51:32.890986+00:00",
   "calls": [
     {
       "id": "pag-223603",
@@ -23,7 +23,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25529.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:10:14.568156+00:00"
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
     },
     {
       "id": "pag-223602",
@@ -44,7 +44,28 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25528.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:10:14.568156+00:00"
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+    },
+    {
+      "id": "pag-223543",
+      "reference": "223543",
+      "title": "CELADOR",
+      "organization": "Ministerio de Defensa",
+      "location": "NACIONAL",
+      "area": "national",
+      "adminScope": "state",
+      "municipality": null,
+      "qualification": "CERTIFICADO DE ESCOLARIDAD O EQUIVALENTE.",
+      "fit": "review",
+      "places": 106,
+      "freePlaces": 76,
+      "closingDate": "2026-12-30",
+      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
+      "status": "open",
+      "source": "PAG · exportación XML oficial",
+      "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
+      "access": "Acceso libre; verificar requisitos específicos en las bases",
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
     },
     {
       "id": "pag-223540",
@@ -65,7 +86,28 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:10:14.568156+00:00"
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+    },
+    {
+      "id": "pag-223538",
+      "reference": "223538",
+      "title": "AUXILIAR DE FUNCIÓN ADMINISTRATIVA",
+      "organization": "Ministerio de Defensa",
+      "location": "NACIONAL",
+      "area": "national",
+      "adminScope": "state",
+      "municipality": null,
+      "qualification": "TÉCNICO/A EN FORMACIÓN PROFESIONAL GRADO MEDIO, O GRADUADO EN EDUCACIÓN SECUNDARIA OBLIGATORIA, O EQUIVALENTE.",
+      "fit": "review",
+      "places": 19,
+      "freePlaces": 19,
+      "closingDate": "2026-12-30",
+      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
+      "status": "open",
+      "source": "PAG · exportación XML oficial",
+      "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
+      "access": "Acceso libre; verificar requisitos específicos en las bases",
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
     },
     {
       "id": "pag-223536",
@@ -86,7 +128,28 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:10:14.568156+00:00"
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+    },
+    {
+      "id": "pag-223533",
+      "reference": "223533",
+      "title": "TITULADO/A ADMINISTRATIVO/A DE ADMINISTRACIÓN SANITARIA",
+      "organization": "Ministerio de Defensa",
+      "location": "NACIONAL",
+      "area": "national",
+      "adminScope": "state",
+      "municipality": null,
+      "qualification": "Técnico/a en Formación Profesional Grado Superior, o Bachiller, o equivalente",
+      "fit": "review",
+      "places": 29,
+      "freePlaces": 29,
+      "closingDate": "2026-12-30",
+      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
+      "status": "open",
+      "source": "PAG · exportación XML oficial",
+      "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
+      "access": "Acceso libre; verificar requisitos específicos en las bases",
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
     },
     {
       "id": "pag-223529",
@@ -107,7 +170,28 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:10:14.568156+00:00"
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+    },
+    {
+      "id": "pag-223450",
+      "reference": "223450",
+      "title": "ESCALA ADMINISTRATIVA",
+      "organization": "Universidad de Las Palmas de Gran Canaria",
+      "location": "LOCAL · CANARIAS · LAS PALMAS",
+      "area": "other",
+      "adminScope": "university",
+      "municipality": null,
+      "qualification": "Bachiller o Técnico.",
+      "fit": "review",
+      "places": 40,
+      "freePlaces": 40,
+      "closingDate": "2026-12-29",
+      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
+      "status": "open",
+      "source": "PAG · exportación XML oficial",
+      "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24883.pdf",
+      "access": "Acceso libre; verificar requisitos específicos en las bases",
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
     },
     {
       "id": "pag-223435",
@@ -128,7 +212,28 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:10:14.568156+00:00"
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+    },
+    {
+      "id": "pag-223433",
+      "reference": "223433",
+      "title": "GENERAL ADMINISTRATIVO DE LA ADMINISTRACIÓN DEL ESTADO",
+      "organization": "Ministerio para la Transformación Digital y de la Función Pública",
+      "location": "NACIONAL",
+      "area": "national",
+      "adminScope": "state",
+      "municipality": null,
+      "qualification": "Bachiller o Técnico o equivalente.",
+      "fit": "review",
+      "places": 2300,
+      "freePlaces": 2077,
+      "closingDate": "2026-12-29",
+      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
+      "status": "open",
+      "source": "PAG · exportación XML oficial",
+      "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf",
+      "access": "Acceso libre; verificar requisitos específicos en las bases",
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
     },
     {
       "id": "pag-223355",
@@ -149,7 +254,70 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/20/pdfs/BOE-A-2026-24335.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:10:14.568156+00:00"
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+    },
+    {
+      "id": "pag-223310",
+      "reference": "223310",
+      "title": "AUXILIAR ADMINISTRATIVO",
+      "organization": "Universidad Complutense de Madrid",
+      "location": "LOCAL · MADRID, COMUNIDAD DE · MADRID",
+      "area": "other",
+      "adminScope": "university",
+      "municipality": null,
+      "qualification": "Graduado en Educación Secundaria Obligatoria o equivalente",
+      "fit": "review",
+      "places": 40,
+      "freePlaces": 38,
+      "closingDate": "2026-12-17",
+      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
+      "status": "open",
+      "source": "PAG · exportación XML oficial",
+      "url": "https://www.boe.es/boe/dias/2026/11/24/pdfs/BOE-A-2026-24676.pdf",
+      "access": "Acceso libre; verificar requisitos específicos en las bases",
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+    },
+    {
+      "id": "pag-223309",
+      "reference": "223309",
+      "title": "AUXILIAR ADMINISTRATIVO",
+      "organization": "Universidad Complutense de Madrid",
+      "location": "LOCAL · MADRID, COMUNIDAD DE · MADRID",
+      "area": "other",
+      "adminScope": "university",
+      "municipality": null,
+      "qualification": "Graduado en Educación Secundaria Obligatoria o equivalente",
+      "fit": "review",
+      "places": 48,
+      "freePlaces": 45,
+      "closingDate": "2026-12-17",
+      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
+      "status": "open",
+      "source": "PAG · exportación XML oficial",
+      "url": "https://www.boe.es/boe/dias/2026/11/24/pdfs/BOE-A-2026-24676.pdf",
+      "access": "Acceso libre; verificar requisitos específicos en las bases",
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+    },
+    {
+      "id": "pag-221146",
+      "reference": "221146",
+      "title": "ESCALA ADMINISTRATIVA",
+      "organization": "Universidad de Granada",
+      "location": "LOCAL · ANDALUCÍA · GRANADA",
+      "area": "other",
+      "adminScope": "university",
+      "municipality": null,
+      "qualification": "Grado, diplomatura, ingeniería técnica, arquitectura técnica o equivalente",
+      "fit": "review",
+      "places": 46,
+      "freePlaces": 42,
+      "closingDate": "2026-12-17",
+      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
+      "status": "open",
+      "source": "PAG · exportación XML oficial",
+      "url": "https://www.boe.es/boe/dias/2026/07/04/pdfs/BOE-A-2026-14538.pdf",
+      "access": "Acceso libre; verificar requisitos específicos en las bases",
+      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
     }
   ],
   "sources": [
@@ -157,7 +325,7 @@
       "name": "PAG · exportación XML completa",
       "status": "ok",
       "examined": 255,
-      "matched": 7
+      "matched": 15
     },
     {
       "name": "Concello de Vigo · procesos municipales",
