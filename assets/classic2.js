@@ -41,13 +41,48 @@ window.renderClassic2 = function (data, actions) {
   let selected=projects.find(c=>c.id===root.dataset.selected)||projects[0];
   let all=root.dataset.expanded==='true';
   root.replaceChildren();
-  const scene=valid(companies.find(c=>c.id==='c2')?.thumb);
-  if(scene)root.style.setProperty('--scenery','url("'+scene+'")');
+  const scene=valid(data.classic2Background);
+  document.body.style.removeProperty('--c2-wallpaper');
+  if(scene){
+    const test=new Image();
+    test.onload=()=>{
+      if(nav.isConnected)document.body.style.setProperty('--c2-wallpaper','url("'+scene+'")');
+    };
+    test.src=scene;
+  }
   const nav=make(make(root,'header'),'nav','wrap');
   const brand=make(nav,'div','brand');
-  const logo=make(brand,'img');logo.src='YF_Logo.jpeg';logo.alt='';
-  make(brand,'span',null,'YAGO FX');
-  button(nav,'dev','Devlog',actions.devlog);
+  function setBrand(){
+    brand.replaceChildren();
+    const logo=make(brand,'img');
+    const personal=!selected?.logo || selected.id==='c5' || selected.id==='reel';
+    logo.alt=personal?'Yago FX':selected.name;
+    logo.onerror=()=>{brand.textContent=logo.alt;};
+    logo.src=personal?'YF_Logo.jpeg':valid(selected.logo);
+    brand.classList.toggle('c2-personal',personal);
+    if(personal)make(brand,'span',null,'YAGO FX');
+  }
+  let light=false;
+  try {light=localStorage.getItem('classic2-mode')==='light';}catch{}
+  const postHeader=document.querySelector('#postOverlay .po-header');
+  postHeader.querySelector('.c2-theme')?.remove();
+  const switches=[nav,postHeader].map(parent=>button(parent,'theme','',()=>{
+    light=!light;
+    updateTheme();
+    try {localStorage.setItem('classic2-mode',light?'light':'dark');}catch{}
+  }));
+  function updateTheme(){
+    document.body.classList.toggle('c2-light',light);
+    for(const control of switches){
+      control.title=light?tr('Dark mode','Modo oscuro'):tr('Light mode','Modo claro');
+      control.setAttribute('aria-label',control.title);
+      control.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+(light?
+        '<path fill="currentColor" d="M21 14A9 9 0 0 1 10 3a9.3 9.3 0 1 0 11 11Z"/>':
+        '<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>')+'</svg>';
+    }
+  }
+  updateTheme();
+  button(nav,'dev','Devlog',()=>{if(featured.querySelector('iframe'))draw();actions.devlog();});
   for(const l of data.links||[])if(l.showInHeader)link(nav,l.label,l.url,/artstation/i.test(l.label)?'primary':'');
   const main=make(root,'main','wrap');
   const intro=make(main,'section','intro');
@@ -72,7 +107,7 @@ window.renderClassic2 = function (data, actions) {
     const label=make(status,'small',null,tags.slice(0,3).join(' · ').replace('Permanent contract','Permanent'));
     label.title=tags.join(' · ');
   }
-  const featured=make(intro,'div');
+  const featured=make(intro,'div','featured');
   const heading=make(main,'div','heading');
   make(heading,'h2',null,tr('Selected projects','Proyectos destacados'));
   const more=button(heading,'',null,()=>{all=!all;root.dataset.expanded=all;draw();more.focus();});
@@ -80,41 +115,51 @@ window.renderClassic2 = function (data, actions) {
   const foot=make(main,'footer');
   button(foot,'',tr('Español','English'),actions.language);
   if(data.vfxJobsPublic)button(foot,'','VFX Jobs',actions.jobs);
-  if(reel?.enabled!==false && reel?.video) button(foot,'',reel.title||'Demo Reel',()=>play([reel]));
+  if(reel?.enabled!==false && reel?.video) button(foot,'',reel.title||'Demo Reel',()=>{selected=projects.find(c=>c.id==='reel');root.dataset.selected='reel';draw();play([reel]);featured.scrollIntoView({block:'center'});});
   if(tags.length>3)make(foot,'span',null,tags.slice(3).join(' · '));
   if(actions.editor)button(foot,'','⚙ Panel',actions.editor);
-  const dialog=make(root,'dialog');
-  dialog.setAttribute('aria-label',tr('Video player','Reproductor de vídeo'));
-  dialog.onclose=()=>dialog.replaceChildren();
-  dialog.onclick=e=>{if(e.target===dialog)dialog.close();};
-  function play(list,company){
+  function play(list){
     if(!list.length)return;
-    dialog.replaceChildren();
-    const row=make(dialog,'div','row');
-    const title=make(row,'strong');
-    const close=button(row,'',tr('Close ×','Cerrar ×'),()=>dialog.close());
-    const frame=make(dialog,'iframe');
+    featured.replaceChildren();
+    featured.classList.add('c2-playing');
+    const stage=make(featured,'div','stage');
+    const frame=make(stage,'iframe');
     frame.allow='autoplay; fullscreen; picture-in-picture';
     frame.allowFullscreen=true;
-    if(company?.role){
-      make(dialog,'p','credits',[company.name,company.role,company.period].filter(Boolean).join(' · '));
-      const desc=es && company.desc_es?company.desc_es:company.desc;
-      if(desc)make(dialog,'p','description',desc);
-    }
-    const choices=make(dialog,'div','clips');
+    const rail=make(featured,'div','rail');
+    rail.hidden=list.length===1;
+    const row=make(featured,'div','row');
+    const title=make(row,'strong');
+    const stop=button(row,'stop',tr('Close ×','Cerrar ×'),()=>{draw();featured.querySelector('button').focus();});
     function load(clip){
       const raw=valid(actions.embed(clip.video));
       if(!raw)return;
       const url=new URL(raw);
       url.searchParams.set('autoplay','1');
+      url.searchParams.set('playsinline','1');
       title.textContent=frame.title=clip.title||'Video';
       frame.src=url.href;
-      [...choices.children].forEach((el,i)=>el.setAttribute('aria-current',list[i]===clip));
+      [...rail.children].forEach((el,i)=>el.setAttribute('aria-current',String(list[i]===clip)));
     }
-    if(list.length>1)list.forEach((clip,i)=>button(choices,'',clip.title||'Clip '+(i+1),()=>load(clip)));
+    list.forEach((clip,i)=>{
+      const choice=button(rail,'clip','',()=>load(clip));
+      choice.setAttribute('aria-label',choice.title=clip.title||'Clip '+(i+1));
+      const src=valid(clip.thumb)||valid(selected.thumb);
+      if(src){
+        const image=make(choice,'img');
+        image.alt='';
+        image.onerror=()=>image.remove();
+        image.src=src;
+      }
+      make(choice,'span',null,String(i+1).padStart(2,'0'));
+    });
+    if(selected.role){
+      const credits=make(featured,'details','credits');
+      make(credits,'summary',null,[selected.name,selected.role,selected.period].filter(Boolean).join(' · '));
+      make(credits,'p','description',es && selected.desc_es?selected.desc_es:selected.desc);
+    }
     load(list[0]);
-    dialog.showModal();
-    close.focus();
+    stop.focus({preventScroll:true});
   }
   function artwork(el,c,hero){
     el.classList.add('c2-image');
@@ -133,10 +178,12 @@ window.renderClassic2 = function (data, actions) {
     }
   }
   function draw(){
+    setBrand();
+    featured.classList.remove('c2-playing');
     featured.replaceChildren();grid.replaceChildren();
     if(!selected)return;
     const videos=clips(selected);
-    const hero=button(featured,'hero',null,()=>play(videos,selected));
+    const hero=button(featured,'hero',null,()=>play(videos));
     artwork(hero,selected,true);
     if(videos.length)make(hero,'span','play');
     else hero.disabled=true;
@@ -151,7 +198,7 @@ window.renderClassic2 = function (data, actions) {
     if(!shown.includes(selected))shown[2]=selected;
     for(const c of shown){
       const card=button(grid,'card',null,()=>{
-        if(selected===c && clips(c).length){play(clips(c),c);return;}
+        if(selected===c && clips(c).length){play(clips(c));featured.scrollIntoView({block:'center'});return;}
         selected=c;root.dataset.selected=c.id;draw();
         featured.querySelector('button').focus({preventScroll:true});
         if(featured.getBoundingClientRect().top<0)featured.scrollIntoView({block:'center'});

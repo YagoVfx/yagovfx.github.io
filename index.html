@@ -933,8 +933,8 @@ html,body{font-family:var(--sans);background:var(--bg);color:var(--txt);}
 <script src="assets/jobs/jobs-map.js"></script>
 <script src="assets/jobs/jobs-insights.js"></script>
 <script src="assets/jobs/jobs-ui.js"></script>
-<link rel="stylesheet" href="assets/classic2.css">
-<script src="assets/classic2.js" defer></script>
+<link rel="stylesheet" href="assets/classic2.css?v=2">
+<script src="assets/classic2.js?v=2" defer></script>
 </head>
 <body>
 <div class="toast" id="toast"></div>
@@ -1426,6 +1426,7 @@ function applySkinVisibility(){
   if(!app||!cln||!reel)return;
   const skin=getActiveSkin();
   const c2=document.getElementById('classic2');
+  document.body.classList.toggle('c2-active',skin==='classic2');
   c2.hidden=skin!=='classic2';
   if(!c2.hidden){
     document.getElementById('mainFrame').src='about:blank';
@@ -2706,9 +2707,13 @@ function openDevlog(){
 }
 function _closeDevlog(){document.getElementById('postOverlay').classList.remove('open');}
 function _showPostList(){
+  if(getActiveSkin()==='classic2'){
+    document.getElementById('postOverlay').scrollTop=0;
+    document.getElementById('psBlocks').replaceChildren();
+  }
   document.getElementById('postListView').style.display='block';
   document.getElementById('postSingleView').classList.remove('visible');
-  document.getElementById('postOverlayTitle').textContent='Devlog';
+  document.getElementById('postOverlayTitle').textContent=getActiveSkin()==='classic2'?'YAGO FX':'Devlog';
   _renderCats();_renderGrid();
 }
 function _renderCats(){
@@ -2751,7 +2756,8 @@ function _openPost(id){
   const p=(D.posts||[]).find(x=>x.id===id);if(!p)return;
   document.getElementById('postListView').style.display='none';
   const sv=document.getElementById('postSingleView');sv.classList.add('visible');
-  document.getElementById('postOverlayTitle').textContent=p.title||'Post';
+  if(getActiveSkin()==='classic2')document.getElementById('postOverlay').scrollTop=0;
+  document.getElementById('postOverlayTitle').textContent=getActiveSkin()==='classic2'?'Devlog':p.title||'Post';
   document.getElementById('psCats').innerHTML=(p.cats||[]).map(ct=>`<span class="post-cat-tag">${ct}</span>`).join('');
   document.getElementById('psTitle').textContent=p.title||'';
   const isPrem=!!p.premium;
