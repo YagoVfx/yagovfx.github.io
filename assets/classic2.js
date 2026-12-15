@@ -1,3 +1,16 @@
+let classic2Youtube;
+function youtubeReady(){
+  if(window.YT?.Player)return Promise.resolve(window.YT);
+  if(!classic2Youtube)classic2Youtube=new Promise((resolve,reject)=>{
+    const previous=window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady=()=>{resolve(window.YT);previous?.();};
+    const script=document.createElement('script');
+    script.src='https://www.youtube.com/iframe_api';
+    script.onerror=()=>{classic2Youtube=null;reject(new Error('YouTube API unavailable'));};
+    document.head.append(script);
+  });
+  return classic2Youtube;
+}
 // Classic 2 shares the live portfolio model with the other skins.
 window.renderClassic2 = function (data, actions) {
   const root = document.getElementById('classic2');
@@ -40,6 +53,7 @@ window.renderClassic2 = function (data, actions) {
   };
   let selected=projects.find(c=>c.id===root.dataset.selected)||projects[0];
   let all=root.dataset.expanded==='true';
+  root.releasePlayer?.();
   root.replaceChildren();
   const scene=valid(data.classic2Background);
   document.body.style.removeProperty('--c2-wallpaper');
@@ -71,6 +85,13 @@ window.renderClassic2 = function (data, actions) {
   };
   function setBrand(){
     brand.replaceChildren();
+    if(!root.dataset.selected || !selected?.logo || selected.id==='c5' || selected.id==='reel'){
+      brand.classList.add('c2-personal');
+      brand.title='Yago FX';
+      brand.innerHTML='<svg viewBox="0 0 42 26" aria-hidden="true"><defs><linearGradient id="yf-gradient" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#7950cd"/><stop offset="1" stop-color="#b081fa"/></linearGradient></defs><path fill="url(#yf-gradient)" d="M1 25 16 1H26L11 25ZM17 25 32 1H42L27 25Z"/></svg>';
+      make(brand,'span',null,'YAGO FX');
+      return;
+    }
     const mark=marks[selected?.name?.trim().toLowerCase()];
     if(mark){
       brand.classList.remove('c2-personal');
@@ -83,12 +104,10 @@ window.renderClassic2 = function (data, actions) {
     }
     brand.removeAttribute('title');
     const logo=make(brand,'img');
-    const personal=!selected?.logo || selected.id==='c5' || selected.id==='reel';
-    logo.alt=personal?'Yago FX':selected.name;
+    brand.classList.remove('c2-personal');
+    logo.alt=selected.name;
     logo.onerror=()=>{brand.textContent=logo.alt;};
-    logo.src=personal?'YF_Logo.jpeg':valid(selected.logo);
-    brand.classList.toggle('c2-personal',personal);
-    if(personal)make(brand,'span',null,'YAGO FX');
+    logo.src=valid(selected.logo);
   }
   let light=false;
   try {light=localStorage.getItem('classic2-mode')==='light';}catch{}
@@ -143,34 +162,128 @@ window.renderClassic2 = function (data, actions) {
   const foot=make(main,'footer');
   button(foot,'',tr('Español','English'),actions.language);
   if(data.vfxJobsPublic)button(foot,'','VFX Jobs',actions.jobs);
-  if(reel?.enabled!==false && reel?.video) button(foot,'',reel.title||'Demo Reel',()=>{selected=projects.find(c=>c.id==='reel');root.dataset.selected='reel';draw();play([reel]);featured.scrollIntoView({block:'center'});});
+  if(reel?.enabled!==false && reel?.video) button(foot,'',reel.title||'Demo Reel',()=>{selected=projects.find(c=>c.id==='reel');root.dataset.selected='reel';draw();startClip(reel);featured.scrollIntoView({block:'center'});});
   if(tags.length>3)make(foot,'span',null,tags.slice(3).join(' · '));
   if(actions.editor)button(foot,'','⚙ Panel',actions.editor);
-  function play(list){
-    if(!list.length)return;
+  let startClip;
+  function prepare(list){
+    root.releasePlayer?.();
     featured.replaceChildren();
-    featured.classList.add('c2-playing');
     const stage=make(featured,'div','stage');
-    const frame=make(stage,'iframe');
-    frame.allow='autoplay; fullscreen; picture-in-picture';
-    frame.allowFullscreen=true;
     const rail=make(featured,'div','rail');
-    rail.hidden=list.length===1;
-    const row=make(featured,'div','row');
+    rail.hidden=list.length<=1;
+    const bar=make(featured,'div','transport');
+    const row=make(bar,'div','controls');
+    const stop=button(bar,'stop',tr('Close ×','Cerrar ×'),()=>{draw();featured.querySelector('.c2-hero').focus();});
+    stop.hidden=true;
+    const poster=button(stage,'hero',null,()=>startClip(list[0]));
+    artwork(poster,selected,true);
+    if(list.length)make(poster,'span','play');
+    else poster.disabled=true;
+    const caption=make(poster,'span','caption');
+    make(caption,'span',null,list[0]?.title||selected.name);
+    const duration=list[0]?.duration || (list[0]?.video?.includes('0We-UgJKJp8')?'3:06':'');
+    if(duration)make(caption,'span',null,duration);
     const title=make(row,'strong');
-    const stop=button(row,'stop',tr('Close ×','Cerrar ×'),()=>{draw();featured.querySelector('button').focus();});
+    bar.classList.add('c2-idle');
+    let player,timer,timeout;
+    const release=()=>{
+      clearInterval(timer);
+      clearTimeout(timeout);
+      player?.destroy?.();
+      player=null;
+    };
+    root.releasePlayer=release;
     function load(clip){
       const raw=valid(actions.embed(clip.video));
       if(!raw)return;
+      release();
+      stage.replaceChildren();
+      row.replaceChildren();
+      stop.hidden=false;
+      bar.classList.remove('c2-idle');
+      const frame=make(stage,'iframe');
+      frame.allow='autoplay; fullscreen; picture-in-picture';
+      frame.allowFullscreen=true;
       const url=new URL(raw);
       url.searchParams.set('autoplay','1');
       url.searchParams.set('playsinline','1');
-      title.textContent=frame.title=clip.title||'Video';
-      frame.src=url.href;
+      frame.title=clip.title||'Video';
+      row.append(title);
+      title.textContent=frame.title;
       [...rail.children].forEach((el,i)=>el.setAttribute('aria-current',String(list[i]===clip)));
+      if(!/^(www\.)?youtube\.com$/.test(url.hostname)){
+        frame.src=url.href;
+        return;
+      }
+      url.searchParams.set('controls','0');
+      url.searchParams.set('enablejsapi','1');
+      url.searchParams.set('origin',location.origin);
+      frame.src=url.href;
+      function fallback(){
+        if(!frame.isConnected)return;
+        release();
+        url.searchParams.delete('enablejsapi');
+        url.searchParams.set('controls','1');
+        const native=frame.cloneNode(false);
+        native.src=url.href;
+        stage.replaceChildren(native);
+        row.replaceChildren(title);
+      }
+      timeout=setTimeout(fallback,10000);
+      youtubeReady().then(YT=>{
+        if(!frame.isConnected)return;
+        player=new YT.Player(frame,{events:{
+          onReady(event){
+            if(!frame.isConnected)return;
+            clearTimeout(timeout);
+            const api=event.target;
+            row.replaceChildren();
+            const toggle=button(row,'toggle','▶',()=>api.getPlayerState()===1?api.pauseVideo():api.playVideo());
+            const clock=make(row,'span','clock');
+            const seek=make(row,'input','seek');
+            seek.type='range';seek.min=0;seek.step=.1;seek.value=0;
+            seek.setAttribute('aria-label',tr('Seek','Posición del vídeo'));
+            let dragging=false,pausedPosition=null;
+            seek.oninput=()=>{dragging=true;clock.textContent=time(+seek.value);};
+            seek.onchange=()=>{
+              pausedPosition=api.getPlayerState()===2?+seek.value:null;
+              api.seekTo(+seek.value,true);
+              dragging=false;
+            };
+            seek.onblur=()=>{dragging=false;};
+            const audio=button(row,'audio','',()=>api.isMuted()?api.unMute():api.mute());
+            const full=button(row,'full','⛶',()=>document.fullscreenElement?document.exitFullscreen():featured.requestFullscreen?.());
+            full.setAttribute('aria-label',tr('Fullscreen','Pantalla completa'));
+            if(!featured.requestFullscreen)full.hidden=true;
+            const time=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+            function sync(){
+              if(!frame.isConnected){release();return;}
+              const playing=api.getPlayerState()===1;
+              toggle.textContent=playing?'Ⅱ':'▶';
+              toggle.setAttribute('aria-label',playing?tr('Pause','Pausar'):tr('Play','Reproducir'));
+              const muted=api.isMuted();
+              audio.setAttribute('aria-label',muted?tr('Unmute','Activar sonido'):tr('Mute','Silenciar'));
+              if(audio.dataset.muted!==String(muted)){
+                audio.dataset.muted=muted;
+                audio.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path d="'+(muted?'M16 9l6 6m0-6-6 6':'M15 8q4 4 0 8m3-11q7 7 0 14')+'"/></svg>';
+              }
+              if(dragging)return;
+              if(playing)pausedPosition=null;
+              const seconds=pausedPosition??(api.getCurrentTime()||0);
+              const length=api.getDuration()||0;
+              seek.max=length;seek.value=seconds;
+              clock.textContent=time(seconds)+' / '+time(Math.ceil(length));
+            }
+            sync();timer=setInterval(sync,350);
+          }
+        }});
+      }).catch(fallback);
     }
+    startClip=load;
     list.forEach((clip,i)=>{
       const choice=button(rail,'clip','',()=>load(clip));
+      choice.setAttribute('aria-current',String(i===0));
       choice.setAttribute('aria-label',choice.title=clip.title||'Clip '+(i+1));
       const src=valid(clip.thumb)||valid(selected.thumb);
       if(src){
@@ -186,8 +299,6 @@ window.renderClassic2 = function (data, actions) {
       make(credits,'summary',null,[selected.name,selected.role,selected.period].filter(Boolean).join(' · '));
       make(credits,'p','description',es && selected.desc_es?selected.desc_es:selected.desc);
     }
-    load(list[0]);
-    stop.focus({preventScroll:true});
   }
   function artwork(el,c,hero){
     el.classList.add('c2-image');
@@ -207,18 +318,9 @@ window.renderClassic2 = function (data, actions) {
   }
   function draw(){
     setBrand();
-    featured.classList.remove('c2-playing');
-    featured.replaceChildren();grid.replaceChildren();
+    grid.replaceChildren();
     if(!selected)return;
-    const videos=clips(selected);
-    const hero=button(featured,'hero',null,()=>play(videos));
-    artwork(hero,selected,true);
-    if(videos.length)make(hero,'span','play');
-    else hero.disabled=true;
-    const caption=make(hero,'span','caption');
-    make(caption,'span',null,videos[0]?.title||selected.name);
-    const duration=videos[0]?.duration || (videos[0]?.video?.includes('0We-UgJKJp8')?'3:06':'');
-    if(duration)make(caption,'span',null,duration);
+    prepare(clips(selected));
     more.hidden=projects.length<=3;
     more.textContent=all?tr('Show less ↑','Ver menos ↑'):tr('View all →','Ver todos →');
     more.setAttribute('aria-expanded',all);
@@ -226,7 +328,7 @@ window.renderClassic2 = function (data, actions) {
     if(!shown.includes(selected))shown[2]=selected;
     for(const c of shown){
       const card=button(grid,'card',null,()=>{
-        if(selected===c && clips(c).length){play(clips(c));featured.scrollIntoView({block:'center'});return;}
+        if(selected===c && clips(c).length){root.dataset.selected=c.id;setBrand();startClip(clips(c)[0]);featured.scrollIntoView({block:'center'});return;}
         selected=c;root.dataset.selected=c.id;draw();
         featured.querySelector('button').focus({preventScroll:true});
         if(featured.getBoundingClientRect().top<0)featured.scrollIntoView({block:'center'});

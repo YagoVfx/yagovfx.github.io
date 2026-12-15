@@ -933,8 +933,8 @@ html,body{font-family:var(--sans);background:var(--bg);color:var(--txt);}
 <script src="assets/jobs/jobs-map.js"></script>
 <script src="assets/jobs/jobs-insights.js"></script>
 <script src="assets/jobs/jobs-ui.js"></script>
-<link rel="stylesheet" href="assets/classic2.css?v=3">
-<script src="assets/classic2.js?v=3" defer></script>
+<link rel="stylesheet" href="assets/classic2.css?v=4">
+<script src="assets/classic2.js?v=4" defer></script>
 </head>
 <body>
 <div class="toast" id="toast"></div>
@@ -1432,7 +1432,7 @@ function applySkinVisibility(){
     document.getElementById('mainFrame').src='about:blank';
     window.renderClassic2(D,{devlog:openDevlog,jobs:openVfxJobsPublic,embed:_embed,
       language:()=>{toggleLang();applySkinVisibility();},available:t('open_to_work')});
-  }else c2.replaceChildren();
+  }else {c2.releasePlayer?.();c2.replaceChildren();}
   app.hidden=skin!=='classic';
   app.style.display=skin==='classic'?'':'none';
   cln.style.display=skin==='clean'?'block':'none';
