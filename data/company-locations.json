@@ -16,6 +16,12 @@
           "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
         },
         {
+          "city": "Vancouver",
+          "lat": 49.28,
+          "lon": -123.12,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
+        },
+        {
           "city": "Warsaw",
           "lat": 52.23,
           "lon": 21.01,
@@ -25,12 +31,6 @@
           "city": "Montreal",
           "lat": 45.5,
           "lon": -73.57,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
-        },
-        {
-          "city": "Vancouver",
-          "lat": 49.28,
-          "lon": -123.12,
           "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
         }
       ]
@@ -337,27 +337,33 @@
       "name": "Ubisoft",
       "locations": [
         {
-          "city": "Pune",
-          "lat": 18.52,
-          "lon": 73.86,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
           "city": "Montreal",
           "lat": 45.5,
           "lon": -73.57,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
-          "city": "Paris",
-          "lat": 48.86,
-          "lon": 2.35,
+          "city": "São Paulo",
+          "lat": -23.55,
+          "lon": -46.63,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
           "city": "Lyon",
           "lat": 45.76,
           "lon": 4.84,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
+          "city": "Pune",
+          "lat": 18.52,
+          "lon": 73.86,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
+          "city": "Paris",
+          "lat": 48.86,
+          "lon": 2.35,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -470,15 +476,15 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
-          "city": "Novato",
-          "lat": 38.11,
-          "lon": -122.57,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
-        },
-        {
           "city": "Los Angeles",
           "lat": 34.05,
           "lon": -118.24,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
+        },
+        {
+          "city": "Novato",
+          "lat": 38.11,
+          "lon": -122.57,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
@@ -548,6 +554,12 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs"
         },
         {
+          "city": "Vancouver",
+          "lat": 49.28,
+          "lon": -123.12,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs"
+        },
+        {
           "city": "São Paulo",
           "lat": -23.55,
           "lon": -46.63,
@@ -557,12 +569,6 @@
           "city": "London",
           "lat": 51.51,
           "lon": -0.13,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs"
-        },
-        {
-          "city": "Vancouver",
-          "lat": 49.28,
-          "lon": -123.12,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs"
         }
       ]
@@ -782,15 +788,15 @@
       "name": "Lightkeeper (2K)",
       "locations": [
         {
-          "city": "Novato",
-          "lat": 38.11,
-          "lon": -122.57,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/lightkeepercareers/jobs"
-        },
-        {
           "city": "Montréal",
           "lat": 45.5,
           "lon": -73.57,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/lightkeepercareers/jobs"
+        },
+        {
+          "city": "Novato",
+          "lat": 38.11,
+          "lon": -122.57,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/lightkeepercareers/jobs"
         }
       ]
@@ -906,15 +912,15 @@
       "name": "Velan Studios",
       "locations": [
         {
-          "city": "Toronto",
-          "lat": 43.65,
-          "lon": -79.38,
-          "evidence": "https://apply.workable.com/api/v1/widget/accounts/velanstudios?details=true"
-        },
-        {
           "city": "Troy",
           "lat": 42.73,
           "lon": -73.69,
+          "evidence": "https://apply.workable.com/api/v1/widget/accounts/velanstudios?details=true"
+        },
+        {
+          "city": "Toronto",
+          "lat": 43.65,
+          "lon": -79.38,
           "evidence": "https://apply.workable.com/api/v1/widget/accounts/velanstudios?details=true"
         }
       ]
@@ -1908,12 +1914,6 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
         },
         {
-          "city": "Bangalore",
-          "lat": 12.97,
-          "lon": 77.59,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
-        },
-        {
           "city": "New York",
           "lat": 40.71,
           "lon": -74.01,
@@ -1929,6 +1929,12 @@
           "city": "Toronto",
           "lat": 43.65,
           "lon": -79.38,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
+        },
+        {
+          "city": "Bangalore",
+          "lat": 12.97,
+          "lon": 77.59,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
         },
         {

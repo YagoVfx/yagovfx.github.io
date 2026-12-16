@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "coverageVersion": 2,
-  "lastAttemptAt": "2026-12-15T10:51:32.890986+00:00",
-  "updatedAt": "2026-12-15T10:51:32.890986+00:00",
+  "lastAttemptAt": "2026-12-16T06:06:10.364158+00:00",
+  "updatedAt": "2026-12-16T06:06:10.364158+00:00",
   "calls": [
     {
       "id": "pag-223603",
@@ -23,7 +23,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25529.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223602",
@@ -44,7 +44,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25528.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223543",
@@ -65,7 +65,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223540",
@@ -86,7 +86,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223538",
@@ -107,7 +107,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223536",
@@ -128,7 +128,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223533",
@@ -149,7 +149,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223529",
@@ -170,7 +170,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223450",
@@ -191,7 +191,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24883.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223435",
@@ -212,7 +212,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223433",
@@ -233,7 +233,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223355",
@@ -254,7 +254,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/20/pdfs/BOE-A-2026-24335.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223310",
@@ -275,7 +275,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/24/pdfs/BOE-A-2026-24676.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-223309",
@@ -296,7 +296,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/24/pdfs/BOE-A-2026-24676.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     },
     {
       "id": "pag-221146",
@@ -317,14 +317,14 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/07/04/pdfs/BOE-A-2026-14538.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-15T10:51:32.890986+00:00"
+      "checkedAt": "2026-12-16T06:06:10.364158+00:00"
     }
   ],
   "sources": [
     {
       "name": "PAG · exportación XML completa",
       "status": "ok",
-      "examined": 255,
+      "examined": 190,
       "matched": 15
     },
     {
