@@ -337,6 +337,12 @@
       "name": "Ubisoft",
       "locations": [
         {
+          "city": "Pune",
+          "lat": 18.52,
+          "lon": 73.86,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
           "city": "Montreal",
           "lat": 45.5,
           "lon": -73.57,
@@ -370,12 +376,6 @@
           "city": "Lyon",
           "lat": 45.76,
           "lon": 4.84,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Pune",
-          "lat": 18.52,
-          "lon": 73.86,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -509,6 +509,12 @@
           "city": "Vancouver",
           "lat": 49.28,
           "lon": -123.12,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
+        },
+        {
+          "city": "New York",
+          "lat": 40.71,
+          "lon": -74.01,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/2k/jobs"
         },
         {
@@ -716,12 +722,6 @@
           "city": "San Francisco",
           "lat": 37.77,
           "lon": -122.42,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
-        },
-        {
-          "city": "Tel Aviv",
-          "lat": 32.09,
-          "lon": 34.78,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
         }
       ]
@@ -1206,15 +1206,15 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
         },
         {
-          "city": "Carlsbad",
-          "lat": 33.16,
-          "lon": -117.35,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
-        },
-        {
           "city": "Oakville",
           "lat": 43.47,
           "lon": -79.69,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
+        },
+        {
+          "city": "Carlsbad",
+          "lat": 33.16,
+          "lon": -117.35,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
         }
       ]
@@ -1431,12 +1431,6 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
-          "city": "Warsaw",
-          "lat": 52.23,
-          "lon": 21.01,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
-        },
-        {
           "city": "London",
           "lat": 51.51,
           "lon": -0.13,
@@ -1446,6 +1440,12 @@
           "city": "Limassol",
           "lat": 34.68,
           "lon": 33.04,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Warsaw",
+          "lat": 52.23,
+          "lon": 21.01,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
@@ -1626,14 +1626,7 @@
     },
     {
       "name": "Immutable",
-      "locations": [
-        {
-          "city": "Sydney",
-          "lat": -33.87,
-          "lon": 151.21,
-          "evidence": "https://api.lever.co/v0/postings/immutable?mode=json"
-        }
-      ]
+      "locations": []
     },
     {
       "name": "Sperasoft",
@@ -1908,15 +1901,15 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
         },
         {
-          "city": "Novato",
-          "lat": 38.11,
-          "lon": -122.57,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
-        },
-        {
           "city": "New York",
           "lat": 40.71,
           "lon": -74.01,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
+        },
+        {
+          "city": "Novato",
+          "lat": 38.11,
+          "lon": -122.57,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/taketwo/jobs"
         },
         {
