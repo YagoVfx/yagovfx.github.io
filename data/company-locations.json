@@ -10,6 +10,12 @@
       "name": "CD Project",
       "locations": [
         {
+          "city": "Warsaw",
+          "lat": 52.23,
+          "lon": 21.01,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
+        },
+        {
           "city": "Boston",
           "lat": 42.36,
           "lon": -71.06,
@@ -19,12 +25,6 @@
           "city": "Montreal",
           "lat": 45.5,
           "lon": -73.57,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
-        },
-        {
-          "city": "Warsaw",
-          "lat": 52.23,
-          "lon": 21.01,
           "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
         },
         {
@@ -337,6 +337,24 @@
       "name": "Ubisoft",
       "locations": [
         {
+          "city": "Paris",
+          "lat": 48.86,
+          "lon": 2.35,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
+          "city": "Malmö",
+          "lat": 55.61,
+          "lon": 13.0,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
+          "city": "Singapore",
+          "lat": 1.35,
+          "lon": 103.82,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
           "city": "Pune",
           "lat": 18.52,
           "lon": 73.86,
@@ -346,12 +364,6 @@
           "city": "Montreal",
           "lat": 45.5,
           "lon": -73.57,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Paris",
-          "lat": 48.86,
-          "lon": 2.35,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -385,21 +397,9 @@
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
-          "city": "Singapore",
-          "lat": 1.35,
-          "lon": 103.82,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
           "city": "Barcelona",
           "lat": 41.39,
           "lon": 2.17,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Malmö",
-          "lat": 55.61,
-          "lon": 13.0,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -527,14 +527,7 @@
     },
     {
       "name": "Activision",
-      "locations": [
-        {
-          "city": "Warsaw",
-          "lat": 52.23,
-          "lon": 21.01,
-          "evidence": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Warsaw/Senior-VFX-Artist---Gameplay_R027861"
-        }
-      ]
+      "locations": []
     },
     {
       "name": "Bungie",
@@ -728,32 +721,7 @@
     },
     {
       "name": "Gameloft",
-      "locations": [
-        {
-          "city": "Paris",
-          "lat": 48.86,
-          "lon": 2.35,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
-        },
-        {
-          "city": "Barcelona",
-          "lat": 41.39,
-          "lon": 2.17,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
-        },
-        {
-          "city": "Montreal",
-          "lat": 45.5,
-          "lon": -73.57,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
-        },
-        {
-          "city": "Seattle",
-          "lat": 47.61,
-          "lon": -122.33,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/gameloft/postings?limit=100"
-        }
-      ]
+      "locations": []
     },
     {
       "name": "2K Valencia / 31st Union",
@@ -1425,24 +1393,6 @@
       "name": "Tripledot Studios",
       "locations": [
         {
-          "city": "Berlin",
-          "lat": 52.52,
-          "lon": 13.41,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
-        },
-        {
-          "city": "London",
-          "lat": 51.51,
-          "lon": -0.13,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
-        },
-        {
-          "city": "Limassol",
-          "lat": 34.68,
-          "lon": 33.04,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
-        },
-        {
           "city": "Warsaw",
           "lat": 52.23,
           "lon": 21.01,
@@ -1452,6 +1402,24 @@
           "city": "Barcelona",
           "lat": 41.39,
           "lon": 2.17,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Berlin",
+          "lat": 52.52,
+          "lon": 13.41,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Limassol",
+          "lat": 34.68,
+          "lon": 33.04,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "London",
+          "lat": 51.51,
+          "lon": -0.13,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
@@ -1963,12 +1931,6 @@
     {
       "name": "Wargaming",
       "locations": [
-        {
-          "city": "Berlin",
-          "lat": 52.52,
-          "lon": 13.41,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/wargamingen/jobs"
-        },
         {
           "city": "Kyiv",
           "lat": 50.45,
