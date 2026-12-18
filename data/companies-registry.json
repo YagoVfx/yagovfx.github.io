@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T22:16:33Z",
+  "generatedAt": "2026-12-18T05:39:00Z",
   "note": "Evaluada = evidencia directa del portal o su identidad (scanner-run o web-research). Conectada = consulta correcta con listado reconocido; no implica vacantes VFX ni elegibilidad para España.",
   "totals": {
     "registered": 240,
     "withDirectEvidence": 235,
     "byState": {
-      "active": 203,
-      "pending": 23,
+      "active": 211,
+      "pending": 15,
       "blocked": 8,
       "unsupported": 6
     }
@@ -25,16 +25,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -47,20 +47,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 62 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 63 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -77,16 +77,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -103,16 +103,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": false,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "sharedSource": "CI Games"
@@ -130,16 +130,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -156,16 +156,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -182,16 +182,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -208,16 +208,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -234,16 +234,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -260,16 +260,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -286,16 +286,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -312,16 +312,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -333,21 +333,21 @@
       "ats": "room8",
       "method": "api",
       "reliability": "alta",
-      "state": "pending",
-      "reason": "Fallo en el ultimo escaneo: Expecting value: line 1 column 1 (char 0)",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 24 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -364,16 +364,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -390,16 +390,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -416,16 +416,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -442,16 +442,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -468,16 +468,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -494,16 +494,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -520,16 +520,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -546,16 +546,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -572,16 +572,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -594,20 +594,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 250 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 252 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -624,16 +624,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -650,17 +650,17 @@
       "priority": "alta",
       "spainCompat": "posible: la web declara «global remote work», no nombra España",
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Web oficial lista «VFX Artist #remote #senior» (ficha /careers/vfx-artist) y «Technical Artist #remote #middle». Sin tipo de contrato, salario ni fecha.",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
@@ -683,17 +683,17 @@
       "priority": "media",
       "spainCompat": "posible: oficina en Valencia (España) y trabajo remoto asíncrono; no confirmado para el puesto",
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Una ficha abierta «Real-Time VFX Artist» (Niagara/UE5). Sedes: Austin (EE. UU.) y Valencia (España).",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
@@ -716,17 +716,17 @@
       "priority": "media",
       "spainCompat": "estudio en Barcelona; los puestos VFX vistos exigen trabajo presencial (no remoto)",
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Ofertas «Senior VFX Artist» en Dublín, Quebec y Barcelona, a jornada completa y presenciales.",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
@@ -749,16 +749,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -775,16 +775,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -797,20 +797,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 2 ofertas VFX; 152 anuncios examinados.",
+      "reason": "Portal directo consultado: 2 ofertas VFX; 151 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -827,16 +827,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -853,16 +853,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -879,16 +879,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -901,21 +901,21 @@
       "method": "html-adapter",
       "reliability": "baja",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
       "priority": "media",
       "spainCompat": "estudio en Barcelona; ofertas VFX vistas como presenciales/híbridas, remoto no confirmado",
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Estudios en Copenhague, Malmö, Barcelona, Brighton y Estambul; VFX Artist (007 First Light) publicado en Barcelona.",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
@@ -938,17 +938,17 @@
       "priority": "alta",
       "spainCompat": "posible: puestos «Fully Remote» con restricción «North America, Europe» (según agregadores)",
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Varias vacantes VFX/Tech Art remotas (Senior VFX Artist, Lead Outsourcing VFX Artist…). Contrato no indicado.",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
@@ -971,16 +971,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -997,16 +997,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1023,16 +1023,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1049,16 +1049,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1071,20 +1071,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 4 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1097,20 +1097,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 5 ofertas VFX; 186 anuncios examinados.",
+      "reason": "Portal directo consultado: 5 ofertas VFX; 190 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1127,16 +1127,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1153,16 +1153,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1179,16 +1179,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1205,16 +1205,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1231,16 +1231,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1257,16 +1257,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1279,20 +1279,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 2 ofertas VFX; 87 anuncios examinados.",
+      "reason": "Portal directo consultado: 2 ofertas VFX; 88 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1309,16 +1309,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1335,16 +1335,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1357,20 +1357,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 24 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 25 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1387,16 +1387,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1413,16 +1413,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1439,16 +1439,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1465,16 +1465,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1491,16 +1491,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1517,16 +1517,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1543,16 +1543,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1569,16 +1569,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1595,16 +1595,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1621,16 +1621,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1643,20 +1643,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 7 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 6 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1673,16 +1673,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1699,16 +1699,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1725,16 +1725,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1751,16 +1751,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1777,16 +1777,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1803,16 +1803,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1829,16 +1829,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1855,16 +1855,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1881,17 +1881,17 @@
       "priority": "baja",
       "spainCompat": "Madrid (San Sebastián de los Reyes); trabajo presencial",
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "observed": "Solicitud por email; sin ATS ni listado oficial verificado.",
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "researchEvidence": {
@@ -1910,20 +1910,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 7 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 9 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1940,16 +1940,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1966,16 +1966,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -1992,16 +1992,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2018,16 +2018,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2040,20 +2040,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 5 anuncios examinados.",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2070,16 +2070,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2096,16 +2096,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2122,16 +2122,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2148,16 +2148,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2174,16 +2174,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2200,16 +2200,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2226,16 +2226,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2252,16 +2252,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2278,16 +2278,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2304,16 +2304,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2330,16 +2330,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2356,16 +2356,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2382,16 +2382,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2408,16 +2408,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2434,16 +2434,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2460,16 +2460,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2486,16 +2486,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2512,16 +2512,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2538,16 +2538,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2564,16 +2564,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2590,16 +2590,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2616,16 +2616,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2642,16 +2642,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2668,16 +2668,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2694,16 +2694,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2720,16 +2720,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2746,16 +2746,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2772,16 +2772,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2798,16 +2798,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2824,16 +2824,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2850,16 +2850,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2876,16 +2876,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2902,16 +2902,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2928,16 +2928,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2954,16 +2954,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -2980,16 +2980,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3006,16 +3006,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3032,16 +3032,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3058,16 +3058,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3084,16 +3084,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3110,16 +3110,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3136,16 +3136,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3162,16 +3162,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3188,16 +3188,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3210,20 +3210,20 @@
       "method": "api",
       "reliability": "alta",
       "state": "active",
-      "reason": "Portal directo consultado: 1 ofertas VFX; 34 anuncios examinados.",
+      "reason": "Portal directo consultado: 1 ofertas VFX; 33 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3240,16 +3240,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3266,16 +3266,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3292,16 +3292,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3318,16 +3318,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3344,16 +3344,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3370,16 +3370,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3396,16 +3396,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3422,16 +3422,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3448,16 +3448,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3474,16 +3474,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3500,16 +3500,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3526,16 +3526,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3552,16 +3552,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3578,16 +3578,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3604,16 +3604,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3630,16 +3630,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3656,16 +3656,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3682,16 +3682,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3708,16 +3708,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3734,16 +3734,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3760,16 +3760,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3786,16 +3786,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3812,16 +3812,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3838,16 +3838,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3864,16 +3864,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3890,16 +3890,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3916,16 +3916,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3942,16 +3942,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3968,16 +3968,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -3994,16 +3994,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4020,16 +4020,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4041,21 +4041,21 @@
       "ats": null,
       "method": "html-adapter",
       "reliability": "baja",
-      "state": "pending",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 0 anuncios examinados. Revisar scraper HTML sin resultados.",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4072,16 +4072,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4098,16 +4098,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4124,16 +4124,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4150,16 +4150,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4176,16 +4176,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4202,16 +4202,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4228,16 +4228,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4254,16 +4254,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4280,16 +4280,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4306,16 +4306,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4332,16 +4332,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4358,16 +4358,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4384,16 +4384,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4410,16 +4410,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4436,16 +4436,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4462,16 +4462,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4488,16 +4488,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4514,16 +4514,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4535,21 +4535,21 @@
       "ats": null,
       "method": "html-adapter",
       "reliability": "baja",
-      "state": "pending",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 0 anuncios examinados. Revisar scraper HTML sin resultados.",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4566,16 +4566,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4592,16 +4592,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4618,16 +4618,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4639,21 +4639,21 @@
       "ats": null,
       "method": "html-adapter",
       "reliability": "baja",
-      "state": "pending",
-      "reason": "Fallo en el ultimo escaneo: No response from https://www.retrostudios.com/careers",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4670,16 +4670,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4696,16 +4696,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4722,16 +4722,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4748,16 +4748,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4774,16 +4774,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4800,16 +4800,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4826,16 +4826,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4852,16 +4852,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4878,16 +4878,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4904,16 +4904,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4930,16 +4930,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4956,16 +4956,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -4977,21 +4977,21 @@
       "ats": null,
       "method": "html-adapter",
       "reliability": "baja",
-      "state": "pending",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 0 anuncios examinados. Revisar scraper HTML sin resultados.",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5008,16 +5008,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5034,16 +5034,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5060,16 +5060,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5086,16 +5086,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5107,21 +5107,21 @@
       "ats": null,
       "method": "html-adapter",
       "reliability": "baja",
-      "state": "pending",
-      "reason": "Fallo en el ultimo escaneo: No response from https://www.finitude.dev/careers/",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5138,16 +5138,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5164,16 +5164,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5190,16 +5190,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5211,21 +5211,21 @@
       "ats": null,
       "method": "html-adapter",
       "reliability": "baja",
-      "state": "pending",
-      "reason": "Portal directo consultado: 0 ofertas VFX; 0 anuncios examinados. Revisar scraper HTML sin resultados.",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 1 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5242,16 +5242,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5263,21 +5263,21 @@
       "ats": null,
       "method": "html-adapter",
       "reliability": "baja",
-      "state": "pending",
-      "reason": "Fallo en el ultimo escaneo: No response from https://invergestudios.com/jobs/",
+      "state": "active",
+      "reason": "Portal directo consultado: 0 ofertas VFX; 2 anuncios examinados.",
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5294,16 +5294,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5320,16 +5320,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5346,16 +5346,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5372,16 +5372,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5398,16 +5398,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5424,16 +5424,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5450,16 +5450,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5476,16 +5476,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5502,16 +5502,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5528,16 +5528,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },
@@ -5554,16 +5554,16 @@
       "priority": "media",
       "spainCompat": null,
       "configured": true,
-      "lastChecked": "2026-12-17T22:16:33Z",
+      "lastChecked": "2026-12-18T05:39:00Z",
       "evidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       },
       "configuredNotYetRun": false,
       "runtimeEvidence": {
         "kind": "scanner-run",
-        "date": "2026-12-17T22:16:33Z",
+        "date": "2026-12-18T05:39:00Z",
         "source": "data/scanner-status.json"
       }
     },

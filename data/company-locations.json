@@ -759,6 +759,12 @@
           "lat": 55.68,
           "lon": 12.58,
           "evidence": "https://apply.ioi.dk/jobs"
+        },
+        {
+          "city": "Barcelona",
+          "lat": 41.39,
+          "lon": 2.16,
+          "evidence": "https://apply.ioi.dk/jobs"
         }
       ]
     },
@@ -995,15 +1001,15 @@
           "evidence": "https://api.lever.co/v0/postings/kabam?mode=json"
         },
         {
-          "city": "Vancouver",
-          "lat": 49.28,
-          "lon": -123.12,
-          "evidence": "https://api.lever.co/v0/postings/kabam?mode=json"
-        },
-        {
           "city": "Los Angeles",
           "lat": 34.05,
           "lon": -118.24,
+          "evidence": "https://api.lever.co/v0/postings/kabam?mode=json"
+        },
+        {
+          "city": "Vancouver",
+          "lat": 49.28,
+          "lon": -123.12,
           "evidence": "https://api.lever.co/v0/postings/kabam?mode=json"
         }
       ]
@@ -1321,15 +1327,15 @@
       "name": "Atomic Cartoons",
       "locations": [
         {
-          "city": "Vancouver",
-          "lat": 49.28,
-          "lon": -123.12,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/atomiccartoons/jobs"
-        },
-        {
           "city": "Los Angeles",
           "lat": 34.05,
           "lon": -118.24,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/atomiccartoons/jobs"
+        },
+        {
+          "city": "Vancouver",
+          "lat": 49.28,
+          "lon": -123.12,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/atomiccartoons/jobs"
         }
       ]
