@@ -10,6 +10,12 @@
       "name": "CD Project",
       "locations": [
         {
+          "city": "Warsaw",
+          "lat": 52.23,
+          "lon": 21.01,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
+        },
+        {
           "city": "Vancouver",
           "lat": 49.28,
           "lon": -123.12,
@@ -25,12 +31,6 @@
           "city": "Montreal",
           "lat": 45.5,
           "lon": -73.57,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
-        },
-        {
-          "city": "Warsaw",
-          "lat": 52.23,
-          "lon": 21.01,
           "evidence": "https://api.smartrecruiters.com/v1/companies/CDPROJEKTRED/postings?limit=100"
         }
       ]
@@ -1192,15 +1192,15 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
         },
         {
-          "city": "Oakville",
-          "lat": 43.47,
-          "lon": -79.69,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
-        },
-        {
           "city": "Carlsbad",
           "lat": 33.16,
           "lon": -117.35,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
+        },
+        {
+          "city": "Oakville",
+          "lat": 43.47,
+          "lon": -79.69,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs"
         }
       ]
@@ -1333,12 +1333,6 @@
       "name": "Atomic Cartoons",
       "locations": [
         {
-          "city": "Los Angeles",
-          "lat": 34.05,
-          "lon": -118.24,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/atomiccartoons/jobs"
-        },
-        {
           "city": "Vancouver",
           "lat": 49.28,
           "lon": -123.12,
@@ -1429,27 +1423,27 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
-          "city": "Berlin",
-          "lat": 52.52,
-          "lon": 13.41,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
-        },
-        {
           "city": "Limassol",
           "lat": 34.68,
           "lon": 33.04,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
-          "city": "Montreal",
-          "lat": 45.5,
-          "lon": -73.57,
+          "city": "Berlin",
+          "lat": 52.52,
+          "lon": 13.41,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
           "city": "Toronto",
           "lat": 43.65,
           "lon": -79.38,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Montreal",
+          "lat": 45.5,
+          "lon": -73.57,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
@@ -1524,15 +1518,15 @@
       "name": "Jam City",
       "locations": [
         {
-          "city": "San Francisco",
-          "lat": 37.77,
-          "lon": -122.42,
-          "evidence": "https://api.lever.co/v0/postings/jamcity?mode=json"
-        },
-        {
           "city": "Culver City",
           "lat": 34.02,
           "lon": -118.4,
+          "evidence": "https://api.lever.co/v0/postings/jamcity?mode=json"
+        },
+        {
+          "city": "San Francisco",
+          "lat": 37.77,
+          "lon": -122.42,
           "evidence": "https://api.lever.co/v0/postings/jamcity?mode=json"
         },
         {
