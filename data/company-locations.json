@@ -337,9 +337,9 @@
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
-          "city": "Paris",
-          "lat": 48.86,
-          "lon": 2.35,
+          "city": "Lyon",
+          "lat": 45.76,
+          "lon": 4.84,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
@@ -367,6 +367,12 @@
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         },
         {
+          "city": "Paris",
+          "lat": 48.86,
+          "lon": 2.35,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
+        },
+        {
           "city": "Singapore",
           "lat": 1.35,
           "lon": 103.82,
@@ -388,12 +394,6 @@
           "city": "São Paulo",
           "lat": -23.55,
           "lon": -46.63,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
-        },
-        {
-          "city": "Lyon",
-          "lat": 45.76,
-          "lon": 4.84,
           "evidence": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?limit=100"
         }
       ]
