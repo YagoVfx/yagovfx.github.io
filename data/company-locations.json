@@ -1580,12 +1580,6 @@
           "evidence": "https://api.lever.co/v0/postings/sandboxvr?mode=json"
         },
         {
-          "city": "Austin",
-          "lat": 30.27,
-          "lon": -97.74,
-          "evidence": "https://api.lever.co/v0/postings/sandboxvr?mode=json"
-        },
-        {
           "city": "Vancouver",
           "lat": 49.28,
           "lon": -123.12,

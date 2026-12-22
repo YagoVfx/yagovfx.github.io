@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "coverageVersion": 2,
-  "lastAttemptAt": "2026-12-21T15:55:10.053629+00:00",
-  "updatedAt": "2026-12-21T15:55:10.053629+00:00",
+  "lastAttemptAt": "2026-12-22T00:55:06.207571+00:00",
+  "updatedAt": "2026-12-22T00:55:06.207571+00:00",
   "calls": [
     {
       "id": "pag-223603",
@@ -23,7 +23,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25529.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
+      "checkedAt": "2026-12-22T00:55:06.207571+00:00"
     },
     {
       "id": "pag-223602",
@@ -44,7 +44,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25528.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
+      "checkedAt": "2026-12-22T00:55:06.207571+00:00"
     },
     {
       "id": "pag-223543",
@@ -65,7 +65,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
+      "checkedAt": "2026-12-22T00:55:06.207571+00:00"
     },
     {
       "id": "pag-223540",
@@ -86,7 +86,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
+      "checkedAt": "2026-12-22T00:55:06.207571+00:00"
     },
     {
       "id": "pag-223538",
@@ -107,7 +107,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
+      "checkedAt": "2026-12-22T00:55:06.207571+00:00"
     },
     {
       "id": "pag-223536",
@@ -128,7 +128,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
+      "checkedAt": "2026-12-22T00:55:06.207571+00:00"
     },
     {
       "id": "pag-223533",
@@ -149,7 +149,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
+      "checkedAt": "2026-12-22T00:55:06.207571+00:00"
     },
     {
       "id": "pag-223529",
@@ -170,7 +170,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
+      "checkedAt": "2026-12-22T00:55:06.207571+00:00"
     },
     {
       "id": "pag-223450",
@@ -191,7 +191,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24883.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
+      "checkedAt": "2026-12-22T00:55:06.207571+00:00"
     },
     {
       "id": "pag-223435",
@@ -212,7 +212,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
+      "checkedAt": "2026-12-22T00:55:06.207571+00:00"
     },
     {
       "id": "pag-223433",
@@ -233,36 +233,15 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
-    },
-    {
-      "id": "pag-223355",
-      "reference": "223355",
-      "title": "TÉCNICO · Técnico/a Especialista de Sistemas y Tecnología de la Información.",
-      "organization": "Ministerio de Sanidad",
-      "location": "NACIONAL",
-      "area": "national",
-      "adminScope": "state",
-      "municipality": null,
-      "qualification": "Título de Formación Profesional de grado superior en Informática o Telecomunicación o equivalente.",
-      "fit": "review",
-      "places": 4,
-      "freePlaces": 4,
-      "closingDate": "2026-12-21",
-      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
-      "status": "open",
-      "source": "PAG · exportación XML oficial",
-      "url": "https://www.boe.es/boe/dias/2026/11/20/pdfs/BOE-A-2026-24335.pdf",
-      "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-21T15:55:10.053629+00:00"
+      "checkedAt": "2026-12-22T00:55:06.207571+00:00"
     }
   ],
   "sources": [
     {
       "name": "PAG · exportación XML completa",
       "status": "ok",
-      "examined": 141,
-      "matched": 12
+      "examined": 125,
+      "matched": 11
     },
     {
       "name": "Concello de Vigo · procesos municipales",
