@@ -670,15 +670,15 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
         },
         {
-          "city": "San Francisco",
-          "lat": 37.77,
-          "lon": -122.42,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
-        },
-        {
           "city": "Tel Aviv",
           "lat": 32.09,
           "lon": 34.78,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
+        },
+        {
+          "city": "San Francisco",
+          "lat": 37.77,
+          "lon": -122.42,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs"
         },
         {
@@ -963,15 +963,15 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/hasbro/jobs"
         },
         {
-          "city": "Mexico City",
-          "lat": 19.43,
-          "lon": -99.13,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/hasbro/jobs"
-        },
-        {
           "city": "Shanghai",
           "lat": 31.23,
           "lon": 121.47,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/hasbro/jobs"
+        },
+        {
+          "city": "Mexico City",
+          "lat": 19.43,
+          "lon": -99.13,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/hasbro/jobs"
         },
         {
@@ -1253,15 +1253,15 @@
       "name": "People Can Fly",
       "locations": [
         {
-          "city": "Montréal",
-          "lat": 45.5,
-          "lon": -73.57,
-          "evidence": "https://api.smartrecruiters.com/v1/companies/PeopleCanFly/postings?limit=100"
-        },
-        {
           "city": "Warszawa",
           "lat": 52.23,
           "lon": 21.01,
+          "evidence": "https://api.smartrecruiters.com/v1/companies/PeopleCanFly/postings?limit=100"
+        },
+        {
+          "city": "Montréal",
+          "lat": 45.5,
+          "lon": -73.57,
           "evidence": "https://api.smartrecruiters.com/v1/companies/PeopleCanFly/postings?limit=100"
         }
       ]
@@ -2033,14 +2033,7 @@
     },
     {
       "name": "Skydance",
-      "locations": [
-        {
-          "city": "Madrid",
-          "lat": 40.42,
-          "lon": -3.7,
-          "evidence": "https://api.lever.co/v0/postings/skydance?mode=json"
-        }
-      ]
+      "locations": []
     },
     {
       "name": "Spyke Games",
@@ -2154,14 +2147,7 @@
     },
     {
       "name": "OmniCraft Labs",
-      "locations": [
-        {
-          "city": "Seoul",
-          "lat": 37.57,
-          "lon": 126.98,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/omnicraftlabs/jobs"
-        }
-      ]
+      "locations": []
     },
     {
       "name": "THQ Nordic",
