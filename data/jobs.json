@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "sourcePolicy": "direct-only",
-  "lastUpdated": "2026-12-24T18:58:14Z",
+  "lastUpdated": "2026-12-25T06:30:39Z",
   "health": {
-    "at": "2026-12-24T18:58:14Z",
+    "at": "2026-12-25T06:30:39Z",
     "sources": [
       {
         "name": "Build A Rocket Boy",
         "state": "ok",
-        "emptyRuns": 46,
+        "emptyRuns": 47,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -18,7 +18,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -26,7 +26,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -34,7 +34,7 @@
         "state": "partial",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -42,7 +42,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -50,7 +50,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -58,7 +58,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -66,7 +66,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -74,15 +74,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 5,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Guerrilla",
         "state": "ok",
-        "emptyRuns": 46,
+        "emptyRuns": 47,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -90,7 +90,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -98,7 +98,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -106,7 +106,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -114,7 +114,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 15,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -122,7 +122,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -130,7 +130,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 2,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -138,7 +138,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -146,7 +146,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -154,7 +154,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 2,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -162,7 +162,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -170,7 +170,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -178,7 +178,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -186,7 +186,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -194,7 +194,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -202,7 +202,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -210,15 +210,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Saber Interactive Spain",
         "state": "ok",
-        "emptyRuns": 46,
+        "emptyRuns": 47,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -226,7 +226,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -234,15 +234,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 2,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Gameloft",
         "state": "ok",
-        "emptyRuns": 21,
+        "emptyRuns": 22,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -250,7 +250,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -258,7 +258,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -266,7 +266,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -274,7 +274,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -282,7 +282,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -290,7 +290,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -298,7 +298,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -306,7 +306,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -314,7 +314,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -322,7 +322,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 5,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -330,7 +330,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -338,7 +338,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -346,15 +346,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 3,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Magic Media",
         "state": "ok",
-        "emptyRuns": 46,
+        "emptyRuns": 47,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -362,7 +362,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -370,7 +370,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 3,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -378,15 +378,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 2,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Insomniac Games",
         "state": "ok",
-        "emptyRuns": 20,
+        "emptyRuns": 21,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -394,7 +394,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -402,7 +402,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -410,7 +410,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -418,7 +418,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -426,7 +426,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -434,7 +434,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -442,15 +442,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "2K Gearbox",
         "state": "ok",
-        "emptyRuns": 46,
+        "emptyRuns": 47,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -458,7 +458,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -466,15 +466,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Ember Lab",
         "state": "ok",
-        "emptyRuns": 46,
+        "emptyRuns": 47,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -482,7 +482,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -490,7 +490,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -498,7 +498,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -506,7 +506,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -514,23 +514,23 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Funcom",
         "state": "ok",
-        "emptyRuns": 46,
+        "emptyRuns": 47,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Arrowhead Game Studios",
         "state": "ok",
-        "emptyRuns": 46,
+        "emptyRuns": 47,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -538,7 +538,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -546,7 +546,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -554,7 +554,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -562,7 +562,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -570,7 +570,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -578,7 +578,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -586,7 +586,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -594,7 +594,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -602,7 +602,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -610,7 +610,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -618,7 +618,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -626,7 +626,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -634,7 +634,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -642,7 +642,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -650,7 +650,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -658,7 +658,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -666,7 +666,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -674,7 +674,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -682,7 +682,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -690,7 +690,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -698,7 +698,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -706,7 +706,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -714,7 +714,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -722,7 +722,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -730,15 +730,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Immutable",
         "state": "ok",
-        "emptyRuns": 22,
+        "emptyRuns": 23,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -746,7 +746,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -754,7 +754,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -762,7 +762,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -770,7 +770,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -778,7 +778,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -786,7 +786,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -794,7 +794,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -802,7 +802,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -810,7 +810,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -818,7 +818,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -826,7 +826,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -834,7 +834,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -842,7 +842,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -850,7 +850,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -859,14 +859,14 @@
         "emptyRuns": 0,
         "jobs": 0,
         "lastSuccess": "2026-12-19T05:29:07Z",
-        "failures": 15
+        "failures": 16
       },
       {
         "name": "Bandai Namco Entertainment America Inc.",
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -874,7 +874,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -882,7 +882,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -890,7 +890,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -898,7 +898,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -906,7 +906,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -914,7 +914,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -922,7 +922,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -930,7 +930,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 4,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -938,7 +938,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -946,7 +946,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -954,7 +954,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -962,7 +962,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -970,15 +970,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Avalanche Studios Group",
         "state": "ok",
-        "emptyRuns": 18,
+        "emptyRuns": 19,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -986,7 +986,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -994,7 +994,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1002,7 +1002,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1010,7 +1010,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1018,7 +1018,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1026,7 +1026,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1034,7 +1034,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1042,7 +1042,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1050,7 +1050,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1058,7 +1058,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1066,7 +1066,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1074,7 +1074,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1082,7 +1082,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1090,7 +1090,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1098,7 +1098,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1106,7 +1106,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1114,7 +1114,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1122,7 +1122,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1130,15 +1130,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "OmniCraft Labs",
         "state": "ok",
-        "emptyRuns": 4,
+        "emptyRuns": 5,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1146,7 +1146,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1154,7 +1154,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1162,7 +1162,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1170,7 +1170,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1178,7 +1178,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1186,7 +1186,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1194,7 +1194,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1202,7 +1202,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1210,7 +1210,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1218,7 +1218,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1226,7 +1226,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1234,7 +1234,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1242,7 +1242,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1250,7 +1250,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1258,7 +1258,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1266,7 +1266,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1274,7 +1274,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1282,7 +1282,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1290,15 +1290,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Coffee Stain",
         "state": "ok",
-        "emptyRuns": 17,
+        "emptyRuns": 18,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1306,7 +1306,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1314,7 +1314,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1322,7 +1322,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1330,7 +1330,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1338,7 +1338,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1346,7 +1346,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1354,7 +1354,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1362,7 +1362,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1370,7 +1370,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1378,7 +1378,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1386,15 +1386,15 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Adhoc Studio",
         "state": "ok",
-        "emptyRuns": 24,
+        "emptyRuns": 25,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1402,7 +1402,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1410,7 +1410,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1418,7 +1418,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1426,7 +1426,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1434,7 +1434,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1442,7 +1442,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1450,7 +1450,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1458,7 +1458,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1466,7 +1466,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1474,7 +1474,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1482,7 +1482,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1490,7 +1490,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1498,7 +1498,7 @@
         "state": "partial",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1506,7 +1506,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1514,7 +1514,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1522,7 +1522,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1531,14 +1531,14 @@
         "emptyRuns": 0,
         "jobs": 0,
         "lastSuccess": "2026-12-15T14:02:18Z",
-        "failures": 25
+        "failures": 26
       },
       {
         "name": "The Artistocrats",
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1546,23 +1546,23 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
         "name": "Finitude",
-        "state": "error",
+        "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T06:25:28Z",
-        "failures": 1
+        "lastSuccess": "2026-12-25T06:30:39Z",
+        "failures": 0
       },
       {
         "name": "gameXcite",
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1570,7 +1570,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1578,7 +1578,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1586,7 +1586,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1594,7 +1594,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1602,7 +1602,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1610,7 +1610,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1618,7 +1618,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1626,7 +1626,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1634,7 +1634,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1642,7 +1642,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1650,7 +1650,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1658,7 +1658,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1666,7 +1666,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1674,7 +1674,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 1,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1682,7 +1682,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       },
       {
@@ -1690,7 +1690,7 @@
         "state": "ok",
         "emptyRuns": 0,
         "jobs": 0,
-        "lastSuccess": "2026-12-24T18:58:14Z",
+        "lastSuccess": "2026-12-25T06:30:39Z",
         "failures": 0
       }
     ],
@@ -1706,8 +1706,8 @@
     }
   },
   "companiesScanned": 211,
-  "companiesSucceeded": 208,
-  "companiesFailed": 3,
+  "companiesSucceeded": 209,
+  "companiesFailed": 2,
   "totalVfxJobs": 59,
   "totalStale": 0,
   "jobsByAts": {
@@ -1741,7 +1741,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2025-08-21",
       "dateSource": "published",
@@ -1796,7 +1796,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2025-08-20",
       "dateSource": "published",
@@ -1851,7 +1851,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2025-08-22",
       "dateSource": "published",
@@ -1905,7 +1905,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2025-08-20",
       "dateSource": "published",
@@ -1960,7 +1960,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T10:05:24Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-12-14",
       "dateSource": "published",
@@ -2014,7 +2014,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-12-22T14:23:19Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -2072,7 +2072,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-12-23T23:16:20Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-12-23T15:02:54.878000Z",
       "dateSource": "published",
@@ -2130,7 +2130,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-12-10T02:50:45Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-12-09T15:37:11.563000Z",
       "dateSource": "published",
@@ -2181,7 +2181,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-12-10T02:50:45Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-12-09T15:34:50.846000Z",
       "dateSource": "published",
@@ -2224,7 +2224,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-25T08:12:57Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-25T00:16:29.589000Z",
       "dateSource": "published",
@@ -2280,7 +2280,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-25T08:12:57Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-25T00:13:24.423000Z",
       "dateSource": "published",
@@ -2327,7 +2327,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-16T21:54:59Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-16T18:21:56.478000Z",
       "dateSource": "published",
@@ -2385,7 +2385,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-16T21:54:59Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-16T18:18:00.519000Z",
       "dateSource": "published",
@@ -2434,7 +2434,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-16T21:54:59Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-16T18:14:27.558000Z",
       "dateSource": "published",
@@ -2487,7 +2487,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-16T21:54:59Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-16T18:10:09.374000Z",
       "dateSource": "published",
@@ -2532,7 +2532,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-12T23:28:31Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-12T16:16:51.281000Z",
       "dateSource": "published",
@@ -2575,7 +2575,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-10T01:25:55Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-09T18:55:24.527000Z",
       "dateSource": "published",
@@ -2632,7 +2632,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-06T19:15:21Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-06T15:01:26.091000Z",
       "dateSource": "published",
@@ -2680,7 +2680,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-04T23:32:06Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-04T15:06:51.808000Z",
       "dateSource": "published",
@@ -2727,7 +2727,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-30T22:11:30Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-10-30T15:04:34.927000Z",
       "dateSource": "published",
@@ -2779,7 +2779,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-05T14:23:59Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-10-05T06:50:46.128000Z",
       "dateSource": "published",
@@ -2833,7 +2833,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -2875,7 +2875,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-05T14:24:00Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -2918,7 +2918,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-30T22:11:30Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -2961,7 +2961,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-18T07:06:27Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -3018,7 +3018,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -3072,7 +3072,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -3128,7 +3128,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-11-23T23:45:38Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -3169,7 +3169,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "possible",
@@ -3211,7 +3211,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "possible",
@@ -3252,7 +3252,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -3294,7 +3294,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-16T21:54:59Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-16T17:25:27Z",
       "dateSource": "published",
@@ -3351,7 +3351,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-06T06:19:26Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-06T02:42:34Z",
       "dateSource": "published",
@@ -3407,7 +3407,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2025-10-13T07:36:40Z",
       "dateSource": "published",
@@ -3465,7 +3465,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-04-09T14:27:16Z",
       "dateSource": "published",
@@ -3523,7 +3523,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-07-20T05:43:33Z",
       "dateSource": "published",
@@ -3581,7 +3581,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-11-19T07:06:50Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-18T23:23:22Z",
       "dateSource": "published",
@@ -3644,7 +3644,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-10-15T07:02:01Z",
       "dateSource": "published",
@@ -3706,7 +3706,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-07-10",
       "dateSource": "published",
@@ -3760,7 +3760,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-03-25",
       "dateSource": "published",
@@ -3812,7 +3812,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-06-25",
       "dateSource": "published",
@@ -3865,7 +3865,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-07-28T09:00:41.829000Z",
       "dateSource": "published",
@@ -3911,7 +3911,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-11-27T08:02:11Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-27T06:54:16.745000Z",
       "dateSource": "published",
@@ -3967,7 +3967,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-11-27T08:02:11Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-27T06:54:54.429000Z",
       "dateSource": "published",
@@ -4024,7 +4024,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-10-02T20:29:20Z",
       "dateSource": "published",
@@ -4085,7 +4085,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-10-23T17:32:16Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-10-02T20:23:29Z",
       "dateSource": "published",
@@ -4147,7 +4147,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T13:57:52Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2021-12-03T22:32:28Z",
       "dateSource": "published",
@@ -4196,7 +4196,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T13:57:52Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2021-12-03T22:31:40Z",
       "dateSource": "published",
@@ -4244,7 +4244,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T13:57:52Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2021-12-03T22:31:43Z",
       "dateSource": "published",
@@ -4292,7 +4292,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T13:57:52Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2021-12-03T22:32:32Z",
       "dateSource": "published",
@@ -4341,7 +4341,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T13:57:52Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2026-11-25T08:14:51Z",
       "dateSource": "published",
@@ -4407,7 +4407,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T14:02:18Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "postedDate": "2020-04-06T07:36:18Z",
       "dateSource": "published",
@@ -4456,7 +4456,7 @@
       "companyCategory": "aaa",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T14:02:18Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -4497,7 +4497,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T14:02:18Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -4545,7 +4545,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T14:02:18Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -4594,7 +4594,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T14:03:34Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -4635,7 +4635,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T14:03:34Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -4677,7 +4677,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T14:03:34Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -4718,7 +4718,7 @@
       "companyCategory": "indie",
       "viaAggregator": false,
       "firstSeen": "2026-12-15T14:03:34Z",
-      "lastSeen": "2026-12-24T18:58:14Z",
+      "lastSeen": "2026-12-25T06:30:39Z",
       "status": "active",
       "dateSource": "firstSeen",
       "spainEligibility": "unknown",
@@ -6262,87 +6262,6 @@
       },
       "missCount": 1,
       "closedAt": "2026-11-25T21:33:49Z"
-    },
-    {
-      "id": "ch--com-en-ca-eic-candidateportal-jobs-2358",
-      "company": "EidosMontreal",
-      "title": "VFX Artist Montréal, QC, CAN",
-      "url": "https://jobs.dayforcehcm.com/en-CA/eic/CANDIDATEPORTAL/jobs/2358",
-      "location": "",
-      "workplaceType": "unknown",
-      "remoteScope": "unknown",
-      "ats": "custom",
-      "matchType": "exactMatch",
-      "companyCategory": "indie",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-09T22:32:50Z",
-      "lastSeen": "2026-11-23T07:18:06Z",
-      "status": "closed",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
-      "seniority": "unknown",
-      "role": "vfx",
-      "engines": [],
-      "sourceKind": "official-site",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 32,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 3,
-      "closedAt": "2026-11-24T22:17:25Z"
-    },
-    {
-      "id": "wd-r026554",
-      "company": "Activision",
-      "title": "Lead VFX Artist",
-      "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Barcelona---Digital-Legends---Plaa-Catalunya/Senior-Lead-VFX-Artist_R026554-1",
-      "location": "Barcelona - Digital Legends - Plaça Catalunya",
-      "workplaceType": "unknown",
-      "remoteScope": "unknown",
-      "ats": "workday",
-      "matchType": "exactMatch",
-      "companyCategory": "aaa",
-      "viaAggregator": false,
-      "firstSeen": "2026-10-23T13:41:12Z",
-      "lastSeen": "2026-11-22T19:26:29Z",
-      "status": "closed",
-      "spainEligibility": "unknown",
-      "spainReason": "La fuente no aclara si se puede trabajar desde España.",
-      "contractType": "unknown",
-      "contractEvidence": "",
-      "hours": "unknown",
-      "seniority": "lead",
-      "role": "vfx",
-      "engines": [],
-      "sourceKind": "ats",
-      "verification": "verified",
-      "directUrl": true,
-      "compatibility": "review",
-      "relevance": {
-        "score": 42,
-        "reasons": [
-          "+30 Rol VFX especializado",
-          "+20 Nivel Lead",
-          "-5 Elegibilidad España desconocida (no es rechazo)",
-          "-10 Ubicación fuera de España sin indicación de remoto (incertidumbre, no rechazo)",
-          "-3 Contrato desconocido (no es rechazo)",
-          "+10 Fuente oficial con enlace directo"
-        ]
-      },
-      "missCount": 1,
-      "lastError": "Workday request failed for https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs: 429 Client Error: Too Many Requests for url: https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs | body: <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n           ",
-      "closedAt": "2026-11-24T22:17:25Z"
     },
     {
       "id": "wk-822c716bf5",

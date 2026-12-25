@@ -1,30 +1,9 @@
 {
   "schemaVersion": 1,
   "coverageVersion": 2,
-  "lastAttemptAt": "2026-12-24T19:27:09.463051+00:00",
-  "updatedAt": "2026-12-24T19:27:09.463051+00:00",
+  "lastAttemptAt": "2026-12-25T06:58:44.687651+00:00",
+  "updatedAt": "2026-12-25T06:58:44.687651+00:00",
   "calls": [
-    {
-      "id": "pag-223603",
-      "reference": "223603",
-      "title": "OFICIAL DE LABORATORIO Y TALLERES · Especialidad Electricidad.",
-      "organization": "Universidad de Zaragoza",
-      "location": "LOCAL · ARAGÓN · ZARAGOZA",
-      "area": "other",
-      "adminScope": "university",
-      "municipality": null,
-      "qualification": "Graduado en Educación Secundaria Obligatoria o equivalente",
-      "fit": "review",
-      "places": 1,
-      "freePlaces": 1,
-      "closingDate": "2026-12-24",
-      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
-      "status": "open",
-      "source": "PAG · exportación XML oficial",
-      "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25529.pdf",
-      "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-24T19:27:09.463051+00:00"
-    },
     {
       "id": "pag-223602",
       "reference": "223602",
@@ -44,7 +23,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25528.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-24T19:27:09.463051+00:00"
+      "checkedAt": "2026-12-25T06:58:44.687651+00:00"
     },
     {
       "id": "pag-223543",
@@ -65,7 +44,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-24T19:27:09.463051+00:00"
+      "checkedAt": "2026-12-25T06:58:44.687651+00:00"
     },
     {
       "id": "pag-223540",
@@ -86,7 +65,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-24T19:27:09.463051+00:00"
+      "checkedAt": "2026-12-25T06:58:44.687651+00:00"
     },
     {
       "id": "pag-223538",
@@ -107,7 +86,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-24T19:27:09.463051+00:00"
+      "checkedAt": "2026-12-25T06:58:44.687651+00:00"
     },
     {
       "id": "pag-223536",
@@ -128,7 +107,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-24T19:27:09.463051+00:00"
+      "checkedAt": "2026-12-25T06:58:44.687651+00:00"
     },
     {
       "id": "pag-223533",
@@ -149,7 +128,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-24T19:27:09.463051+00:00"
+      "checkedAt": "2026-12-25T06:58:44.687651+00:00"
     },
     {
       "id": "pag-223529",
@@ -170,7 +149,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-24T19:27:09.463051+00:00"
+      "checkedAt": "2026-12-25T06:58:44.687651+00:00"
     },
     {
       "id": "pag-223450",
@@ -191,7 +170,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24883.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-24T19:27:09.463051+00:00"
+      "checkedAt": "2026-12-25T06:58:44.687651+00:00"
     },
     {
       "id": "pag-223435",
@@ -212,7 +191,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-24T19:27:09.463051+00:00"
+      "checkedAt": "2026-12-25T06:58:44.687651+00:00"
     },
     {
       "id": "pag-223433",
@@ -233,15 +212,15 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-24T19:27:09.463051+00:00"
+      "checkedAt": "2026-12-25T06:58:44.687651+00:00"
     }
   ],
   "sources": [
     {
       "name": "PAG · exportación XML completa",
       "status": "ok",
-      "examined": 102,
-      "matched": 11
+      "examined": 98,
+      "matched": 10
     },
     {
       "name": "Concello de Vigo · procesos municipales",
