@@ -1411,15 +1411,15 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
-          "city": "Limassol",
-          "lat": 34.68,
-          "lon": 33.04,
+          "city": "Berlin",
+          "lat": 52.52,
+          "lon": 13.41,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
-          "city": "London",
-          "lat": 51.51,
-          "lon": -0.13,
+          "city": "Limassol",
+          "lat": 34.68,
+          "lon": 33.04,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
@@ -1429,21 +1429,21 @@
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
-          "city": "Berlin",
-          "lat": 52.52,
-          "lon": 13.41,
-          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
-        },
-        {
-          "city": "Montreal",
-          "lat": 45.5,
-          "lon": -73.57,
+          "city": "London",
+          "lat": 51.51,
+          "lon": -0.13,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
           "city": "Toronto",
           "lat": 43.65,
           "lon": -79.38,
+          "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
+        },
+        {
+          "city": "Montreal",
+          "lat": 45.5,
+          "lon": -73.57,
           "evidence": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs"
         },
         {
