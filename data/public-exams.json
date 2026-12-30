@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "coverageVersion": 2,
-  "lastAttemptAt": "2026-12-29T20:17:33.264383+00:00",
-  "updatedAt": "2026-12-29T20:17:33.264383+00:00",
+  "lastAttemptAt": "2026-12-30T07:20:05.486650+00:00",
+  "updatedAt": "2026-12-30T07:20:05.486650+00:00",
   "calls": [
     {
       "id": "pag-223602",
@@ -23,7 +23,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/04/pdfs/BOE-A-2026-25528.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-29T20:17:33.264383+00:00"
+      "checkedAt": "2026-12-30T07:20:05.486650+00:00"
     },
     {
       "id": "pag-223543",
@@ -44,7 +44,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-29T20:17:33.264383+00:00"
+      "checkedAt": "2026-12-30T07:20:05.486650+00:00"
     },
     {
       "id": "pag-223540",
@@ -65,7 +65,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-29T20:17:33.264383+00:00"
+      "checkedAt": "2026-12-30T07:20:05.486650+00:00"
     },
     {
       "id": "pag-223538",
@@ -86,7 +86,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-29T20:17:33.264383+00:00"
+      "checkedAt": "2026-12-30T07:20:05.486650+00:00"
     },
     {
       "id": "pag-223536",
@@ -107,7 +107,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25209.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-29T20:17:33.264383+00:00"
+      "checkedAt": "2026-12-30T07:20:05.486650+00:00"
     },
     {
       "id": "pag-223533",
@@ -128,7 +128,7 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-29T20:17:33.264383+00:00"
+      "checkedAt": "2026-12-30T07:20:05.486650+00:00"
     },
     {
       "id": "pag-223529",
@@ -149,78 +149,15 @@
       "source": "PAG · exportación XML oficial",
       "url": "https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25208.pdf",
       "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-29T20:17:33.264383+00:00"
-    },
-    {
-      "id": "pag-223450",
-      "reference": "223450",
-      "title": "ESCALA ADMINISTRATIVA",
-      "organization": "Universidad de Las Palmas de Gran Canaria",
-      "location": "LOCAL · CANARIAS · LAS PALMAS",
-      "area": "other",
-      "adminScope": "university",
-      "municipality": null,
-      "qualification": "Bachiller o Técnico.",
-      "fit": "review",
-      "places": 40,
-      "freePlaces": 40,
-      "closingDate": "2026-12-29",
-      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
-      "status": "open",
-      "source": "PAG · exportación XML oficial",
-      "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24883.pdf",
-      "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-29T20:17:33.264383+00:00"
-    },
-    {
-      "id": "pag-223435",
-      "reference": "223435",
-      "title": "TÉCNICOS AUXILIARES DE INFORMÁTICA DE LA ADMINISTRACIÓN DEL ESTADO",
-      "organization": "Ministerio para la Transformación Digital y de la Función Pública",
-      "location": "NACIONAL",
-      "area": "national",
-      "adminScope": "state",
-      "municipality": null,
-      "qualification": "Bachiller o Técnico o equivalente",
-      "fit": "review",
-      "places": 1103,
-      "freePlaces": 920,
-      "closingDate": "2026-12-29",
-      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
-      "status": "open",
-      "source": "PAG · exportación XML oficial",
-      "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf",
-      "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-29T20:17:33.264383+00:00"
-    },
-    {
-      "id": "pag-223433",
-      "reference": "223433",
-      "title": "GENERAL ADMINISTRATIVO DE LA ADMINISTRACIÓN DEL ESTADO",
-      "organization": "Ministerio para la Transformación Digital y de la Función Pública",
-      "location": "NACIONAL",
-      "area": "national",
-      "adminScope": "state",
-      "municipality": null,
-      "qualification": "Bachiller o Técnico o equivalente.",
-      "fit": "review",
-      "places": 2300,
-      "freePlaces": 2077,
-      "closingDate": "2026-12-29",
-      "deadlineEvidence": "Plazo publicado en la exportación oficial PAG; confirma bases y ampliaciones.",
-      "status": "open",
-      "source": "PAG · exportación XML oficial",
-      "url": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24839.pdf",
-      "access": "Acceso libre; verificar requisitos específicos en las bases",
-      "checkedAt": "2026-12-29T20:17:33.264383+00:00"
+      "checkedAt": "2026-12-30T07:20:05.486650+00:00"
     }
   ],
   "sources": [
     {
       "name": "PAG · exportación XML completa",
       "status": "ok",
-      "examined": 94,
-      "matched": 10
+      "examined": 71,
+      "matched": 7
     },
     {
       "name": "Concello de Vigo · procesos municipales",
